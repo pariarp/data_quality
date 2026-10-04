@@ -1,0 +1,5 @@
+﻿ID_CSP;Desc;Salaire_Moyen;Salaire_Min;Salaire_Max
+CSP01;Cadres et professions intellectuelles supérieures;4200;3000;7000
+CSP02;Professions intermédiaires;3000;2200;4200
+CSP03;Employés;2200;1700;3000
+CSP04;Ouvriers;2000;1600;2800
