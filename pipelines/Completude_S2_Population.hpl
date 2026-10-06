@@ -8,7 +8,7 @@
     <pipeline_type>Normal</pipeline_type>
     <pipeline_status>0</pipeline_status>
     <parameters/>
-    <name>Complétude de S1.Population.Nom</name>
+    <name>Complétude de Table Population de Evry</name>
     <name_sync_with_filename>N</name_sync_with_filename>
     <description/>
     <extended_description/>
@@ -19,8 +19,8 @@
   </info>
   <transform>
     <type>CSVInput</type>
-    <name>S1_Population_Paris</name>
-    <filename>${PROJECT_HOME}/input/S1_Population_Paris.csv</filename>
+    <name>S2_Population_Evry</name>
+    <filename>${PROJECT_HOME}/input/S2_Population_Evry.csv</filename>
     <include_filename>N</include_filename>
     <rownum_field/>
     <header>Y</header>
@@ -94,92 +94,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>128</xloc>
+      <xloc>144</xloc>
       <yloc>128</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>FilterRows</type>
-    <name>Filter rows</name>
-    <compare>
-      <condition>
-        <negated>Y</negated>
-        <operator>-</operator>
-        <leftvalue>Nom</leftvalue>
-        <function>IS NULL</function>
-        <conditions/>
-      </condition>
-    </compare>
-    <send_true_to>NOT NULL VALUES</send_true_to>
-    <send_false_to>NULL VALUES</send_false_to>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>240</xloc>
-      <yloc>128</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>Constant</type>
-    <name>NOT NULL VALUES</name>
-    <fields>
-      <field>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif>1</nullif>
-        <name>renseigne</name>
-        <type>Integer</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <set_empty_string>N</set_empty_string>
-      </field>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>480</xloc>
-      <yloc>128</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>Constant</type>
-    <name>NULL VALUES</name>
-    <fields>
-      <field>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif>0</nullif>
-        <name>renseigne</name>
-        <type>Integer</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <set_empty_string>N</set_empty_string>
-      </field>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>480</xloc>
-      <yloc>240</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -198,16 +114,37 @@
     <fields>
       <field>
         <aggregate>total</aggregate>
-        <subject>renseigne</subject>
+        <subject/>
         <type>COUNT_ANY</type>
         <valuefield/>
         <orderfield/>
       </field>
       <field>
-        <aggregate>remplis</aggregate>
-        <subject>renseigne</subject>
-        <type>SUM</type>
-        <valuefield/>
+        <aggregate>nom_remplis</aggregate>
+        <subject>Nom</subject>
+        <type>COUNT_ALL</type>
+        <valuefield>1</valuefield>
+        <orderfield/>
+      </field>
+      <field>
+        <aggregate>prenom_remplis</aggregate>
+        <subject>Prénom</subject>
+        <type>COUNT_ALL</type>
+        <valuefield>1</valuefield>
+        <orderfield/>
+      </field>
+      <field>
+        <aggregate>adresse_remplis</aggregate>
+        <subject>Adresse</subject>
+        <type>COUNT_ALL</type>
+        <valuefield>1</valuefield>
+        <orderfield/>
+      </field>
+      <field>
+        <aggregate>csp_remplis</aggregate>
+        <subject>CSP</subject>
+        <type>COUNT_ALL</type>
+        <valuefield>1</valuefield>
         <orderfield/>
       </field>
     </fields>
@@ -217,8 +154,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>608</xloc>
-      <yloc>192</yloc>
+      <xloc>272</xloc>
+      <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -230,9 +167,54 @@
     <type>Calculator</type>
     <name>Calculator</name>
     <calculation>
-      <field_name>taux</field_name>
+      <field_name>taux_nom</field_name>
       <calc_type>DIVIDE</calc_type>
-      <field_a>remplis</field_a>
+      <field_a>nom_remplis</field_a>
+      <field_b>total</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <calculation>
+      <field_name>taux_prenom</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>prenom_remplis</field_a>
+      <field_b>total</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <calculation>
+      <field_name>taux_adresse</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>adresse_remplis</field_a>
+      <field_b>total</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <calculation>
+      <field_name>taux_csp</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>csp_remplis</field_a>
       <field_b>total</field_b>
       <field_c/>
       <value_type>Number</value_type>
@@ -248,8 +230,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>832</xloc>
-      <yloc>192</yloc>
+      <xloc>496</xloc>
+      <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -263,8 +245,62 @@
     <fields>
       <select_unspecified>N</select_unspecified>
       <meta>
-        <name>remplis</name>
-        <rename>remplis</rename>
+        <name>adresse_remplis</name>
+        <rename>adresse_remplis</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>csp_remplis</name>
+        <rename>csp_remplis</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>nom_remplis</name>
+        <rename>nom_remplis</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>prenom_remplis</name>
+        <rename>prenom_remplis</rename>
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
@@ -302,8 +338,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>720</xloc>
-      <yloc>192</yloc>
+      <xloc>384</xloc>
+      <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -313,31 +349,6 @@
   </transform>
   <order>
     <hop>
-      <from>S1_Population_Paris</from>
-      <to>Filter rows</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>NOT NULL VALUES</from>
-      <to>Group by</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>NULL VALUES</from>
-      <to>Group by</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Filter rows</from>
-      <to>NOT NULL VALUES</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Filter rows</from>
-      <to>NULL VALUES</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
       <from>Group by</from>
       <to>Select values</to>
       <enabled>Y</enabled>
@@ -345,6 +356,11 @@
     <hop>
       <from>Select values</from>
       <to>Calculator</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S2_Population_Evry</from>
+      <to>Group by</to>
       <enabled>Y</enabled>
     </hop>
   </order>
