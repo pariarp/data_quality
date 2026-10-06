@@ -19,7 +19,7 @@
   </info>
   <transform>
     <type>CSVInput</type>
-    <name>S1_Consommation_Paris</name>
+    <name>S1_Consommation_Paris_Code_Postal</name>
     <filename>${PROJECT_HOME}/input/S1_Consommation_Paris.csv</filename>
     <include_filename>N</include_filename>
     <rownum_field/>
@@ -49,7 +49,7 @@
       <field>
         <name>N</name>
         <length>15</length>
-        <type>Integer</type>
+        <type>String</type>
         <format>#</format>
         <trim_type>none</trim_type>
         <precision>0</precision>
@@ -71,7 +71,7 @@
       <field>
         <name>Code_Postal</name>
         <length>15</length>
-        <type>Integer</type>
+        <type>String</type>
         <format>#</format>
         <trim_type>none</trim_type>
         <precision>0</precision>
@@ -91,7 +91,7 @@
         <group>,</group>
       </field>
     </fields>
-    <distribute>Y</distribute>
+    <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
       <xloc>112</xloc>
@@ -124,12 +124,12 @@
         <conditions/>
       </condition>
     </compare>
-    <send_true_to>Valid</send_true_to>
-    <send_false_to>Non valid</send_false_to>
+    <send_true_to>Valid pc</send_true_to>
+    <send_false_to>Non valid pc</send_false_to>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>256</xloc>
+      <xloc>288</xloc>
       <yloc>144</yloc>
     </GUI>
     <partitioning>
@@ -140,7 +140,7 @@
   </transform>
   <transform>
     <type>Constant</type>
-    <name>Valid</name>
+    <name>Valid pc</name>
     <fields>
       <field>
         <currency/>
@@ -158,7 +158,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>400</xloc>
+      <xloc>432</xloc>
       <yloc>64</yloc>
     </GUI>
     <partitioning>
@@ -169,7 +169,7 @@
   </transform>
   <transform>
     <type>Constant</type>
-    <name>Non valid</name>
+    <name>Non valid pc</name>
     <fields>
       <field>
         <currency/>
@@ -187,7 +187,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>400</xloc>
+      <xloc>432</xloc>
       <yloc>208</yloc>
     </GUI>
     <partitioning>
@@ -198,7 +198,7 @@
   </transform>
   <transform>
     <type>GroupBy</type>
-    <name>Group by</name>
+    <name>Group by pc</name>
     <all_rows>N</all_rows>
     <directory>${java.io.tmpdir}</directory>
     <prefix>grp</prefix>
@@ -226,7 +226,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>512</xloc>
+      <xloc>544</xloc>
       <yloc>144</yloc>
     </GUI>
     <partitioning>
@@ -257,7 +257,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>768</xloc>
+      <xloc>800</xloc>
       <yloc>144</yloc>
     </GUI>
     <partitioning>
@@ -311,8 +311,311 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>640</xloc>
+      <xloc>672</xloc>
       <yloc>144</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>CSVInput</type>
+    <name>S1_Consommation_Paris_N</name>
+    <filename>${PROJECT_HOME}/input/S1_Consommation_Paris.csv</filename>
+    <include_filename>N</include_filename>
+    <rownum_field/>
+    <header>Y</header>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <encoding/>
+    <newline_possible>N</newline_possible>
+    <schemaDefinition/>
+    <ignoreFields>N</ignoreFields>
+    <fields>
+      <field>
+        <name>﻿ID_Adr</name>
+        <length>4</length>
+        <type>String</type>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency>$</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+      </field>
+      <field>
+        <name>N</name>
+        <length>15</length>
+        <type>String</type>
+        <format>#</format>
+        <trim_type>none</trim_type>
+        <precision>0</precision>
+        <currency>$</currency>
+        <decimal>,</decimal>
+        <group> </group>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <length>19</length>
+        <type>String</type>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency>$</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <length>15</length>
+        <type>String</type>
+        <format>#</format>
+        <trim_type>none</trim_type>
+        <precision>0</precision>
+        <currency>$</currency>
+        <decimal>,</decimal>
+        <group> </group>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <length>15</length>
+        <type>Number</type>
+        <format>#.#</format>
+        <trim_type>none</trim_type>
+        <precision>1</precision>
+        <currency>$</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+      </field>
+    </fields>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>112</xloc>
+      <yloc>384</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>FilterRows</type>
+    <name>Filter rows N</name>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <operator>-</operator>
+        <leftvalue>N</leftvalue>
+        <function>REGEXP</function>
+        <value>
+          <name>constant</name>
+          <type>String</type>
+          <text>^[1-9][0-9]*$</text>
+          <length>-1</length>
+          <precision>-1</precision>
+          <isnull>N</isnull>
+          <mask/>
+        </value>
+        <conditions/>
+      </condition>
+    </compare>
+    <send_true_to>Valid N</send_true_to>
+    <send_false_to>Non valid N</send_false_to>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>288</xloc>
+      <yloc>384</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Constant</type>
+    <name>Valid N</name>
+    <fields>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>1</nullif>
+        <name>ok</name>
+        <type>Integer</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>432</xloc>
+      <yloc>304</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Constant</type>
+    <name>Non valid N</name>
+    <fields>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>0</nullif>
+        <name>ok</name>
+        <type>Integer</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>432</xloc>
+      <yloc>448</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>GroupBy</type>
+    <name>Group by N</name>
+    <all_rows>N</all_rows>
+    <directory>${java.io.tmpdir}</directory>
+    <prefix>grp</prefix>
+    <ignore_aggregate>N</ignore_aggregate>
+    <group/>
+    <fields>
+      <field>
+        <aggregate>total</aggregate>
+        <subject>N</subject>
+        <type>COUNT_ANY</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
+      <field>
+        <aggregate>ok</aggregate>
+        <subject>ok</subject>
+        <type>SUM</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
+    </fields>
+    <add_linenr>N</add_linenr>
+    <linenr_fieldname/>
+    <give_back_row>N</give_back_row>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>544</xloc>
+      <yloc>384</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Calculator</type>
+    <name>Calculator N</name>
+    <calculation>
+      <field_name>taux_N_valides</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>ok</field_a>
+      <field_b>total</field_b>
+      <field_c/>
+      <value_type/>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <failIfNoFile>Y</failIfNoFile>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>800</xloc>
+      <yloc>384</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Select values N</name>
+    <fields>
+      <select_unspecified>N</select_unspecified>
+      <meta>
+        <name>total</name>
+        <rename>total</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>672</xloc>
+      <yloc>384</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -322,38 +625,73 @@
   </transform>
   <order>
     <hop>
-      <from>S1_Consommation_Paris</from>
+      <from>S1_Consommation_Paris_Code_Postal</from>
       <to>Filter rows</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Filter rows</from>
-      <to>Valid</to>
+      <to>Valid pc</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Filter rows</from>
-      <to>Non valid</to>
+      <to>Non valid pc</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Valid</from>
-      <to>Group by</to>
+      <from>Valid pc</from>
+      <to>Group by pc</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Non valid</from>
-      <to>Group by</to>
+      <from>Non valid pc</from>
+      <to>Group by pc</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Group by</from>
+      <from>Group by pc</from>
       <to>Select values</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Select values</from>
       <to>Calculator</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S1_Consommation_Paris_N</from>
+      <to>Filter rows N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows N</from>
+      <to>Valid N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows N</from>
+      <to>Non valid N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Valid N</from>
+      <to>Group by N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Non valid N</from>
+      <to>Group by N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Group by N</from>
+      <to>Select values N</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Select values N</from>
+      <to>Calculator N</to>
       <enabled>Y</enabled>
     </hop>
   </order>
