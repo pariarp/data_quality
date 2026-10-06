@@ -115,8 +115,8 @@
         <conditions/>
       </condition>
     </compare>
-    <send_true_to>Add constants</send_true_to>
-    <send_false_to>Add constants 2</send_false_to>
+    <send_true_to>NOT NULL VALUES</send_true_to>
+    <send_false_to>NULL VALUES</send_false_to>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -131,7 +131,7 @@
   </transform>
   <transform>
     <type>Constant</type>
-    <name>Add constants</name>
+    <name>NOT NULL VALUES</name>
     <fields>
       <field>
         <currency/>
@@ -160,7 +160,7 @@
   </transform>
   <transform>
     <type>Constant</type>
-    <name>Add constants 2</name>
+    <name>NULL VALUES</name>
     <fields>
       <field>
         <currency/>
@@ -248,6 +248,60 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
+      <xloc>832</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Select values</name>
+    <fields>
+      <select_unspecified>N</select_unspecified>
+      <meta>
+        <name>remplis</name>
+        <rename>remplis</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>total</name>
+        <rename>total</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
       <xloc>720</xloc>
       <yloc>192</yloc>
     </GUI>
@@ -264,28 +318,33 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Add constants</from>
+      <from>NOT NULL VALUES</from>
       <to>Group by</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Add constants 2</from>
+      <from>NULL VALUES</from>
       <to>Group by</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows</from>
+      <to>NOT NULL VALUES</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows</from>
+      <to>NULL VALUES</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Group by</from>
+      <to>Select values</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Select values</from>
       <to>Calculator</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Filter rows</from>
-      <to>Add constants</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Filter rows</from>
-      <to>Add constants 2</to>
       <enabled>Y</enabled>
     </hop>
   </order>
