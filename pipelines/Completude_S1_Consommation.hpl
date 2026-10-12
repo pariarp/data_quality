@@ -48,14 +48,14 @@
       </field>
       <field>
         <name>N</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
+        <length>3</length>
+        <type>String</type>
+        <format/>
         <trim_type>none</trim_type>
-        <precision>0</precision>
+        <precision>-1</precision>
         <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
+        <decimal>.</decimal>
+        <group>,</group>
       </field>
       <field>
         <name>Nom_Rue</name>
