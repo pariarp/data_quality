@@ -201,7 +201,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>480</xloc>
+      <xloc>640</xloc>
       <yloc>208</yloc>
     </GUI>
     <partitioning>
@@ -233,7 +233,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>464</xloc>
       <yloc>144</yloc>
     </GUI>
     <partitioning>
@@ -265,7 +265,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>464</xloc>
       <yloc>272</yloc>
     </GUI>
     <partitioning>
@@ -329,7 +329,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>480</xloc>
+      <xloc>640</xloc>
       <yloc>368</yloc>
     </GUI>
     <partitioning>
@@ -369,7 +369,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>656</xloc>
+      <xloc>816</xloc>
       <yloc>368</yloc>
     </GUI>
     <partitioning>
@@ -409,7 +409,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>816</xloc>
+      <xloc>976</xloc>
       <yloc>208</yloc>
     </GUI>
     <partitioning>
@@ -435,7 +435,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1104</xloc>
+      <xloc>1264</xloc>
       <yloc>304</yloc>
     </GUI>
     <partitioning>
@@ -631,7 +631,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>480</xloc>
+      <xloc>640</xloc>
       <yloc>528</yloc>
     </GUI>
     <partitioning>
@@ -663,7 +663,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>464</xloc>
       <yloc>464</yloc>
     </GUI>
     <partitioning>
@@ -695,7 +695,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>464</xloc>
       <yloc>592</yloc>
     </GUI>
     <partitioning>
@@ -735,7 +735,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>816</xloc>
+      <xloc>976</xloc>
       <yloc>528</yloc>
     </GUI>
     <partitioning>
@@ -761,7 +761,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1120</xloc>
+      <xloc>1280</xloc>
       <yloc>464</yloc>
     </GUI>
     <partitioning>
@@ -776,7 +776,7 @@
     <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>816</xloc>
+      <xloc>976</xloc>
       <yloc>368</yloc>
     </GUI>
     <partitioning>
@@ -787,7 +787,7 @@
   </transform>
   <transform>
     <type>SortRows</type>
-    <name>UNION</name>
+    <name>Sort Result Union</name>
     <fields>
       <field>
         <name>CSP</name>
@@ -808,8 +808,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1296</xloc>
-      <yloc>400</yloc>
+      <xloc>1760</xloc>
+      <yloc>368</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -847,8 +847,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1728</xloc>
-      <yloc>512</yloc>
+      <xloc>2048</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -933,8 +933,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1136</xloc>
-      <yloc>608</yloc>
+      <xloc>1280</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -965,8 +965,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1296</xloc>
-      <yloc>608</yloc>
+      <xloc>1616</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -989,8 +989,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1440</xloc>
-      <yloc>512</yloc>
+      <xloc>1760</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1029,8 +1029,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1584</xloc>
-      <yloc>512</yloc>
+      <xloc>1904</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1058,8 +1058,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1840</xloc>
-      <yloc>512</yloc>
+      <xloc>2160</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1089,8 +1089,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1968</xloc>
-      <yloc>512</yloc>
+      <xloc>2288</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1100,7 +1100,7 @@
   </transform>
   <transform>
     <type>SelectValues</type>
-    <name>Select values</name>
+    <name>Projection</name>
     <fields>
       <field>
         <name>﻿ID_CSP</name>
@@ -1125,8 +1125,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2080</xloc>
-      <yloc>512</yloc>
+      <xloc>2400</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1172,8 +1172,302 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2208</xloc>
-      <yloc>512</yloc>
+      <xloc>2528</xloc>
+      <yloc>560</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection S1PP</name>
+    <fields>
+      <field>
+        <name>Adresse</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>304</xloc>
+      <yloc>144</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection S1CP</name>
+    <fields>
+      <field>
+        <name>Code_Postal</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>﻿ID_Adr</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>304</xloc>
+      <yloc>272</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection S2PE</name>
+    <fields>
+      <field>
+        <name>Adresse</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>304</xloc>
+      <yloc>464</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection S2CE</name>
+    <fields>
+      <field>
+        <name>Code_Postal</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>﻿ID_Adr</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>304</xloc>
+      <yloc>592</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection ResultJoin S1PP,S1CP</name>
+    <fields>
+      <field>
+        <name>CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>816</xloc>
+      <yloc>96</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection ResultJoin S2PE,S2CE</name>
+    <fields>
+      <field>
+        <name>CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>816</xloc>
+      <yloc>640</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</name>
+    <fields>
+      <field>
+        <name>CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>ID_Iris</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1456</xloc>
+      <yloc>368</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Projection S3_CSP</name>
+    <fields>
+      <field>
+        <name>﻿ID_CSP</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Salaire_Moyen</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1456</xloc>
+      <yloc>560</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1182,16 +1476,6 @@
     <attributes/>
   </transform>
   <order>
-    <hop>
-      <from>S1_Population_Paris</from>
-      <to>Sort S1_Population_Paris</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S1_Consommation_Paris</from>
-      <to>Sort S1_Consommation_Paris</to>
-      <enabled>Y</enabled>
-    </hop>
     <hop>
       <from>Sort S1_Population_Paris</from>
       <to>JOIN Population, Consommation for Paris</to>
@@ -1208,28 +1492,8 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>JOIN Population, Consommation for Paris</from>
-      <to>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
       <from>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</from>
       <to>JOIN ResultJoin, IRIS for Paris</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S2_Consommation_Evry</from>
-      <to>Sort S2_Consommation_Evry</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S2_Population_Evry</from>
-      <to>Sort S2_Population_Evry</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>JOIN Population, Consommation for Evry</from>
-      <to>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </to>
       <enabled>Y</enabled>
     </hop>
     <hop>
@@ -1263,22 +1527,7 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>JOIN ResultJoin, IRIS for Paris</from>
-      <to>UNION</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>JOIN ResultJoin, IRIS for Evry</from>
-      <to>UNION</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S3_CSP</from>
-      <to>Sort S3_CSP</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>UNION</from>
+      <from>Sort Result Union</from>
       <to>Merge join</to>
       <enabled>Y</enabled>
     </hop>
@@ -1309,12 +1558,97 @@
     </hop>
     <hop>
       <from>Calculator</from>
-      <to>Select values</to>
+      <to>Projection</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Select values</from>
+      <from>Projection</from>
       <to>Text file output</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S1_Population_Paris</from>
+      <to>Projection S1PP</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection S1PP</from>
+      <to>Sort S1_Population_Paris</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S1_Consommation_Paris</from>
+      <to>Projection S1CP</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection S1CP</from>
+      <to>Sort S1_Consommation_Paris</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S2_Population_Evry</from>
+      <to>Projection S2PE</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection S2PE</from>
+      <to>Sort S2_Population_Evry</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S2_Consommation_Evry</from>
+      <to>Projection S2CE</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection S2CE</from>
+      <to>Sort S2_Consommation_Evry</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN Population, Consommation for Paris</from>
+      <to>Projection ResultJoin S1PP,S1CP</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection ResultJoin S1PP,S1CP</from>
+      <to>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN Population, Consommation for Evry</from>
+      <to>Projection ResultJoin S2PE,S2CE</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection ResultJoin S2PE,S2CE</from>
+      <to>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN ResultJoin, IRIS for Paris</from>
+      <to>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN ResultJoin, IRIS for Evry</from>
+      <to>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</from>
+      <to>Sort Result Union</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S3_CSP</from>
+      <to>Projection S3_CSP</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Projection S3_CSP</from>
+      <to>Sort S3_CSP</to>
       <enabled>Y</enabled>
     </hop>
   </order>
