@@ -166,7 +166,7 @@
   </transform>
   <transform>
     <type>StreamLookup</type>
-    <name>Stream lookup</name>
+    <name>Semi-Jointure sur Ville,Rue</name>
     <from>S4_IRIS</from>
     <input_sorted>N</input_sorted>
     <preserve_memory>Y</preserve_memory>
@@ -202,7 +202,7 @@
   </transform>
   <transform>
     <type>FilterRows</type>
-    <name>Filter rows</name>
+    <name>ID_IRIS not null</name>
     <compare>
       <condition>
         <negated>N</negated>
@@ -212,8 +212,7 @@
         <conditions/>
       </condition>
     </compare>
-    <send_true_to>Sort rows</send_true_to>
-    <send_false_to>Not valid</send_false_to>
+    <send_true_to>Sort ID_IRIS</send_true_to>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -228,11 +227,11 @@
   </transform>
   <transform>
     <type>SortRows</type>
-    <name>Sort rows</name>
+    <name>Sort ID_IRIS</name>
     <fields>
       <field>
         <name>ID_Iris</name>
-        <ascending>Y</ascending>
+        <ascending>N</ascending>
         <case_sensitive>N</case_sensitive>
         <collator_enabled>N</collator_enabled>
         <collator_strength>0</collator_strength>
@@ -296,7 +295,7 @@
   </transform>
   <transform>
     <type>Constant</type>
-    <name>Add constants</name>
+    <name>Jours/année</name>
     <fields>
       <field>
         <currency/>
@@ -356,7 +355,7 @@
   </transform>
   <transform>
     <type>SelectValues</type>
-    <name>Select values</name>
+    <name>Projection</name>
     <fields>
       <field>
         <name>ID_Iris</name>
@@ -434,46 +433,46 @@
   <order>
     <hop>
       <from>S1_Consommation_Paris</from>
-      <to>Stream lookup</to>
+      <to>Semi-Jointure sur Ville,Rue</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>S4_IRIS</from>
-      <to>Stream lookup</to>
+      <to>Semi-Jointure sur Ville,Rue</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Stream lookup</from>
-      <to>Filter rows</to>
+      <from>Semi-Jointure sur Ville,Rue</from>
+      <to>ID_IRIS not null</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Filter rows</from>
-      <to>Sort rows</to>
+      <from>ID_IRIS not null</from>
+      <to>Sort ID_IRIS</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Sort rows</from>
+      <from>Sort ID_IRIS</from>
       <to>Group by</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Group by</from>
-      <to>Add constants</to>
+      <to>Jours/année</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Add constants</from>
+      <from>Jours/année</from>
       <to>Calculator</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Calculator</from>
-      <to>Select values</to>
+      <to>Projection</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Select values</from>
+      <from>Projection</from>
       <to>Text file output</to>
       <enabled>Y</enabled>
     </hop>
