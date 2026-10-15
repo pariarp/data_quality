@@ -276,176 +276,6 @@
   </transform>
   <transform>
     <type>CSVInput</type>
-    <name>S4_IRIS</name>
-    <filename>${PROJECT_HOME}/input/S4_IRIS.csv</filename>
-    <include_filename>N</include_filename>
-    <rownum_field/>
-    <header>Y</header>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <buffer_size>50000</buffer_size>
-    <lazy_conversion>N</lazy_conversion>
-    <add_filename_result>N</add_filename_result>
-    <parallel>N</parallel>
-    <encoding/>
-    <newline_possible>N</newline_possible>
-    <schemaDefinition/>
-    <ignoreFields>N</ignoreFields>
-    <fields>
-      <field>
-        <name>﻿ID_Rue</name>
-        <length>22</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-      </field>
-      <field>
-        <name>ID_Ville</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
-        <trim_type>none</trim_type>
-        <precision>0</precision>
-        <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
-      </field>
-      <field>
-        <name>ID_Iris</name>
-        <length>9</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-      </field>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>640</xloc>
-      <yloc>368</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>SortRows</type>
-    <name>Sort S4_IRIS</name>
-    <fields>
-      <field>
-        <name>ID_Ville</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>﻿ID_Rue</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-    </fields>
-    <directory>${java.io.tmpdir}</directory>
-    <sort_prefix>out</sort_prefix>
-    <sort_size>1000000</sort_size>
-    <free_memory/>
-    <unique_rows>N</unique_rows>
-    <compress>N</compress>
-    <compress_variables/>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>816</xloc>
-      <yloc>368</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>SortRows</type>
-    <name>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</name>
-    <fields>
-      <field>
-        <name>Code_Postal</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>Nom_Rue</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-    </fields>
-    <directory>${java.io.tmpdir}</directory>
-    <sort_prefix>out</sort_prefix>
-    <sort_size>1000000</sort_size>
-    <free_memory/>
-    <unique_rows>N</unique_rows>
-    <compress>N</compress>
-    <compress_variables/>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>976</xloc>
-      <yloc>208</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>MergeJoin</type>
-    <name>JOIN ResultJoin, IRIS for Paris</name>
-    <join_type>INNER</join_type>
-    <transform1>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</transform1>
-    <transform2>ALL DATA</transform2>
-    <keys_1>
-      <key>Code_Postal</key>
-      <key>Nom_Rue</key>
-    </keys_1>
-    <keys_2>
-      <key>ID_Ville</key>
-      <key>﻿ID_Rue</key>
-    </keys_2>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>1264</xloc>
-      <yloc>304</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>CSVInput</type>
     <name>S2_Consommation_Evry</name>
     <filename>${PROJECT_HOME}/input/S2_Consommation_Evry.csv</filename>
     <include_filename>N</include_filename>
@@ -706,87 +536,6 @@
   </transform>
   <transform>
     <type>SortRows</type>
-    <name>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </name>
-    <fields>
-      <field>
-        <name>Code_Postal</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-      <field>
-        <name>Nom_Rue</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
-      </field>
-    </fields>
-    <directory>${java.io.tmpdir}</directory>
-    <sort_prefix>out</sort_prefix>
-    <sort_size>1000000</sort_size>
-    <free_memory/>
-    <unique_rows>N</unique_rows>
-    <compress>N</compress>
-    <compress_variables/>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>976</xloc>
-      <yloc>528</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>MergeJoin</type>
-    <name>JOIN ResultJoin, IRIS for Evry</name>
-    <join_type>INNER</join_type>
-    <transform1>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </transform1>
-    <transform2>ALL DATA</transform2>
-    <keys_1>
-      <key>Code_Postal</key>
-      <key>Nom_Rue</key>
-    </keys_1>
-    <keys_2>
-      <key>ID_Ville</key>
-      <key>﻿ID_Rue</key>
-    </keys_2>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>1280</xloc>
-      <yloc>464</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>RowsToResult</type>
-    <name>ALL DATA</name>
-    <distribute>N</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>976</xloc>
-      <yloc>368</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>SortRows</type>
     <name>Sort Result Union</name>
     <fields>
       <field>
@@ -808,7 +557,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1760</xloc>
+      <xloc>1184</xloc>
       <yloc>368</yloc>
     </GUI>
     <partitioning>
@@ -847,94 +596,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2048</xloc>
-      <yloc>560</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>CSVInput</type>
-    <name>S3_CSP</name>
-    <filename>${PROJECT_HOME}/input/S3_CSP.csv</filename>
-    <include_filename>N</include_filename>
-    <rownum_field/>
-    <header>Y</header>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <buffer_size>50000</buffer_size>
-    <lazy_conversion>N</lazy_conversion>
-    <add_filename_result>N</add_filename_result>
-    <parallel>N</parallel>
-    <encoding/>
-    <newline_possible>N</newline_possible>
-    <schemaDefinition/>
-    <ignoreFields>N</ignoreFields>
-    <fields>
-      <field>
-        <name>﻿ID_CSP</name>
-        <length>5</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-      </field>
-      <field>
-        <name>Desc</name>
-        <length>49</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
-      </field>
-      <field>
-        <name>Salaire_Moyen</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
-        <trim_type>none</trim_type>
-        <precision>0</precision>
-        <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
-      </field>
-      <field>
-        <name>Salaire_Min</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
-        <trim_type>none</trim_type>
-        <precision>0</precision>
-        <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
-      </field>
-      <field>
-        <name>Salaire_Max</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
-        <trim_type>none</trim_type>
-        <precision>0</precision>
-        <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
-      </field>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>1280</xloc>
-      <yloc>560</yloc>
+      <xloc>1472</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -965,8 +628,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1616</xloc>
-      <yloc>560</yloc>
+      <xloc>1040</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -978,7 +641,7 @@
     <type>MergeJoin</type>
     <name>Merge join</name>
     <join_type>INNER</join_type>
-    <transform1>UNION</transform1>
+    <transform1>Sort Result Union</transform1>
     <transform2>Sort S3_CSP</transform2>
     <keys_1>
       <key>CSP</key>
@@ -989,8 +652,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1760</xloc>
-      <yloc>560</yloc>
+      <xloc>1184</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1029,8 +692,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1904</xloc>
-      <yloc>560</yloc>
+      <xloc>1328</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1049,7 +712,7 @@
         <nullif>365</nullif>
         <name>jours</name>
         <type>Number</type>
-        <format/>
+        <format>0.00</format>
         <length>-1</length>
         <precision>-1</precision>
         <set_empty_string>N</set_empty_string>
@@ -1058,8 +721,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2160</xloc>
-      <yloc>560</yloc>
+      <xloc>1584</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1089,8 +752,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2288</xloc>
-      <yloc>560</yloc>
+      <xloc>1712</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1115,8 +778,8 @@
         <precision>-2</precision>
       </field>
       <field>
-        <name>avg_kwj</name>
-        <rename>Consommation_moyenne_annuelle</rename>
+        <name>Consommation_moyenne_annuelle</name>
+        <rename/>
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -1125,8 +788,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2400</xloc>
-      <yloc>560</yloc>
+      <xloc>1824</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1172,8 +835,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2528</xloc>
-      <yloc>560</yloc>
+      <xloc>1952</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1327,100 +990,10 @@
   </transform>
   <transform>
     <type>SelectValues</type>
-    <name>Projection ResultJoin S1PP,S1CP</name>
+    <name>UNION</name>
     <fields>
       <field>
         <name>CSP</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>Code_Postal</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>NB_KW_Jour</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>Nom_Rue</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <select_unspecified>N</select_unspecified>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>816</xloc>
-      <yloc>96</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>SelectValues</type>
-    <name>Projection ResultJoin S2PE,S2CE</name>
-    <fields>
-      <field>
-        <name>CSP</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>Code_Postal</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>NB_KW_Jour</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>Nom_Rue</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <select_unspecified>N</select_unspecified>
-    </fields>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>816</xloc>
-      <yloc>640</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>SelectValues</type>
-    <name>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</name>
-    <fields>
-      <field>
-        <name>CSP</name>
-        <rename/>
-        <length>-2</length>
-        <precision>-2</precision>
-      </field>
-      <field>
-        <name>ID_Iris</name>
         <rename/>
         <length>-2</length>
         <precision>-2</precision>
@@ -1436,7 +1009,7 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1456</xloc>
+      <xloc>880</xloc>
       <yloc>368</yloc>
     </GUI>
     <partitioning>
@@ -1466,8 +1039,94 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1456</xloc>
-      <yloc>560</yloc>
+      <xloc>928</xloc>
+      <yloc>528</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>CSVInput</type>
+    <name>S3_CSP</name>
+    <filename>${PROJECT_HOME}/input/S3_CSP.csv</filename>
+    <include_filename>N</include_filename>
+    <rownum_field/>
+    <header>Y</header>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <encoding/>
+    <newline_possible>N</newline_possible>
+    <schemaDefinition/>
+    <ignoreFields>N</ignoreFields>
+    <fields>
+      <field>
+        <name>﻿ID_CSP</name>
+        <length>5</length>
+        <type>String</type>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency>$</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+      </field>
+      <field>
+        <name>Desc</name>
+        <length>49</length>
+        <type>String</type>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency>$</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+      </field>
+      <field>
+        <name>Salaire_Moyen</name>
+        <length>15</length>
+        <type>Integer</type>
+        <format>#</format>
+        <trim_type>none</trim_type>
+        <precision>0</precision>
+        <currency>$</currency>
+        <decimal>,</decimal>
+        <group> </group>
+      </field>
+      <field>
+        <name>Salaire_Min</name>
+        <length>15</length>
+        <type>Integer</type>
+        <format>#</format>
+        <trim_type>none</trim_type>
+        <precision>0</precision>
+        <currency>$</currency>
+        <decimal>,</decimal>
+        <group> </group>
+      </field>
+      <field>
+        <name>Salaire_Max</name>
+        <length>15</length>
+        <type>Integer</type>
+        <format>#</format>
+        <trim_type>none</trim_type>
+        <precision>0</precision>
+        <currency>$</currency>
+        <decimal>,</decimal>
+        <group> </group>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>800</xloc>
+      <yloc>528</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1487,16 +1146,6 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>S4_IRIS</from>
-      <to>Sort S4_IRIS</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</from>
-      <to>JOIN ResultJoin, IRIS for Paris</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
       <from>Sort S2_Population_Evry</from>
       <to>JOIN Population, Consommation for Evry</to>
       <enabled>Y</enabled>
@@ -1504,36 +1153,6 @@
     <hop>
       <from>Sort S2_Consommation_Evry</from>
       <to>JOIN Population, Consommation for Evry</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Sort S4_IRIS</from>
-      <to>ALL DATA</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>ALL DATA</from>
-      <to>JOIN ResultJoin, IRIS for Paris</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>ALL DATA</from>
-      <to>JOIN ResultJoin, IRIS for Evry</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </from>
-      <to>JOIN ResultJoin, IRIS for Evry</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Sort Result Union</from>
-      <to>Merge join</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Sort S3_CSP</from>
-      <to>Merge join</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
@@ -1607,48 +1226,38 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>JOIN Population, Consommation for Paris</from>
-      <to>Projection ResultJoin S1PP,S1CP</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Projection ResultJoin S1PP,S1CP</from>
-      <to>Sort ResultJoin(S1_Population_Paris, S1_Consommation_Paris)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>JOIN Population, Consommation for Evry</from>
-      <to>Projection ResultJoin S2PE,S2CE</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Projection ResultJoin S2PE,S2CE</from>
-      <to>Sort ResultJoin(S2_Population_Evry, S2_Consommation_Evry) </to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>JOIN ResultJoin, IRIS for Paris</from>
-      <to>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>JOIN ResultJoin, IRIS for Evry</from>
-      <to>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>UNION + Projection ResultJoin(IRIS,Populations,Consommations)</from>
+      <from>UNION</from>
       <to>Sort Result Union</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S3_CSP</from>
-      <to>Projection S3_CSP</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Projection S3_CSP</from>
       <to>Sort S3_CSP</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN Population, Consommation for Paris</from>
+      <to>UNION</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>JOIN Population, Consommation for Evry</from>
+      <to>UNION</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sort Result Union</from>
+      <to>Merge join</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sort S3_CSP</from>
+      <to>Merge join</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S3_CSP</from>
+      <to>Projection S3_CSP</to>
       <enabled>Y</enabled>
     </hop>
   </order>
