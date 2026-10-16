@@ -91,8 +91,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>176</xloc>
-      <yloc>160</yloc>
+      <xloc>144</xloc>
+      <yloc>176</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -155,69 +155,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>176</xloc>
+      <xloc>144</xloc>
       <yloc>256</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>StreamLookup</type>
-    <name>Semi-Jointure sur Ville,Rue</name>
-    <from>S4_IRIS</from>
-    <input_sorted>N</input_sorted>
-    <preserve_memory>Y</preserve_memory>
-    <sorted_list>N</sorted_list>
-    <integer_pair>N</integer_pair>
-    <lookup>
-      <key>
-        <name>Code_Postal</name>
-        <field>ID_Ville</field>
-      </key>
-      <key>
-        <name>Nom_Rue</name>
-        <field>﻿ID_Rue</field>
-      </key>
-      <value>
-        <name>ID_Iris</name>
-        <rename>ID_Iris</rename>
-        <default/>
-        <type>None</type>
-      </value>
-    </lookup>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>336</xloc>
-      <yloc>208</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>FilterRows</type>
-    <name>ID_IRIS not null</name>
-    <compare>
-      <condition>
-        <negated>N</negated>
-        <operator>-</operator>
-        <leftvalue>ID_Iris</leftvalue>
-        <function>IS NOT NULL</function>
-        <conditions/>
-      </condition>
-    </compare>
-    <send_true_to>Sort ID_IRIS</send_true_to>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>464</xloc>
-      <yloc>208</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -248,8 +187,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>576</xloc>
-      <yloc>208</yloc>
+      <xloc>672</xloc>
+      <yloc>224</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -284,8 +223,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>688</xloc>
-      <yloc>208</yloc>
+      <xloc>784</xloc>
+      <yloc>224</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -313,8 +252,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>800</xloc>
-      <yloc>208</yloc>
+      <xloc>896</xloc>
+      <yloc>224</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -344,8 +283,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>800</xloc>
-      <yloc>320</yloc>
+      <xloc>896</xloc>
+      <yloc>336</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -374,8 +313,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>688</xloc>
-      <yloc>320</yloc>
+      <xloc>784</xloc>
+      <yloc>336</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -421,8 +360,114 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>576</xloc>
-      <yloc>320</yloc>
+      <xloc>672</xloc>
+      <yloc>336</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>MergeJoin</type>
+    <name>Jointure (S1_Consommation_Paris, S4_IRIS)</name>
+    <join_type>INNER</join_type>
+    <transform1>Consommation sorted</transform1>
+    <transform2>IRIS sorted</transform2>
+    <keys_1>
+      <key>Code_Postal</key>
+      <key>Nom_Rue</key>
+    </keys_1>
+    <keys_2>
+      <key>ID_Ville</key>
+      <key>﻿ID_Rue</key>
+    </keys_2>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>480</xloc>
+      <yloc>224</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SortRows</type>
+    <name>Sort S1_Consommation_Paris</name>
+    <fields>
+      <field>
+        <name>Code_Postal</name>
+        <ascending>N</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <ascending>N</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+    </fields>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory/>
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <compress_variables/>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>320</xloc>
+      <yloc>176</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SortRows</type>
+    <name>Sort S4_IRIS</name>
+    <fields>
+      <field>
+        <name>ID_Ville</name>
+        <ascending>N</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+      <field>
+        <name>﻿ID_Rue</name>
+        <ascending>N</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+    </fields>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory/>
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <compress_variables/>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>320</xloc>
+      <yloc>256</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -431,26 +476,6 @@
     <attributes/>
   </transform>
   <order>
-    <hop>
-      <from>S1_Consommation_Paris</from>
-      <to>Semi-Jointure sur Ville,Rue</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S4_IRIS</from>
-      <to>Semi-Jointure sur Ville,Rue</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Semi-Jointure sur Ville,Rue</from>
-      <to>ID_IRIS not null</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>ID_IRIS not null</from>
-      <to>Sort ID_IRIS</to>
-      <enabled>Y</enabled>
-    </hop>
     <hop>
       <from>Sort ID_IRIS</from>
       <to>Group by</to>
@@ -474,6 +499,31 @@
     <hop>
       <from>Projection</from>
       <to>Text file output</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S1_Consommation_Paris</from>
+      <to>Sort S1_Consommation_Paris</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S4_IRIS</from>
+      <to>Sort S4_IRIS</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sort S1_Consommation_Paris</from>
+      <to>Jointure (S1_Consommation_Paris, S4_IRIS)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sort S4_IRIS</from>
+      <to>Jointure (S1_Consommation_Paris, S4_IRIS)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Jointure (S1_Consommation_Paris, S4_IRIS)</from>
+      <to>Sort ID_IRIS</to>
       <enabled>Y</enabled>
     </hop>
   </order>
