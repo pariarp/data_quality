@@ -4,7 +4,6 @@
   "dataSetsCsvFolder" : "${PROJECT_HOME}/datasets",
   "enforcingExecutionInHome" : true,
   "autoExportMetadataFilename" : "metadata.json",
-  "parentProjectName" : "default",
   "config" : {
     "variables" : [ ]
   }
