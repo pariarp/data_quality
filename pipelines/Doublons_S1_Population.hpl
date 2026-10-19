@@ -16,7 +16,7 @@
   </info>
   <transform>
     <type>CSVInput</type>
-    <name>CSV file input</name>
+    <name>S1_Population_Paris</name>
     <filename>${PROJECT_HOME}/input/S1_Population_Paris.csv</filename>
     <include_filename>N</include_filename>
     <rownum_field/>
@@ -367,7 +367,7 @@
   </transform>
   <order>
     <hop>
-      <from>CSV file input</from>
+      <from>S1_Population_Paris</from>
       <to>Sort rows</to>
       <enabled>Y</enabled>
     </hop>
@@ -382,7 +382,7 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>CSV file input</from>
+      <from>S1_Population_Paris</from>
       <to>Calcul_nb_total</to>
       <enabled>Y</enabled>
     </hop>
