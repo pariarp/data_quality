@@ -15,62 +15,38 @@
     <modified_date>2026/10/17 14:51:03.089</modified_date>
   </info>
   <transform>
-    <type>CSVInput</type>
-    <name>S4_IRIS</name>
-    <filename>${PROJECT_HOME}/input/S4_IRIS.csv</filename>
-    <include_filename>N</include_filename>
-    <rownum_field/>
-    <header>Y</header>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <buffer_size>50000</buffer_size>
-    <lazy_conversion>N</lazy_conversion>
-    <add_filename_result>N</add_filename_result>
-    <parallel>N</parallel>
-    <encoding/>
-    <newline_possible>N</newline_possible>
-    <schemaDefinition/>
-    <ignoreFields>N</ignoreFields>
+    <type>SortRows</type>
+    <name>Sort rows</name>
     <fields>
       <field>
-        <name>﻿ID_Rue</name>
-        <length>22</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
+        <name>ID_Rue</name>
+        <ascending>Y</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
       </field>
       <field>
         <name>ID_Ville</name>
-        <length>15</length>
-        <type>Integer</type>
-        <format>#</format>
-        <trim_type>none</trim_type>
-        <precision>0</precision>
-        <currency>$</currency>
-        <decimal>,</decimal>
-        <group> </group>
-      </field>
-      <field>
-        <name>ID_Iris</name>
-        <length>9</length>
-        <type>String</type>
-        <format/>
-        <trim_type>none</trim_type>
-        <precision>-1</precision>
-        <currency>$</currency>
-        <decimal>.</decimal>
-        <group>,</group>
+        <ascending>Y</ascending>
+        <case_sensitive>N</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
       </field>
     </fields>
-    <distribute>N</distribute>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory/>
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <compress_variables/>
+    <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>272</xloc>
-      <yloc>224</yloc>
+      <xloc>1184</xloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -80,14 +56,14 @@
   </transform>
   <transform>
     <type>GroupBy</type>
-    <name>Group by</name>
+    <name>Group by ID_rue,ville</name>
     <all_rows>N</all_rows>
     <directory>${java.io.tmpdir}</directory>
     <prefix>grp</prefix>
     <ignore_aggregate>N</ignore_aggregate>
     <group>
       <field>
-        <name>﻿ID_Rue</name>
+        <name>ID_Rue</name>
       </field>
       <field>
         <name>ID_Ville</name>
@@ -105,11 +81,11 @@
     <add_linenr>N</add_linenr>
     <linenr_fieldname/>
     <give_back_row>N</give_back_row>
-    <distribute>Y</distribute>
+    <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>608</xloc>
-      <yloc>160</yloc>
+      <xloc>1392</xloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -119,7 +95,7 @@
   </transform>
   <transform>
     <type>GroupBy</type>
-    <name>Calcule_nb_distincts</name>
+    <name>Calcule_nb_distincts_total</name>
     <all_rows>N</all_rows>
     <directory>${java.io.tmpdir}</directory>
     <prefix>grp</prefix>
@@ -133,35 +109,10 @@
         <valuefield/>
         <orderfield/>
       </field>
-    </fields>
-    <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
-    <give_back_row>N</give_back_row>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>784</xloc>
-      <yloc>160</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>GroupBy</type>
-    <name>Calcul_nb_total</name>
-    <all_rows>N</all_rows>
-    <directory>${java.io.tmpdir}</directory>
-    <prefix>grp</prefix>
-    <ignore_aggregate>N</ignore_aggregate>
-    <group/>
-    <fields>
       <field>
         <aggregate>nb_total</aggregate>
-        <subject/>
-        <type>COUNT_ANY</type>
+        <subject>nb_occurrence</subject>
+        <type>SUM</type>
         <valuefield/>
         <orderfield/>
       </field>
@@ -172,34 +123,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>784</xloc>
-      <yloc>304</yloc>
-    </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <attributes/>
-  </transform>
-  <transform>
-    <type>JoinRows</type>
-    <name>Join rows (cartesian product)</name>
-    <directory>%%java.io.tmpdir%%</directory>
-    <prefix>out</prefix>
-    <cache_size>500</cache_size>
-    <compare>
-      <condition>
-        <negated>N</negated>
-        <operator>-</operator>
-        <function>=</function>
-        <conditions/>
-      </condition>
-    </compare>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
-      <xloc>1008</xloc>
-      <yloc>256</yloc>
+      <xloc>1648</xloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -229,8 +154,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1376</xloc>
-      <yloc>256</yloc>
+      <xloc>2112</xloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -283,8 +208,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1200</xloc>
-      <yloc>256</yloc>
+      <xloc>1872</xloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -293,38 +218,149 @@
     <attributes/>
   </transform>
   <transform>
-    <type>SortRows</type>
-    <name>Sort rows</name>
+    <type>ExcelInput</type>
+    <name>S4 — IRIS</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask/>
+      <exclude_filemask/>
+      <file_required/>
+      <include_subfolders/>
+    </file>
+    <filefield/>
+    <sheets>
+      <sheet>
+        <name>IRIS</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield/>
+    <header>Y</header>
+    <schema_definition/>
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield/>
+    <sheetrownumfield/>
+    <limit>0</limit>
     <fields>
       <field>
-        <name>﻿ID_Rue</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
+        <name>ID_Rue</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
       </field>
       <field>
         <name>ID_Ville</name>
-        <ascending>Y</ascending>
-        <case_sensitive>N</case_sensitive>
-        <collator_enabled>N</collator_enabled>
-        <collator_strength>0</collator_strength>
-        <presorted>N</presorted>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>ID_IRIS</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
       </field>
     </fields>
-    <directory>${java.io.tmpdir}</directory>
-    <sort_prefix>out</sort_prefix>
-    <sort_size>1000000</sort_size>
-    <free_memory/>
-    <unique_rows>N</unique_rows>
-    <compress>N</compress>
-    <compress_variables/>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory/>
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory/>
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory/>
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field/>
+    <accept_transform_name/>
+    <encoding/>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName/>
+    <pathFieldName/>
+    <hiddenFieldName/>
+    <lastModificationTimeFieldName/>
+    <uriNameFieldName/>
+    <rootUriNameFieldName/>
+    <extensionFieldName/>
+    <sizeFieldName/>
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>464</xloc>
-      <yloc>160</yloc>
+      <xloc>976</xloc>
+      <yloc>112</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>FilterRows</type>
+    <name>Filter rows</name>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <operator>-</operator>
+        <leftvalue>nb_occurrence</leftvalue>
+        <function>&gt;</function>
+        <value>
+          <name>constant</name>
+          <type>Integer</type>
+          <text>1</text>
+          <length>-1</length>
+          <precision>0</precision>
+          <isnull>N</isnull>
+          <mask>####0;-####0</mask>
+        </value>
+        <conditions/>
+      </condition>
+    </compare>
+    <send_true_to>Dummy (do nothing)</send_true_to>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1392</xloc>
+      <yloc>288</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Dummy</type>
+    <name>Dummy (do nothing)</name>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1664</xloc>
+      <yloc>288</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -334,22 +370,12 @@
   </transform>
   <order>
     <hop>
-      <from>Group by</from>
-      <to>Calcule_nb_distincts</to>
+      <from>Group by ID_rue,ville</from>
+      <to>Calcule_nb_distincts_total</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Calcule_nb_distincts</from>
-      <to>Join rows (cartesian product)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Calcul_nb_total</from>
-      <to>Join rows (cartesian product)</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Join rows (cartesian product)</from>
+      <from>Calcule_nb_distincts_total</from>
       <to>Select values</to>
       <enabled>Y</enabled>
     </hop>
@@ -359,18 +385,23 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Sort rows</from>
-      <to>Group by</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>S4_IRIS</from>
+      <from>S4 — IRIS</from>
       <to>Sort rows</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>S4_IRIS</from>
-      <to>Calcul_nb_total</to>
+      <from>Sort rows</from>
+      <to>Group by ID_rue,ville</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Group by ID_rue,ville</from>
+      <to>Filter rows</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows</from>
+      <to>Dummy (do nothing)</to>
       <enabled>Y</enabled>
     </hop>
   </order>
