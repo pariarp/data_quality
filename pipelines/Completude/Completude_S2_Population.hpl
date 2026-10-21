@@ -61,6 +61,13 @@
         <valuefield>1</valuefield>
         <orderfield/>
       </field>
+      <field>
+        <aggregate>nb_tuples_complets</aggregate>
+        <subject>tuple_complet</subject>
+        <type>SUM</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
     </fields>
     <add_linenr>N</add_linenr>
     <linenr_fieldname/>
@@ -129,6 +136,21 @@
       <field_name>taux_csp</field_name>
       <calc_type>DIVIDE</calc_type>
       <field_a>csp_remplis</field_a>
+      <field_b>total</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <calculation>
+      <field_name>completude_table</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>nb_tuples_complets</field_a>
       <field_b>total</field_b>
       <field_c/>
       <value_type>Number</value_type>
@@ -233,6 +255,24 @@
       <meta>
         <name>total</name>
         <rename>total</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>nb_tuples_complets</name>
+        <rename>nb_tuples_complets</rename>
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
@@ -378,7 +418,33 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>112</xloc>
+      <xloc>16</xloc>
+      <yloc>128</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Formula</type>
+    <name>Formula</name>
+    <formulas>
+      <formula>
+        <field_name>tuple_complet</field_name>
+        <formula>IF(ISBLANK([Adresse]),0,IF(ISBLANK([CSP]),0,IF(LEN(TRIM([Adresse]))=0,0,IF(LEN(TRIM([CSP]))=0,0,1))))</formula>
+        <value_type>5</value_type>
+        <value_length>-1</value_length>
+        <value_precision>-1</value_precision>
+        <replace_field/>
+        <set_na>N</set_na>
+      </formula>
+    </formulas>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>144</xloc>
       <yloc>128</yloc>
     </GUI>
     <partitioning>
@@ -400,6 +466,11 @@
     </hop>
     <hop>
       <from>S2_Population_Evry</from>
+      <to>Formula</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Formula</from>
       <to>Group by</to>
       <enabled>Y</enabled>
     </hop>
