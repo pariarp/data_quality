@@ -303,7 +303,7 @@
   </transform>
   <transform>
     <type>ExcelInput</type>
-    <name>S1_Consommation_Paris</name>
+    <name>S2_Consommation_Paris</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
       <filemask/>
@@ -439,7 +439,7 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>S1_Consommation_Paris</from>
+      <from>S2_Consommation_Paris</from>
       <to>Group by</to>
       <enabled>Y</enabled>
     </hop>
