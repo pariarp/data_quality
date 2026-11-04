@@ -75,6 +75,13 @@
         <valuefield>1</valuefield>
         <orderfield/>
       </field>
+      <field>
+        <aggregate>taux_tuple_moyen</aggregate>
+        <subject>taux_tuple</subject>
+        <type>AVERAGE</type>
+        <valuefield>1</valuefield>
+        <orderfield/>
+      </field>
     </fields>
     <add_linenr>N</add_linenr>
     <linenr_fieldname/>
@@ -328,6 +335,24 @@
         <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
+      <meta>
+        <name>taux_tuple_moyen</name>
+        <rename>taux_tuple_moyen</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
     </fields>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -475,6 +500,15 @@
         <field_name>tuple_complet</field_name>
         <formula>IF(ISBLANK([ID_CSP]),0,IF(ISBLANK([Salair_Moyen]),0,IF(LEN(TRIM([ID_CSP]))=0,0,IF(LEN(TRIM([Salair_Moyen]))=0,0,1))))</formula>
         <value_type>5</value_type>
+        <value_length>-1</value_length>
+        <value_precision>-1</value_precision>
+        <replace_field/>
+        <set_na>N</set_na>
+      </formula>
+      <formula>
+        <field_name>taux_tuple</field_name>
+        <formula>(IF(ISBLANK([ID_CSP]),0,IF(LEN(TRIM([ID_CSP]))=0,0,1))+IF(ISBLANK([Salair_Moyen]),0,IF(LEN(TRIM([Salair_Moyen]))=0,0,1)))/2</formula>
+        <value_type>1</value_type>
         <value_length>-1</value_length>
         <value_precision>-1</value_precision>
         <replace_field/>
