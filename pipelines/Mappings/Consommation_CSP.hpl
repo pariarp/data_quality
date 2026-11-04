@@ -567,7 +567,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_code_postal_invalide.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/CSP_Consommation_Paris_code_postal_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -841,7 +841,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_code_postal_invalide.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/CSP_Population_Paris_ville_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -1526,7 +1526,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_code_postal_invalide.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/CSP_Consommation_Evry_code_postal_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -1814,7 +1814,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_code_postal_invalide.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/CSP_Population_Evry_ville_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -2153,7 +2153,7 @@
   </transform>
   <transform>
     <type>TextFileOutput</type>
-    <name>Text file output</name>
+    <name>Consommation CSP</name>
     <compression>None</compression>
     <create_parent_folder>Y</create_parent_folder>
     <separator>;</separator>
@@ -2170,8 +2170,8 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/Consommation_CSP.txt</name>
-      <do_not_open_new_file_init>Y</do_not_open_new_file_init>
+      <name>${PROJECT_HOME}/output/Consommation_CSP.csv</name>
+      <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
       <split>N</split>
@@ -3333,7 +3333,7 @@
     </hop>
     <hop>
       <from>Projection</from>
-      <to>Text file output</to>
+      <to>Consommation CSP</to>
       <enabled>Y</enabled>
     </hop>
     <hop>

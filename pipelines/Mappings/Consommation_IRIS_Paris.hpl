@@ -644,7 +644,7 @@
   </transform>
   <transform>
     <type>TextFileOutput</type>
-    <name>Consommation_IRIS_Evry</name>
+    <name>Consommation_IRIS_Paris</name>
     <compression>None</compression>
     <create_parent_folder>Y</create_parent_folder>
     <separator>;</separator>
@@ -661,7 +661,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/Consommation_moyenne_annuelle_Evry.txt</name>
+      <name>${PROJECT_HOME}/output/Consommation_moyenne_annuelle_Paris.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -901,7 +901,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_code_postal_invalide.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/IRIS_PARIS_Consommation_code_postal_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -1099,7 +1099,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/Evry_rue_non_trouvee.txt</name>
+      <name>${PROJECT_HOME}/output/rejets/IRIS_PARIS_Consommation_rue_non_trouvee.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension/>
       <append>N</append>
@@ -1278,7 +1278,7 @@
     </hop>
     <hop>
       <from>Projection</from>
-      <to>Consommation_IRIS_Evry</to>
+      <to>Consommation_IRIS_Paris</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
