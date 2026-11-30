@@ -1,0 +1,900 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pipeline>
+  <info>
+    <pipeline_version />
+    <capture_transform_performance>N</capture_transform_performance>
+    <transform_performance_capturing_delay>1000</transform_performance_capturing_delay>
+    <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
+    <pipeline_type>Normal</pipeline_type>
+    <pipeline_status>0</pipeline_status>
+    <parameters>
+      </parameters>
+    <name>Pop_1_blocking_initiale</name>
+    <name_sync_with_filename>Y</name_sync_with_filename>
+    <description />
+    <extended_description />
+    <created_user>-</created_user>
+    <modified_user>-</modified_user>
+    <created_date>2026/11/30 17:15:02.741</created_date>
+    <modified_date>2026/11/30 17:15:02.741</modified_date>
+  </info>
+  <transform>
+    <type>ExcelInput</type>
+    <name>Lire Population</name>
+    <file>
+      <name>${PROJECT_HOME}/input/test_france.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>FR_2000</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension />
+    <error_line_files_destination_directory />
+    <error_line_files_extension />
+    <line_number_files_destination_directory />
+    <line_number_files_extension />
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>N</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>64</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>ScriptValueMod</type>
+    <name>Normaliser</name>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>function norm(s) {
+  if (s == null) return "";
+  return String(s).toLowerCase()
+    .replace(/[àâä]/g, "a").replace(/[éèêë]/g, "e").replace(/[îï]/g, "i")
+    .replace(/[ôö]/g, "o").replace(/[ùûü]/g, "u").replace(/ç/g, "c")
+    .replace(/[^a-z0-9]/g, "");
+}
+function normRue(s) {
+  if (s == null) return "";
+  return norm(String(s).replace(/^\s*(rue|boulevard|bd|avenue|av|place|square|all[eé]e|impasse|chemin|quai|cours)\s+/i, ""));
+}
+function soundex(s) {
+  if (s == "") return "";
+  var code = {b:1,f:1,p:1,v:1,c:2,g:2,j:2,k:2,q:2,s:2,x:2,z:2,d:3,t:3,l:4,m:5,n:5,r:6};
+  var r = s.charAt(0).toUpperCase(), prec = code[s.charAt(0)] || 0, i, ch, c;
+  for (i = 1; i &lt; s.length &amp;&amp; r.length &lt; 4; i++) {
+    ch = s.charAt(i); c = code[ch] || 0;
+    if (c &amp;&amp; c != prec) r += c;
+    if (ch != "h" &amp;&amp; ch != "w") prec = c;
+  }
+  while (r.length &lt; 4) r += "0";
+  return r;
+}
+var id = String(ID_Personne);
+var valeur = Nom + " " + Prénom + " | " + (Adresse == null ? "" : Adresse);
+var nomn = norm(Nom), prenomn = norm(Prénom);
+var txt = nomn + prenomn;
+var inv = prenomn + nomn;
+var adr = norm(Adresse);
+var bloc = nomn.substring(0, 1);</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>id</name>
+        <rename>id</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>valeur</name>
+        <rename>valeur</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>txt</name>
+        <rename>txt</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>inv</name>
+        <rename>inv</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>adr</name>
+        <rename>adr</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>bloc</name>
+        <rename>bloc</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <languageVersion>ES6</languageVersion>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>224</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>Sequence</type>
+    <name>Numero</name>
+    <valuename>seq</valuename>
+    <use_database>N</use_database>
+    <use_counter>Y</use_counter>
+    <counter_name>Pop_1_blocking_initiale_n</counter_name>
+    <start_at>1</start_at>
+    <increment_by>1</increment_by>
+    <max_value>999999999</max_value>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>384</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Renommer A</name>
+    <fields>
+      <field>
+        <name>id</name>
+        <rename>id_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>valeur</name>
+        <rename>valeur_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>txt</name>
+        <rename>txt_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>inv</name>
+        <rename>inv_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>adr</name>
+        <rename>adr_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>bloc</name>
+        <rename>bloc_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>seq</name>
+        <rename>seq_a</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>544</xloc>
+      <yloc>96</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>SortRows</type>
+    <name>Trier A</name>
+    <fields>
+      <field>
+        <name>bloc_a</name>
+        <ascending>Y</ascending>
+        <case_sensitive>Y</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+    </fields>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory />
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>704</xloc>
+      <yloc>96</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Renommer B</name>
+    <fields>
+      <field>
+        <name>id</name>
+        <rename>id_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>valeur</name>
+        <rename>valeur_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>txt</name>
+        <rename>txt_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>inv</name>
+        <rename>inv_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>adr</name>
+        <rename>adr_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>bloc</name>
+        <rename>bloc_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>seq</name>
+        <rename>seq_b</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>544</xloc>
+      <yloc>288</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>SortRows</type>
+    <name>Trier B</name>
+    <fields>
+      <field>
+        <name>bloc_b</name>
+        <ascending>Y</ascending>
+        <case_sensitive>Y</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+    </fields>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory />
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>704</xloc>
+      <yloc>288</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>MergeJoin</type>
+    <name>Paires candidates</name>
+    <join_type>INNER</join_type>
+    <transform1>Trier A</transform1>
+    <transform2>Trier B</transform2>
+    <keys_1>
+      <key>bloc_a</key>
+    </keys_1>
+    <keys_2>
+      <key>bloc_b</key>
+    </keys_2>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>864</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>FilterRows</type>
+    <name>Chaque paire une fois</name>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <operator>-</operator>
+        <leftvalue>seq_a</leftvalue>
+        <function>&lt;</function>
+        <rightvalue>seq_b</rightvalue>
+        <conditions />
+      </condition>
+    </compare>
+    <send_true_to>Comparer (edition + bigrammes)</send_true_to>
+    <send_false_to />
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1040</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>ScriptValueMod</type>
+    <name>Comparer (edition + bigrammes)</name>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>// Distance d'edition (cout 1 : insertion, suppression, remplacement)
+function lev(a, b) {
+  var prev = [], cur, i, j;
+  for (j = 0; j &lt;= b.length; j++) prev[j] = j;
+  for (i = 1; i &lt;= a.length; i++) {
+    cur = [i];
+    for (j = 1; j &lt;= b.length; j++)
+      cur[j] = Math.min(prev[j] + 1, cur[j-1] + 1, prev[j-1] + (a.charAt(i-1) == b.charAt(j-1) ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+// Distance bigrammes du cours : racine( somme |f_s1(x) - f_s2(x)| )
+function bigram(a, b) {
+  var f = {}, i, k, s = 0;
+  for (i = 0; i &lt; a.length - 1; i++) { k = "_" + a.substr(i, 2); f[k] = (f[k] || 0) + 1; }
+  for (i = 0; i &lt; b.length - 1; i++) { k = "_" + b.substr(i, 2); f[k] = (f[k] || 0) - 1; }
+  for (k in f) s += Math.abs(f[k]);
+  return Math.sqrt(s);
+}
+var ta = String(txt_a || ""), tb = String(txt_b || ""), tbi = String(inv_b || "");
+var aa = String(adr_a || ""), ab = String(adr_b || "");
+function sim(a, b) { var l = Math.max(a.length, b.length); return l == 0 ? 0 : 1 - lev(a, b) / l; }
+// Elagage : si les longueurs different trop, la similarite 0.8 est impossible
+var possible = Math.abs(ta.length - tb.length) &lt;= 0.2 * Math.max(ta.length, tb.length);
+var sim_nom = 0, sim_adr = 0, dist_bigram = 99, decision = "U", motif = "";
+if (possible) {
+  sim_nom = sim(ta, tb); dist_bigram = bigram(ta, tb);
+  if (sim_nom &lt; 1) { var s2 = sim(ta, tbi); if (s2 &gt; sim_nom) { sim_nom = s2; dist_bigram = bigram(ta, tbi); } }
+}
+if (sim_nom &gt;= 0.8 &amp;&amp; dist_bigram &lt;= 3) {
+  sim_adr = (aa == "" || ab == "") ? 0 : sim(aa, ab);
+  if (sim_adr &gt;= 0.85) { decision = "M"; motif = "NOM_ET_ADRESSE_PROCHES"; }
+  else { decision = "P"; motif = "NOM_PROCHE_ADRESSE_DIFFERENTE"; }
+}
+sim_nom = Math.round(sim_nom * 1000) / 1000;
+sim_adr = Math.round(sim_adr * 1000) / 1000;
+dist_bigram = Math.round(dist_bigram * 1000) / 1000;
+var cle1 = String(id_a) &lt; String(id_b) ? String(id_a) : String(id_b);
+var cle2 = String(id_a) &lt; String(id_b) ? String(id_b) : String(id_a);
+</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>sim_nom</name>
+        <rename>sim_nom</rename>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>sim_adr</name>
+        <rename>sim_adr</rename>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>dist_bigram</name>
+        <rename>dist_bigram</rename>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>decision</name>
+        <rename>decision</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>motif</name>
+        <rename>motif</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>cle1</name>
+        <rename>cle1</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>cle2</name>
+        <rename>cle2</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <languageVersion>ES6</languageVersion>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1700</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>FilterRows</type>
+    <name>Garder M et P</name>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <operator>-</operator>
+        <leftvalue>decision</leftvalue>
+        <function>&lt;&gt;</function>
+        <rightvalue />
+        <value>
+          <name>constant</name>
+          <type>String</type>
+          <text>U</text>
+          <length>-1</length>
+          <precision>-1</precision>
+          <isnull>N</isnull>
+          <mask />
+        </value>
+        <conditions />
+      </condition>
+    </compare>
+    <send_true_to>Ecrire les doublons</send_true_to>
+    <send_false_to />
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1860</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <type>TextFileOutput</type>
+    <name>Ecrire les doublons</name>
+    <compression>None</compression>
+    <create_parent_folder>Y</create_parent_folder>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>Y</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <encoding>UTF-8</encoding>
+    <fileNameInField>N</fileNameInField>
+    <ignore_fields>N</ignore_fields>
+    <file>
+      <name>${PROJECT_HOME}/output/doublons/Pop_1_blocking_initiale</name>
+      <do_not_open_new_file_init>N</do_not_open_new_file_init>
+      <extension>csv</extension>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+    </file>
+    <fields>
+      <field>
+        <name>cle1</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>cle2</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>valeur_a</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>valeur_b</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>sim_nom</name>
+        <type>Number</type>
+        <format>0.000</format>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>sim_adr</name>
+        <type>Number</type>
+        <format>0.000</format>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>dist_bigram</name>
+        <type>Number</type>
+        <format>0.000</format>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>decision</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>motif</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2180</xloc>
+      <yloc>192</yloc>
+    </GUI>
+    <description />
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <order>
+    <hop>
+      <from>Lire Population</from>
+      <to>Normaliser</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Normaliser</from>
+      <to>Numero</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Numero</from>
+      <to>Renommer A</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Renommer A</from>
+      <to>Trier A</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Numero</from>
+      <to>Renommer B</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Renommer B</from>
+      <to>Trier B</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Trier A</from>
+      <to>Paires candidates</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Trier B</from>
+      <to>Paires candidates</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Paires candidates</from>
+      <to>Chaque paire une fois</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Chaque paire une fois</from>
+      <to>Comparer (edition + bigrammes)</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Comparer (edition + bigrammes)</from>
+      <to>Garder M et P</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Garder M et P</from>
+      <to>Ecrire les doublons</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <notepads />
+  <attributes />
+  <transform_error_handling />
+</pipeline>
