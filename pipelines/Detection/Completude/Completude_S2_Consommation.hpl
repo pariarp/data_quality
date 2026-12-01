@@ -14,7 +14,7 @@
     <created_user>-</created_user>
     <modified_user>-</modified_user>
     <created_date>2026/10/06 18:18:31.637</created_date>
-    <modified_date>2026/12/01 16:56:38.419</modified_date>
+    <modified_date>2026/12/01 21:33:18.316</modified_date>
     <created_hop_version/>
     <modified_hop_version>2.20.0</modified_hop_version>
   </info>
@@ -638,7 +638,7 @@
         <currency/>
         <decimal/>
         <group/>
-        <nullif>consommation_paris</nullif>
+        <nullif>consommation_evry</nullif>
         <name>table</name>
         <type>String</type>
         <format/>

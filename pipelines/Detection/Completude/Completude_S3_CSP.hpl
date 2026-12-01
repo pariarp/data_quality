@@ -14,7 +14,7 @@
     <created_user>-</created_user>
     <modified_user>-</modified_user>
     <created_date>2026/10/06 18:18:31.637</created_date>
-    <modified_date>2026/12/01 19:48:23.027</modified_date>
+    <modified_date>2026/12/01 21:11:44.267</modified_date>
     <created_hop_version/>
     <modified_hop_version>2.20.0</modified_hop_version>
   </info>
@@ -778,7 +778,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/mesures/completude_consommation_paris</name>
+      <name>${PROJECT_HOME}/output/mesures/completude_csp</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
