@@ -425,7 +425,7 @@
         <currency/>
         <decimal/>
         <group/>
-        <nullif>taux_unicite</nullif>
+        <nullif>unicite_exacte</nullif>
         <name>metrique</name>
         <type>String</type>
         <format/>

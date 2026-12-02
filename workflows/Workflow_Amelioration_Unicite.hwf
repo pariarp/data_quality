@@ -28,168 +28,6 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S1_Population.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S1_Population</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>288</xloc>
-      <yloc>64</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S2_Population.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S2_Population</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>512</xloc>
-      <yloc>64</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S1_Consommation.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S1_Consommation</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>736</xloc>
-      <yloc>64</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S2_Consommation.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S2_Consommation</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>960</xloc>
-      <yloc>64</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S3_CSP.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S3_CSP</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>1184</xloc>
-      <yloc>64</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
-      <filename>${PROJECT_HOME}/pipelines/Detection/Detection des doublons/Doublons_S4_IRIS.hpl</filename>
-      <params_from_previous>N</params_from_previous>
-      <exec_per_row>N</exec_per_row>
-      <clear_rows>N</clear_rows>
-      <clear_files>N</clear_files>
-      <create_parent_folder>N</create_parent_folder>
-      <set_logfile>N</set_logfile>
-      <set_append_logfile>N</set_append_logfile>
-      <logfile />
-      <logext />
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <loglevel>Basic</loglevel>
-      <wait_until_finished>Y</wait_until_finished>
-      <parameters>
-        <pass_all_parameters>Y</pass_all_parameters>
-      </parameters>
-      <run_configuration>local</run_configuration>
-      <name>Doublons_S4_IRIS</name>
-      <type>PIPELINE</type>
-      <attributes />
-      <xloc>64</xloc>
-      <yloc>192</yloc>
-      <parallel>N</parallel>
-      <attributes_hac />
-    </action>
-    <action>
       <filename>${PROJECT_HOME}/pipelines/Amelioration/Unicite/Ameliorer_Unicite_S1_Population.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
@@ -211,8 +49,8 @@
       <name>Ameliorer_Unicite_S1_Population</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>288</xloc>
-      <yloc>192</yloc>
+      <xloc>240</xloc>
+      <yloc>48</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -238,8 +76,8 @@
       <name>Ameliorer_Unicite_S2_Population</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>512</xloc>
-      <yloc>192</yloc>
+      <xloc>496</xloc>
+      <yloc>48</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -265,8 +103,8 @@
       <name>Ameliorer_Unicite_S1_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>736</xloc>
-      <yloc>192</yloc>
+      <xloc>752</xloc>
+      <yloc>48</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -292,8 +130,8 @@
       <name>Ameliorer_Unicite_S2_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>960</xloc>
-      <yloc>192</yloc>
+      <xloc>1008</xloc>
+      <yloc>48</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -319,7 +157,7 @@
       <name>Ameliorer_Unicite_S3_CSP</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>1184</xloc>
+      <xloc>240</xloc>
       <yloc>192</yloc>
       <parallel>N</parallel>
       <attributes_hac />
@@ -346,8 +184,8 @@
       <name>Ameliorer_Unicite_S4_IRIS</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>64</xloc>
-      <yloc>320</yloc>
+      <xloc>496</xloc>
+      <yloc>192</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -373,8 +211,8 @@
       <name>Controle_apres_Unicite_S1_Population</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>288</xloc>
-      <yloc>320</yloc>
+      <xloc>752</xloc>
+      <yloc>192</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -400,8 +238,8 @@
       <name>Controle_apres_Unicite_S2_Population</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>512</xloc>
-      <yloc>320</yloc>
+      <xloc>1008</xloc>
+      <yloc>192</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -427,8 +265,8 @@
       <name>Controle_apres_Unicite_S1_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>736</xloc>
-      <yloc>320</yloc>
+      <xloc>240</xloc>
+      <yloc>336</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -454,8 +292,8 @@
       <name>Controle_apres_Unicite_S2_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>960</xloc>
-      <yloc>320</yloc>
+      <xloc>496</xloc>
+      <yloc>336</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -481,8 +319,8 @@
       <name>Controle_apres_Unicite_S3_CSP</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>1184</xloc>
-      <yloc>320</yloc>
+      <xloc>752</xloc>
+      <yloc>336</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -508,8 +346,8 @@
       <name>Controle_apres_Unicite_S4_IRIS</name>
       <type>PIPELINE</type>
       <attributes />
-      <xloc>64</xloc>
-      <yloc>448</yloc>
+      <xloc>1008</xloc>
+      <yloc>336</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
@@ -518,63 +356,14 @@
       <description />
       <type>SUCCESS</type>
       <attributes />
-      <xloc>288</xloc>
-      <yloc>512</yloc>
+      <xloc>1008</xloc>
+      <yloc>480</yloc>
       <parallel>N</parallel>
       <attributes_hac />
     </action>
   </actions>
   <hops>
-    <hop>
-      <from>Start</from>
-      <to>Doublons_S1_Population</to>
-      <evaluation>Y</evaluation>
-      <unconditional>Y</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S1_Population</from>
-      <to>Doublons_S2_Population</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S2_Population</from>
-      <to>Doublons_S1_Consommation</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S1_Consommation</from>
-      <to>Doublons_S2_Consommation</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S2_Consommation</from>
-      <to>Doublons_S3_CSP</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S3_CSP</from>
-      <to>Doublons_S4_IRIS</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Doublons_S4_IRIS</from>
-      <to>Ameliorer_Unicite_S1_Population</to>
-      <evaluation>Y</evaluation>
-      <unconditional>N</unconditional>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
+    <hop><from>Start</from><to>Ameliorer_Unicite_S1_Population</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop>
       <from>Ameliorer_Unicite_S1_Population</from>
       <to>Ameliorer_Unicite_S2_Population</to>
       <evaluation>Y</evaluation>

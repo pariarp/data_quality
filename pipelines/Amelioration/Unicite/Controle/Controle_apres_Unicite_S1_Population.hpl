@@ -147,7 +147,7 @@
     <type>Calculator</type>
     <name>Calcul_Taux_Unicite_Identite</name>
     <calculation>
-      <field_name>taux_unicite</field_name>
+      <field_name>unicite_exacte</field_name>
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_distincts</field_a>
       <field_b>nb_total</field_b>
@@ -285,7 +285,7 @@
     <type>Calculator</type>
     <name>Calcul_Taux_Unicite_ID_Personne</name>
     <calculation>
-      <field_name>taux_unicite_ID</field_name>
+      <field_name>unicite_exacte_ID</field_name>
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_ID_distincts</field_a>
       <field_b>nb_total_ID</field_b>
@@ -562,7 +562,7 @@
         <currency />
         <decimal />
         <group />
-        <nullif>taux_unicite</nullif>
+        <nullif>unicite_exacte</nullif>
         <name>metrique</name>
         <type>String</type>
         <format />
@@ -844,7 +844,7 @@
         <currency />
         <decimal />
         <group />
-        <nullif>taux_unicite_ID</nullif>
+        <nullif>unicite_exacte_ID</nullif>
         <name>metrique</name>
         <type>String</type>
         <format />

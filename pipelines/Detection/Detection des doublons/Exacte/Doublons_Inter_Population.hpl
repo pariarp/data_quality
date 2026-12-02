@@ -611,7 +611,7 @@ var source = "Evry";</jsScript_script>
     <type>Calculator</type>
     <name>Calcul_Taux_Unicite_Inter</name>
     <calculation>
-      <field_name>taux_unicite_inter</field_name>
+      <field_name>unicite_exacte_inter</field_name>
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_distincts</field_a>
       <field_b>nb_total</field_b>
@@ -731,7 +731,7 @@ var source = "Evry";</jsScript_script>
         <currency/>
         <decimal/>
         <group/>
-        <nullif>taux_unicite_inter</nullif>
+        <nullif>unicite_exacte_inter</nullif>
         <name>metrique</name>
         <type>String</type>
         <format/>

@@ -125,7 +125,7 @@
     <type>Calculator</type>
     <name>Calculator</name>
     <calculation>
-      <field_name>taux_unicite</field_name>
+      <field_name>unicite_exacte</field_name>
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_distincts</field_a>
       <field_b>nb_total</field_b>
@@ -299,7 +299,7 @@
         <currency />
         <decimal />
         <group />
-        <nullif>taux_unicite</nullif>
+        <nullif>unicite_exacte</nullif>
         <name>metrique</name>
         <type>String</type>
         <format />
