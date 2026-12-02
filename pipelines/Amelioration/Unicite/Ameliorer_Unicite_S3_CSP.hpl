@@ -1,33 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <pipeline>
   <info>
-    <pipeline_version/>
-    <capture_transform_performance>N</capture_transform_performance>
-    <transform_performance_capturing_delay>1000</transform_performance_capturing_delay>
-    <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
-    <pipeline_type>Normal</pipeline_type>
-    <pipeline_status>0</pipeline_status>
-    <parameters/>
     <name>Ameliorer_Unicite_S3_CSP</name>
     <name_sync_with_filename>Y</name_sync_with_filename>
-    <description/>
-    <extended_description/>
-    <created_user>-</created_user>
-    <modified_user>-</modified_user>
-    <created_date>2026/12/02 13:48:36.958</created_date>
-    <modified_date>2026/12/02 13:48:36.958</modified_date>
+    <description />
+    <extended_description />
+    <pipeline_version />
+    <pipeline_type>Normal</pipeline_type>
+    <parameters />
   </info>
+  <notepads />
+  <order>
+    <hop>
+      <from>Lire les donnees originales</from>
+      <to>Trier toutes les colonnes</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Trier toutes les colonnes</from>
+      <to>Regrouper les copies exactes</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Regrouper les copies exactes</from>
+      <to>Preparer valeurs de fusion</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Preparer valeurs de fusion</from>
+      <to>Analyser les doublons par cle</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Analyser les doublons par cle</from>
+      <to>Fusionner sans contradiction</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Fusionner sans contradiction</from>
+      <to>Trier cle 1</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Trier cle 1</from>
+      <to>Compter cle 1 en gardant les lignes</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Compter cle 1 en gardant les lignes</from>
+      <to>Tracer les corrections et conflits</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Tracer les corrections et conflits</from>
+      <to>Selectionner les attributs finaux</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Selectionner les attributs finaux</from>
+      <to>Ecrire la table amelioree</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <transform_error_handling />
+  <attributes />
   <transform>
     <type>ExcelInput</type>
     <name>Lire les donnees originales</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>CSP</name>
@@ -36,14 +83,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -52,10 +99,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -64,10 +111,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -76,10 +123,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -88,10 +135,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -100,35 +147,35 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -139,9 +186,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -191,10 +238,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -203,9 +250,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -234,14 +281,14 @@
     <fields>
       <field>
         <aggregate>nb_occurrences</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -251,9 +298,291 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
+  </transform>
+  <transform>
+    <name>Preparer valeurs de fusion</name>
+    <type>ScriptValueMod</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>function valeur(v) { return v == null || String(v).trim() === "" ? null : String(v); }
+var val_desc = valeur(this["Desc"]);
+var val_salair_moyen = valeur(this["Salair_Moyen"]);
+var val_salaire_min = valeur(this["Salaire_Min"]);
+var val_salaire_max = valeur(this["Salaire_Max"]);
+</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>val_desc</name>
+        <rename>val_desc</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>val_salair_moyen</name>
+        <rename>val_salair_moyen</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>val_salaire_min</name>
+        <rename>val_salaire_min</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>val_salaire_max</name>
+        <rename>val_salaire_max</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <attributes />
+    <GUI>
+      <xloc>752</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <type>GroupBy</type>
+    <name>Analyser les doublons par cle</name>
+    <all_rows>Y</all_rows>
+    <directory>${java.io.tmpdir}</directory>
+    <prefix>grp</prefix>
+    <ignore_aggregate>N</ignore_aggregate>
+    <group>
+      <field>
+        <name>ID_CSP</name>
+      </field>
+    </group>
+    <fields>
+      <field>
+        <aggregate>taille_fusion</aggregate>
+        <subject />
+        <type>COUNT_ANY</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>total_occurrences</aggregate>
+        <subject>nb_occurrences</subject>
+        <type>SUM</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>min_desc</aggregate>
+        <subject>val_desc</subject>
+        <type>MIN</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>max_desc</aggregate>
+        <subject>val_desc</subject>
+        <type>MAX</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>min_salair_moyen</aggregate>
+        <subject>val_salair_moyen</subject>
+        <type>MIN</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>max_salair_moyen</aggregate>
+        <subject>val_salair_moyen</subject>
+        <type>MAX</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>min_salaire_min</aggregate>
+        <subject>val_salaire_min</subject>
+        <type>MIN</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>max_salaire_min</aggregate>
+        <subject>val_salaire_min</subject>
+        <type>MAX</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>min_salaire_max</aggregate>
+        <subject>val_salaire_max</subject>
+        <type>MIN</type>
+        <valuefield />
+        <orderfield />
+      </field>
+      <field>
+        <aggregate>max_salaire_max</aggregate>
+        <subject>val_salaire_max</subject>
+        <type>MAX</type>
+        <valuefield />
+        <orderfield />
+      </field>
+    </fields>
+    <add_linenr>Y</add_linenr>
+    <linenr_fieldname>rang_fusion</linenr_fieldname>
+    <give_back_row>N</give_back_row>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>960</xloc>
+      <yloc>128</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
+    <name>Fusionner sans contradiction</name>
+    <type>ScriptValueMod</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>function eq(a,b) { return a == null ? b == null : b != null &amp;&amp; String(a) === String(b); }
+var nb_fusionnes = 0;
+var nb_exacts = Number(nb_occurrences) - 1;
+var id_valide = (this["ID_CSP"] != null &amp;&amp; String(this["ID_CSP"]).trim() !== "");
+var conflits_fusion = [];
+if (!eq(min_desc, max_desc)) conflits_fusion.push("Desc");
+if (!eq(min_salair_moyen, max_salair_moyen)) conflits_fusion.push("Salair_Moyen");
+if (!eq(min_salaire_min, max_salaire_min)) conflits_fusion.push("Salaire_Min");
+if (!eq(min_salaire_max, max_salaire_max)) conflits_fusion.push("Salaire_Max");
+var fusion_possible = id_valide &amp;&amp; Number(taille_fusion) &gt; 1 &amp;&amp; conflits_fusion.length === 0;
+var motif_fusion = "";
+pipeline_Status = CONTINUE_PIPELINE;
+if (fusion_possible) {
+  if (Number(rang_fusion) !== 1) {
+    pipeline_Status = SKIP_PIPELINE;
+  } else {
+    nb_fusionnes = Number(taille_fusion) - 1;
+    nb_exacts = Number(total_occurrences) - Number(taille_fusion);
+    nb_occurrences = Number(total_occurrences);
+    this["Desc"] = max_desc == null ? null : String(max_desc);
+    this["Salair_Moyen"] = max_salair_moyen == null ? null : String(max_salair_moyen);
+    this["Salaire_Min"] = max_salaire_min == null ? null : String(max_salaire_min);
+    this["Salaire_Max"] = max_salaire_max == null ? null : String(max_salaire_max);
+    motif_fusion = nb_fusionnes + " ligne(s) complementaire(s) fusionnee(s)";
+  }
+} else if (id_valide &amp;&amp; Number(taille_fusion) &gt; 1) {
+  motif_fusion = "Fusion impossible : " + conflits_fusion.join(", ");
+}
+</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>Desc</name>
+        <rename>Desc</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+      <field>
+        <name>Salair_Moyen</name>
+        <rename>Salair_Moyen</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+      <field>
+        <name>Salaire_Min</name>
+        <rename>Salaire_Min</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+      <field>
+        <name>Salaire_Max</name>
+        <rename>Salaire_Max</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+      <field>
+        <name>nb_occurrences</name>
+        <rename>nb_occurrences</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+      <field>
+        <name>nb_fusionnes</name>
+        <rename>nb_fusionnes</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>nb_exacts</name>
+        <rename>nb_exacts</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>motif_fusion</name>
+        <rename>motif_fusion</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <attributes />
+    <GUI>
+      <xloc>1168</xloc>
+      <yloc>128</yloc>
+    </GUI>
   </transform>
   <transform>
     <type>SortRows</type>
@@ -271,21 +600,21 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>752</xloc>
+      <xloc>1376</xloc>
       <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -302,40 +631,49 @@
     <fields>
       <field>
         <aggregate>nb_cle_1</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>960</xloc>
+      <xloc>1584</xloc>
       <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
-    <type>ScriptValueMod</type>
     <name>Tracer les corrections et conflits</name>
+    <type>ScriptValueMod</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
     <jsScripts>
       <jsScript>
         <jsScript_type>0</jsScript_type>
         <jsScript_name>Script 1</jsScript_name>
-        <jsScript_script>var nb_supprimes = Number(nb_occurrences) - 1;
+        <jsScript_script>var nb_supprimes = Number(nb_exacts) + Number(nb_fusionnes);
 var motifs = [];
-if (nb_supprimes > 0) motifs.push(nb_supprimes + " copie(s) identique(s) supprimee(s)");
+if (Number(nb_exacts) &gt; 0) motifs.push(nb_exacts + " copie(s) identique(s) supprimee(s)");
+if (motif_fusion != null &amp;&amp; String(motif_fusion) !== "") motifs.push(String(motif_fusion));
 var conflit = false;
-if (Number(nb_cle_1) > 1) { conflit = true; motifs.push("Cle repetee (ID_CSP) : " + nb_cle_1 + " lignes distinctes conservees"); }
-var statut = conflit ? "A_VERIFIER" : (nb_supprimes > 0 ? "CORRIGE" : "INCHANGE");
+if (Number(nb_cle_1) &gt; 1) { conflit = true; motifs.push("Cle repetee (ID_CSP) : " + nb_cle_1 + " lignes distinctes conservees"); }
+var statut = conflit ? "A_VERIFIER" : (nb_supprimes &gt; 0 ? "CORRIGE" : "INCHANGE");
 var detail = motifs.join(" | ");</jsScript_script>
       </jsScript>
     </jsScripts>
@@ -366,19 +704,85 @@ var detail = motifs.join(" | ");</jsScript_script>
       </field>
     </fields>
     <optimizationLevel>9</optimizationLevel>
-    <languageVersion>ES6</languageVersion>
-    <distribute>Y</distribute>
-    <copies>1</copies>
+    <attributes />
     <GUI>
-      <xloc>1168</xloc>
+      <xloc>1792</xloc>
       <yloc>128</yloc>
     </GUI>
-    <description/>
+  </transform>
+  <transform>
+    <name>Selectionner les attributs finaux</name>
+    <type>SelectValues</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <fields>
+      <field>
+        <name>ID_CSP</name>
+        <rename>ID_CSP</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Desc</name>
+        <rename>Desc</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Salair_Moyen</name>
+        <rename>Salair_Moyen</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Salaire_Min</name>
+        <rename>Salaire_Min</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>Salaire_Max</name>
+        <rename>Salaire_Max</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_occurrences</name>
+        <rename>nb_occurrences</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_supprimes</name>
+        <rename>nb_supprimes</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>statut</name>
+        <rename>statut</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>detail</name>
+        <rename>detail</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <attributes />
+    <GUI>
+      <xloc>2000</xloc>
+      <yloc>128</yloc>
+    </GUI>
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -393,10 +797,10 @@ var detail = motifs.join(" | ");</jsScript_script>
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
       <name>${PROJECT_HOME}/output/amelioration/unicite/csp_unicite_ameliore</name>
@@ -408,176 +812,132 @@ var detail = motifs.join(" | ");</jsScript_script>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_CSP</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Desc</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Salair_Moyen</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Salaire_Min</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Salaire_Max</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>nb_occurrences</name>
         <type>Integer</type>
         <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>nb_supprimes</name>
         <type>Integer</type>
         <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>statut</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>detail</name>
         <type>String</type>
-        <format/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
       </field>
     </fields>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>1376</xloc>
+      <xloc>2208</xloc>
       <yloc>128</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
-  <order>
-    <hop>
-      <from>Lire les donnees originales</from>
-      <to>Trier toutes les colonnes</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Trier toutes les colonnes</from>
-      <to>Regrouper les copies exactes</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Regrouper les copies exactes</from>
-      <to>Trier cle 1</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Trier cle 1</from>
-      <to>Compter cle 1 en gardant les lignes</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Compter cle 1 en gardant les lignes</from>
-      <to>Tracer les corrections et conflits</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Tracer les corrections et conflits</from>
-      <to>Ecrire la table amelioree</to>
-      <enabled>Y</enabled>
-    </hop>
-  </order>
-  <notepads/>
-  <attributes/>
-  <transform_error_handling/>
 </pipeline>
