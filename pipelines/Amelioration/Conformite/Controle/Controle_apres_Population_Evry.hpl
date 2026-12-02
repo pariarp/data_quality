@@ -1,23 +1,237 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <pipeline>
   <info>
-    <pipeline_version />
+    <pipeline_version/>
     <capture_transform_performance>N</capture_transform_performance>
     <transform_performance_capturing_delay>1000</transform_performance_capturing_delay>
     <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
     <pipeline_type>Normal</pipeline_type>
     <pipeline_status>0</pipeline_status>
-    <parameters />
+    <parameters/>
     <name>Controle_apres_Population_Evry</name>
     <name_sync_with_filename>N</name_sync_with_filename>
-    <description />
-    <extended_description />
+    <description/>
+    <extended_description/>
     <created_user>-</created_user>
     <modified_user>-</modified_user>
     <created_date>2026/10/06 22:16:25.440</created_date>
     <modified_date>2026/10/06 22:16:25.440</modified_date>
   </info>
-  <transform><name>S1_Population_Evry</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/amelioration/population_evry_ameliore.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>ID_Personne</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>Nom</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>Prénom</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>Adresse</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>CSP</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>CSP_code</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>statut</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>detail</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>128</xloc><yloc>288</yloc></GUI></transform><transform>
+  <transform>
+    <type>TextFileInput2</type>
+    <name>S1_Population_Evry</name>
+    <file_type>CSV</file_type>
+    <compression>None</compression>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar/>
+    <null_if_not_enclosed>N</null_if_not_enclosed>
+    <header>Y</header>
+    <prependFileName>N</prependFileName>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field/>
+    <rownum>N</rownum>
+    <rownum_field/>
+    <rownumByFile>N</rownumByFile>
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <limit>0</limit>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <length>Characters</length>
+    <filters/>
+    <error_count_field/>
+    <error_fields_field/>
+    <error_text_field/>
+    <error_line_skipped>N</error_line_skipped>
+    <schema_definition/>
+    <ignore_fields>N</ignore_fields>
+    <shortFileFieldName/>
+    <extensionFieldName/>
+    <pathFieldName/>
+    <sizeFieldName/>
+    <hiddenFieldName/>
+    <lastModificationTimeFieldName/>
+    <uriNameFieldName/>
+    <rootUriNameFieldName/>
+    <files>
+      <file>
+        <name>${PROJECT_HOME}/output/amelioration/conformite/population_evry_ameliore.csv</name>
+        <filemask/>
+        <exclude_filemask/>
+        <file_required>Y</file_required>
+        <include_subfolders>N</include_subfolders>
+      </file>
+    </files>
+    <accept_filenames>N</accept_filenames>
+    <accept_transform_name/>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field/>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <error_ignored>N</error_ignored>
+    <file_error_field/>
+    <file_error_message_field/>
+    <skip_bad_files>N</skip_bad_files>
+    <bad_line_files_destination_directory/>
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory/>
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory/>
+    <line_number_files_extension>line</line_number_files_extension>
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>Nom</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>CSP</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>CSP_code</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>statut</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+      <field>
+        <name>detail</name>
+        <position>-1</position>
+        <length>-1</length>
+        <type>String</type>
+        <ignore>N</ignore>
+        <format/>
+        <trim_type>none</trim_type>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <repeat>N</repeat>
+        <null_string/>
+        <if_null_value/>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>128</xloc>
+      <yloc>288</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
     <type>RegexEval</type>
     <name>"Nom" : espace parasite ?</name>
     <script>^[\p{Z}\s\u200B\uFEFF].*|.*[\p{Z}\s\u200B\uFEFF]$</script>
@@ -33,7 +247,7 @@
     <multiline>N</multiline>
     <unicode>N</unicode>
     <unix>N</unix>
-    <fields />
+    <fields/>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -42,9 +256,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>RegexEval</type>
@@ -62,7 +276,7 @@
     <multiline>N</multiline>
     <unicode>N</unicode>
     <unix>N</unix>
-    <fields />
+    <fields/>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -71,9 +285,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>ReplaceString</type>
@@ -84,9 +298,9 @@
         <out_stream_name>nom_propre</out_stream_name>
         <use_regex>Y</use_regex>
         <replace_string>^[\p{Z}\s\u200B\uFEFF]+|[\p{Z}\s\u200B\uFEFF]+$</replace_string>
-        <replace_by_string />
+        <replace_by_string/>
         <set_empty_string>N</set_empty_string>
-        <replace_field_by_string />
+        <replace_field_by_string/>
         <whole_word>N</whole_word>
         <case_sensitive>N</case_sensitive>
         <is_unicode>N</is_unicode>
@@ -96,9 +310,9 @@
         <out_stream_name>prenom_propre</out_stream_name>
         <use_regex>Y</use_regex>
         <replace_string>^[\p{Z}\s\u200B\uFEFF]+|[\p{Z}\s\u200B\uFEFF]+$</replace_string>
-        <replace_by_string />
+        <replace_by_string/>
         <set_empty_string>N</set_empty_string>
-        <replace_field_by_string />
+        <replace_field_by_string/>
         <whole_word>N</whole_word>
         <case_sensitive>N</case_sensitive>
         <is_unicode>N</is_unicode>
@@ -112,9 +326,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>RegexEval</type>
@@ -132,7 +346,7 @@
     <multiline>N</multiline>
     <unicode>N</unicode>
     <unix>N</unix>
-    <fields />
+    <fields/>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -141,9 +355,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>RegexEval</type>
@@ -161,7 +375,7 @@
     <multiline>N</multiline>
     <unicode>N</unicode>
     <unix>N</unix>
-    <fields />
+    <fields/>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -170,9 +384,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>ValueMapper</type>
@@ -181,7 +395,7 @@
     <target_field>nom_espace_01</target_field>
     <non_match_default>0</non_match_default>
     <keep_original_value_on_non_match>N</keep_original_value_on_non_match>
-    <target_type />
+    <target_type/>
     <fields>
       <field>
         <source_value>Y</source_value>
@@ -202,9 +416,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>ValueMapper</type>
@@ -213,7 +427,7 @@
     <target_field>prenom_espace_01</target_field>
     <non_match_default>0</non_match_default>
     <keep_original_value_on_non_match>N</keep_original_value_on_non_match>
-    <target_type />
+    <target_type/>
     <fields>
       <field>
         <source_value>Y</source_value>
@@ -234,9 +448,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>ValueMapper</type>
@@ -245,7 +459,7 @@
     <target_field>nom_ok_01</target_field>
     <non_match_default>0</non_match_default>
     <keep_original_value_on_non_match>N</keep_original_value_on_non_match>
-    <target_type />
+    <target_type/>
     <fields>
       <field>
         <source_value>Y</source_value>
@@ -266,9 +480,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>ValueMapper</type>
@@ -277,7 +491,7 @@
     <target_field>prenom_ok_01</target_field>
     <non_match_default>0</non_match_default>
     <keep_original_value_on_non_match>N</keep_original_value_on_non_match>
-    <target_type />
+    <target_type/>
     <fields>
       <field>
         <source_value>Y</source_value>
@@ -298,9 +512,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -313,16 +527,16 @@
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -331,16 +545,16 @@
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -349,16 +563,16 @@
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -367,16 +581,16 @@
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
     </fields>
@@ -388,9 +602,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -399,60 +613,60 @@
     <directory>${java.io.tmpdir}</directory>
     <prefix>grp</prefix>
     <ignore_aggregate>N</ignore_aggregate>
-    <group />
+    <group/>
     <fields>
       <field>
         <aggregate>nb_total</aggregate>
-        <subject />
+        <subject/>
         <type>COUNT_ANY</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>nb_esp_nom</aggregate>
         <subject>nom_espace_01</subject>
         <type>SUM</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>nb_esp_prenom</aggregate>
         <subject>prenom_espace_01</subject>
         <type>SUM</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>nb_nom_ok</aggregate>
         <subject>nom_ok_01</subject>
         <type>SUM</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>nb_prenom_ok</aggregate>
         <subject>prenom_ok_01</subject>
         <type>SUM</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>nb_tuples_exacts</aggregate>
         <subject>tuple_exact</subject>
         <type>SUM</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
       <field>
         <aggregate>taux_tuple_moyen</aggregate>
         <subject>tuple_taux</subject>
         <type>AVERAGE</type>
-        <valuefield />
-        <orderfield />
+        <valuefield/>
+        <orderfield/>
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname />
+    <linenr_fieldname/>
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -462,9 +676,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -477,16 +691,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -495,16 +709,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -513,16 +727,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -531,16 +745,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -549,16 +763,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -567,16 +781,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -585,16 +799,16 @@
         <type>Number</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
-        <conversion_mask />
+        <storage_type/>
+        <conversion_mask/>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
     </fields>
@@ -606,9 +820,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>Calculator</type>
@@ -618,14 +832,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_esp_nom</field_a>
       <field_b>nb_total</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -633,14 +847,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_esp_prenom</field_a>
       <field_b>nb_total</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -648,14 +862,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_nom_ok</field_a>
       <field_b>nb_total</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -663,14 +877,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_prenom_ok</field_a>
       <field_b>nb_total</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -678,14 +892,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_tuples_exacts</field_a>
       <field_b>nb_total</field_b>
-      <field_c />
-      <value_type />
+      <field_c/>
+      <value_type/>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <failIfNoFile>Y</failIfNoFile>
@@ -697,9 +911,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>Calculator</type>
@@ -708,15 +922,15 @@
       <field_name>nb_attributs</field_name>
       <calc_type>CONSTANT</calc_type>
       <field_a>2</field_a>
-      <field_b />
-      <field_c />
+      <field_b/>
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -724,14 +938,14 @@
       <calc_type>ADD</calc_type>
       <field_a>nom_ok_01</field_a>
       <field_b>prenom_ok_01</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -739,14 +953,14 @@
       <calc_type>DIVIDE</calc_type>
       <field_a>nb_attr_exacts</field_a>
       <field_b>nb_attributs</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <calculation>
@@ -754,14 +968,14 @@
       <calc_type>MULTIPLY</calc_type>
       <field_a>nom_ok_01</field_a>
       <field_b>prenom_ok_01</field_b>
-      <field_c />
+      <field_c/>
       <value_type>Integer</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
       <remove>N</remove>
     </calculation>
     <failIfNoFile>Y</failIfNoFile>
@@ -773,9 +987,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -851,13 +1065,43 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>Calculator</type>
     <name>Sans espace parasite</name>
+    <calculation>
+      <field_name>sans_esp_nom</field_name>
+      <calc_type>SUBTRACT</calc_type>
+      <field_a>nb_total</field_a>
+      <field_b>nb_esp_nom</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <calculation>
+      <field_name>sans_esp_prenom</field_name>
+      <calc_type>SUBTRACT</calc_type>
+      <field_a>nb_total</field_a>
+      <field_b>nb_esp_prenom</field_b>
+      <field_c/>
+      <value_type>Number</value_type>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
     <failIfNoFile>Y</failIfNoFile>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -867,63 +1111,297 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
-  <calculation>
-      <field_name>sans_esp_nom</field_name>
-      <calc_type>SUBTRACT</calc_type>
-      <field_a>nb_total</field_a>
-      <field_b>nb_esp_nom</field_b>
-      <field_c />
-      <value_type>Number</value_type>
-      <value_length>-1</value_length>
-      <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
-      <remove>N</remove>
-    </calculation>
-    <calculation>
-      <field_name>sans_esp_prenom</field_name>
-      <calc_type>SUBTRACT</calc_type>
-      <field_a>nb_total</field_a>
-      <field_b>nb_esp_prenom</field_b>
-      <field_c />
-      <value_type>Number</value_type>
-      <value_length>-1</value_length>
-      <value_precision>-1</value_precision>
-      <conversion_mask />
-      <decimal_symbol />
-      <grouping_symbol />
-      <currency_symbol />
-      <remove>N</remove>
-    </calculation>
-    </transform>
-  <transform><name>Total attributs exacts</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var nb_attr_exacts_total = nb_nom_ok + nb_prenom_ok;</jsScript_script></jsScript></jsScripts><fields><field><name>nb_attr_exacts_total</name><rename>nb_attr_exacts_total</rename><type>Number</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>1888</xloc><yloc>480</yloc></GUI></transform><transform><name>Une ligne par mesure</name><type>Normaliser</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><typefield>cle</typefield><fields><field><name>nb_nom_ok</name><value>Nom,conformite</value><norm>nb_ok</norm></field><field><name>nb_prenom_ok</name><value>Prénom,conformite</value><norm>nb_ok</norm></field><field><name>sans_esp_nom</name><value>Nom,sans_espace_parasite</value><norm>nb_ok</norm></field><field><name>sans_esp_prenom</name><value>Prénom,sans_espace_parasite</value><norm>nb_ok</norm></field><field><name>nb_tuples_exacts</name><value>tuple,tuples_exacts</value><norm>nb_ok</norm></field><field><name>nb_attr_exacts_total</name><value>tuple,score_tuple_moyen</value><norm>nb_ok</norm></field></fields><attributes /><GUI><xloc>2048</xloc><yloc>480</yloc></GUI></transform><transform><name>Separer attribut et metrique</name><type>FieldSplitter</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><splitfield>cle</splitfield><delimiter>,</delimiter><enclosure /><escape_string /><keep_split_field>N</keep_split_field><fields><field><name>attribut</name><id /><idrem>N</idrem><type>String</type><format /><group /><decimal /><currency /><length>-1</length><precision>-1</precision><nullif /><ifnull /><trimtype>none</trimtype></field><field><name>metrique</name><id /><idrem>N</idrem><type>String</type><format /><group /><decimal /><currency /><length>-1</length><precision>-1</precision><nullif /><ifnull /><trimtype>none</trimtype></field></fields><attributes /><GUI><xloc>2208</xloc><yloc>480</yloc></GUI></transform><transform><name>Niveau de la mesure</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>// niveau : attribut (une colonne), tuple (moyenne sur les tuples), table (tuples entierement exacts)
+    <attributes/>
+  </transform>
+  <transform>
+    <type>ScriptValueMod</type>
+    <name>Total attributs exacts</name>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var nb_attr_exacts_total = nb_nom_ok + nb_prenom_ok;</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>nb_attr_exacts_total</name>
+        <rename>nb_attr_exacts_total</rename>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <languageVersion>ES6</languageVersion>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1888</xloc>
+      <yloc>480</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Normaliser</type>
+    <name>Une ligne par mesure</name>
+    <typefield>cle</typefield>
+    <fields>
+      <field>
+        <name>nb_nom_ok</name>
+        <value>Nom,conformite</value>
+        <norm>nb_ok</norm>
+      </field>
+      <field>
+        <name>nb_prenom_ok</name>
+        <value>Prénom,conformite</value>
+        <norm>nb_ok</norm>
+      </field>
+      <field>
+        <name>sans_esp_nom</name>
+        <value>Nom,sans_espace_parasite</value>
+        <norm>nb_ok</norm>
+      </field>
+      <field>
+        <name>sans_esp_prenom</name>
+        <value>Prénom,sans_espace_parasite</value>
+        <norm>nb_ok</norm>
+      </field>
+      <field>
+        <name>nb_tuples_exacts</name>
+        <value>tuple,tuples_exacts</value>
+        <norm>nb_ok</norm>
+      </field>
+      <field>
+        <name>nb_attr_exacts_total</name>
+        <value>tuple,score_tuple_moyen</value>
+        <norm>nb_ok</norm>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2048</xloc>
+      <yloc>480</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>FieldSplitter</type>
+    <name>Separer attribut et metrique</name>
+    <splitfield>cle</splitfield>
+    <delimiter>,</delimiter>
+    <enclosure/>
+    <escape_string/>
+    <fields>
+      <field>
+        <name>attribut</name>
+        <id/>
+        <idrem>N</idrem>
+        <type>String</type>
+        <format/>
+        <group/>
+        <decimal/>
+        <currency/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <nullif/>
+        <ifnull/>
+        <trimtype>none</trimtype>
+      </field>
+      <field>
+        <name>metrique</name>
+        <id/>
+        <idrem>N</idrem>
+        <type>String</type>
+        <format/>
+        <group/>
+        <decimal/>
+        <currency/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <nullif/>
+        <ifnull/>
+        <trimtype>none</trimtype>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2208</xloc>
+      <yloc>480</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>ScriptValueMod</type>
+    <name>Niveau de la mesure</name>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>// niveau : attribut (une colonne), tuple (moyenne sur les tuples), table (tuples entierement exacts)
 var niveau = "attribut";
 if (metrique == "score_tuple_moyen") { niveau = "tuple"; nb_total = nb_total * 2; }
-else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript></jsScripts><fields><field><name>niveau</name><rename>niveau</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>nb_total</name><rename>nb_total</rename><type>Number</type><length>-1</length><precision>-1</precision><replace>Y</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>2368</xloc><yloc>480</yloc></GUI></transform><transform><name>Axe et table</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>axe</name><nullif>conformite</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Evry_ameliore</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>2528</xloc><yloc>480</yloc></GUI></transform><transform>
+else if (attribut == "tuple") { niveau = "table"; }</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>nb_total</name>
+        <rename>nb_total</rename>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>Y</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <languageVersion>ES6</languageVersion>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2368</xloc>
+      <yloc>480</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Constant</type>
+    <name>Axe et table</name>
+    <fields>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>conformite</nullif>
+        <name>axe</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>Population_Evry_ameliore</nullif>
+        <name>table</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2528</xloc>
+      <yloc>480</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
     <type>SelectValues</type>
     <name>Colonnes des mesures</name>
     <fields>
-      <field><name>axe</name><rename /><length>-2</length><precision>-2</precision></field><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>attribut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>metrique</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_ok</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_total</name><rename /><length>-2</length><precision>-2</precision></field><field><name>niveau</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified><meta>
+      <field>
+        <name>axe</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>table</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_ok</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_total</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+      <meta>
         <name>nb_ok</name>
         <rename>nb_ok</rename>
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
       <meta>
@@ -932,19 +1410,19 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
         <type>Integer</type>
         <length>-2</length>
         <precision>-2</precision>
-        <storage_type />
+        <storage_type/>
         <conversion_mask>#</conversion_mask>
         <date_format_lenient>N</date_format_lenient>
-        <date_format_locale />
-        <date_format_timezone />
+        <date_format_locale/>
+        <date_format_timezone/>
         <lenient_string_to_number>N</lenient_string_to_number>
-        <decimal_symbol />
-        <grouping_symbol />
-        <currency_symbol />
-        <encoding />
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
         <roundingType>half_even</roundingType>
       </meta>
-      </fields>
+    </fields>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -953,9 +1431,9 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -970,10 +1448,10 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine />
+    <endedLine/>
     <fileNameInField>N</fileNameInField>
-    <fileNameField />
-    <schema_definition />
+    <fileNameField/>
+    <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
       <name>${PROJECT_HOME}/output/mesures/conformite_population_evry_ameliore</name>
@@ -985,13 +1463,105 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format />
+      <date_time_format/>
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery />
+      <splitevery/>
     </file>
-    <fields><field><name>axe</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>table</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>attribut</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>metrique</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>nb_ok</name><type>Integer</type><format>#</format><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>nb_total</name><type>Integer</type><format>#</format><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>niveau</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <fields>
+      <field>
+        <name>axe</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>table</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>attribut</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>metrique</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>nb_ok</name>
+        <type>Integer</type>
+        <format>#</format>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>nb_total</name>
+        <type>Integer</type>
+        <format>#</format>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>niveau</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+    </fields>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -1000,9 +1570,9 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
   <order>
     <hop>
@@ -1080,8 +1650,48 @@ else if (attribut == "tuple") { niveau = "table"; }</jsScript_script></jsScript>
       <to>Projection</to>
       <enabled>Y</enabled>
     </hop>
-  <hop><from>Conversion en Number</from><to>Sans espace parasite</to><enabled>Y</enabled></hop><hop><from>Une ligne par mesure</from><to>Separer attribut et metrique</to><enabled>Y</enabled></hop><hop><from>Axe et table</from><to>Colonnes des mesures</to><enabled>Y</enabled></hop><hop><from>Colonnes des mesures</from><to>Ecrire les mesures</to><enabled>Y</enabled></hop><hop><from>Sans espace parasite</from><to>Total attributs exacts</to><enabled>Y</enabled></hop><hop><from>Total attributs exacts</from><to>Une ligne par mesure</to><enabled>Y</enabled></hop><hop><from>Separer attribut et metrique</from><to>Niveau de la mesure</to><enabled>Y</enabled></hop><hop><from>Niveau de la mesure</from><to>Axe et table</to><enabled>Y</enabled></hop></order>
-  <notepads />
-  <attributes />
-  <transform_error_handling />
+    <hop>
+      <from>Conversion en Number</from>
+      <to>Sans espace parasite</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Une ligne par mesure</from>
+      <to>Separer attribut et metrique</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Axe et table</from>
+      <to>Colonnes des mesures</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Colonnes des mesures</from>
+      <to>Ecrire les mesures</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sans espace parasite</from>
+      <to>Total attributs exacts</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Total attributs exacts</from>
+      <to>Une ligne par mesure</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Separer attribut et metrique</from>
+      <to>Niveau de la mesure</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Niveau de la mesure</from>
+      <to>Axe et table</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <notepads/>
+  <attributes/>
+  <transform_error_handling/>
 </pipeline>

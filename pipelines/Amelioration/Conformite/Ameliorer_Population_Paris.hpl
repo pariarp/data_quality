@@ -1,15 +1,33 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<pipeline><info><name>Ameliorer_Population_Paris</name><name_sync_with_filename>Y</name_sync_with_filename><description /><extended_description /><pipeline_version /><pipeline_type>Normal</pipeline_type><parameters /></info><notepads /><order><hop><from>Lire Population_Paris</from><to>Corriger et tracer</to><enabled>Y</enabled></hop><hop><from>Corriger et tracer</from><to>Colonnes ameliorees</to><enabled>Y</enabled></hop><hop><from>Colonnes ameliorees</from><to>Ecrire la table amelioree</to><enabled>Y</enabled></hop></order><transform>
+<?xml version="1.0" encoding="UTF-8"?>
+<pipeline>
+  <info>
+    <pipeline_version/>
+    <capture_transform_performance>N</capture_transform_performance>
+    <transform_performance_capturing_delay>1000</transform_performance_capturing_delay>
+    <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
+    <pipeline_type>Normal</pipeline_type>
+    <pipeline_status>0</pipeline_status>
+    <parameters/>
+    <name>Ameliorer_Population_Paris</name>
+    <name_sync_with_filename>Y</name_sync_with_filename>
+    <description/>
+    <extended_description/>
+    <created_user>-</created_user>
+    <modified_user>-</modified_user>
+    <created_date>2026/12/02 15:54:14.881</created_date>
+    <modified_date>2026/12/02 15:54:14.881</modified_date>
+  </info>
+  <transform>
     <type>ExcelInput</type>
     <name>Lire Population_Paris</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask />
-      <exclude_filemask />
-      <file_required />
-      <include_subfolders />
+      <filemask/>
+      <exclude_filemask/>
+      <file_required/>
+      <include_subfolders/>
     </file>
-    <filefield />
+    <filefield/>
     <sheets>
       <sheet>
         <name>Population_Paris</name>
@@ -18,14 +36,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield />
+    <sheetfield/>
     <header>Y</header>
-    <schema_definition />
+    <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield />
-    <sheetrownumfield />
+    <rownumfield/>
+    <sheetrownumfield/>
     <limit>0</limit>
     <fields>
       <field>
@@ -35,9 +53,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency />
-        <decimal />
-        <group />
+        <currency/>
+        <decimal/>
+        <group/>
         <repeat>N</repeat>
       </field>
       <field>
@@ -46,10 +64,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
-        <currency />
-        <decimal />
-        <group />
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
         <repeat>N</repeat>
       </field>
       <field>
@@ -58,10 +76,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
-        <currency />
-        <decimal />
-        <group />
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
         <repeat>N</repeat>
       </field>
       <field>
@@ -70,10 +88,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
-        <currency />
-        <decimal />
-        <group />
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
         <repeat>N</repeat>
       </field>
       <field>
@@ -83,34 +101,34 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency />
-        <decimal />
-        <group />
+        <currency/>
+        <decimal/>
+        <group/>
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory />
+    <bad_line_files_destination_directory/>
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory />
+    <error_line_files_destination_directory/>
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory />
+    <line_number_files_destination_directory/>
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field />
-    <accept_transform_name />
-    <encoding />
+    <accept_field/>
+    <accept_transform_name/>
+    <encoding/>
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName />
-    <pathFieldName />
-    <hiddenFieldName />
-    <lastModificationTimeFieldName />
-    <uriNameFieldName />
-    <rootUriNameFieldName />
-    <extensionFieldName />
-    <sizeFieldName />
+    <shortFileFieldName/>
+    <pathFieldName/>
+    <hiddenFieldName/>
+    <lastModificationTimeFieldName/>
+    <uriNameFieldName/>
+    <rootUriNameFieldName/>
+    <extensionFieldName/>
+    <sizeFieldName/>
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -121,16 +139,23 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
-  <transform><name>Corriger et tracer</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function texte(v) { return v == null ? "" : String(v); }
+  <transform>
+    <type>ScriptValueMod</type>
+    <name>Corriger et tracer</name>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>function texte(v) { return v == null ? "" : String(v); }
 // espaces de debut et de fin retires, espaces multiples reduits a un seul
 function propre(v) { return texte(v).replace(/[\s ​﻿]+/g, " ").replace(/^ | $/g, ""); }
 function entier(v) { return propre(v).replace(/\.0$/, ""); }
 var journal = [], a_verifier = false;
-function noter(attribut, avant, apres) { if (texte(avant) != apres) journal.push(attribut + " : [" + texte(avant) + "] -&gt; [" + apres + "]"); return apres; }
+function noter(attribut, avant, apres) { if (texte(avant) != apres) journal.push(attribut + " : [" + texte(avant) + "] -> [" + apres + "]"); return apres; }
 function verifier(motif) { a_verifier = true; journal.push(motif); }
 var id_c = entier(ID_Personne);
 var nom_c = noter("Nom", Nom, propre(Nom));
@@ -144,17 +169,168 @@ var csp_c = noter("CSP", texte(CSP).replace(/\.0$/, ""), entier(CSP));
 var s = csp_c.toLowerCase().replace(/[éèê]/g, "e");
 var code = "";
 if (/^[1-8]$/.test(s)) code = s;
-else if (s.indexOf("agricult") &gt;= 0) code = "1";
-else if (s.indexOf("artisan") &gt;= 0 || s.indexOf("commer") &gt;= 0) code = "2";
-else if (s.indexOf("cadre") &gt;= 0) code = "3";
-else if (s.indexOf("interm") &gt;= 0) code = "4";
-else if (s.indexOf("employ") &gt;= 0) code = "5";
-else if (s.indexOf("ouvri") &gt;= 0) code = "6";
-else if (s.indexOf("etudiant") &gt;= 0) code = "7";
-else if (s.indexOf("retrait") &gt;= 0) code = "8";
+else if (s.indexOf("agricult") >= 0) code = "1";
+else if (s.indexOf("artisan") >= 0 || s.indexOf("commer") >= 0) code = "2";
+else if (s.indexOf("cadre") >= 0) code = "3";
+else if (s.indexOf("interm") >= 0) code = "4";
+else if (s.indexOf("employ") >= 0) code = "5";
+else if (s.indexOf("ouvri") >= 0) code = "6";
+else if (s.indexOf("etudiant") >= 0) code = "7";
+else if (s.indexOf("retrait") >= 0) code = "8";
 if (csp_c != "" &amp;&amp; code == "") verifier("CSP non reconnue");
-var statut = a_verifier ? "A_VERIFIER" : (journal.length &gt; 0 ? "CORRIGE" : "INCHANGE");
-var detail = journal.join(" | ");</jsScript_script></jsScript></jsScripts><fields><field><name>id_c</name><rename>id_c</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>nom_c</name><rename>nom_c</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>prenom_c</name><rename>prenom_c</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>adresse_c</name><rename>adresse_c</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>csp_c</name><rename>csp_c</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>code</name><rename>code</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>statut</name><rename>statut</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>detail</name><rename>detail</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>128</yloc></GUI></transform><transform><name>Colonnes ameliorees</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>id_c</name><rename>ID_Personne</rename><length>-2</length><precision>-2</precision></field><field><name>nom_c</name><rename>Nom</rename><length>-2</length><precision>-2</precision></field><field><name>prenom_c</name><rename>Prénom</rename><length>-2</length><precision>-2</precision></field><field><name>adresse_c</name><rename>Adresse</rename><length>-2</length><precision>-2</precision></field><field><name>csp_c</name><rename>CSP</rename><length>-2</length><precision>-2</precision></field><field><name>code</name><rename>CSP_code</rename><length>-2</length><precision>-2</precision></field><field><name>statut</name><rename>statut</rename><length>-2</length><precision>-2</precision></field><field><name>detail</name><rename>detail</rename><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>128</yloc></GUI></transform><transform>
+var statut = a_verifier ? "A_VERIFIER" : (journal.length > 0 ? "CORRIGE" : "INCHANGE");
+var detail = journal.join(" | ");</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>id_c</name>
+        <rename>id_c</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>nom_c</name>
+        <rename>nom_c</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>prenom_c</name>
+        <rename>prenom_c</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>adresse_c</name>
+        <rename>adresse_c</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>csp_c</name>
+        <rename>csp_c</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>code</name>
+        <rename>code</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>statut</name>
+        <rename>statut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>detail</name>
+        <rename>detail</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+    <languageVersion>ES6</languageVersion>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>304</xloc>
+      <yloc>128</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Colonnes ameliorees</name>
+    <fields>
+      <field>
+        <name>id_c</name>
+        <rename>ID_Personne</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nom_c</name>
+        <rename>Nom</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>prenom_c</name>
+        <rename>Prénom</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>adresse_c</name>
+        <rename>Adresse</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>csp_c</name>
+        <rename>CSP</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>code</name>
+        <rename>CSP_code</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>statut</name>
+        <rename>statut</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>detail</name>
+        <rename>detail</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>512</xloc>
+      <yloc>128</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
     <type>TextFileOutput</type>
     <name>Ecrire la table amelioree</name>
     <compression>None</compression>
@@ -167,13 +343,13 @@ var detail = journal.join(" | ");</jsScript_script></jsScript></jsScripts><field
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine />
+    <endedLine/>
     <fileNameInField>N</fileNameInField>
-    <fileNameField />
-    <schema_definition />
+    <fileNameField/>
+    <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/population_paris_ameliore</name>
+      <name>${PROJECT_HOME}/output/amelioration/conformite/population_paris_ameliore</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -182,13 +358,118 @@ var detail = journal.join(" | ");</jsScript_script></jsScript></jsScripts><field
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format />
+      <date_time_format/>
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery />
+      <splitevery/>
     </file>
-    <fields><field><name>ID_Personne</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>Nom</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>Prénom</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>Adresse</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>CSP</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>CSP_code</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>statut</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>detail</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>CSP_code</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif/>
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+    </fields>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -197,8 +478,28 @@ var detail = journal.join(" | ");</jsScript_script></jsScript></jsScripts><field
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name />
+      <schema_name/>
     </partitioning>
-    <attributes />
+    <attributes/>
   </transform>
-  <transform_error_handling /><attributes /></pipeline>
+  <order>
+    <hop>
+      <from>Lire Population_Paris</from>
+      <to>Corriger et tracer</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Corriger et tracer</from>
+      <to>Colonnes ameliorees</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Colonnes ameliorees</from>
+      <to>Ecrire la table amelioree</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <notepads/>
+  <attributes/>
+  <transform_error_handling/>
+</pipeline>
