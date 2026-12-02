@@ -40,7 +40,7 @@
     <copies>1</copies>
     <GUI>
       <xloc>624</xloc>
-      <yloc>448</yloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -55,7 +55,7 @@
     <copies>1</copies>
     <GUI>
       <xloc>800</xloc>
-      <yloc>448</yloc>
+      <yloc>112</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -369,11 +369,11 @@
     <sizeFieldName/>
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
-    <distribute>Y</distribute>
+    <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>304</xloc>
-      <yloc>288</yloc>
+      <xloc>288</xloc>
+      <yloc>480</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -654,8 +654,442 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
+      <xloc>1792</xloc>
+      <yloc>488</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>FilterRows</type>
+    <name>Filter rows adresse</name>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <operator>-</operator>
+        <leftvalue>nb_occurence</leftvalue>
+        <function>&gt;</function>
+        <value>
+          <name>constant</name>
+          <type>Integer</type>
+          <text>1</text>
+          <length>-1</length>
+          <precision>0</precision>
+          <isnull>N</isnull>
+          <mask>####0;-####0</mask>
+        </value>
+        <conditions/>
+      </condition>
+    </compare>
+    <send_true_to>Doublons_ID adresse</send_true_to>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>624</xloc>
+      <yloc>848</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Dummy</type>
+    <name>Doublons_ID adresse</name>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>800</xloc>
+      <yloc>848</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Calculator</type>
+    <name>Calculator adresse</name>
+    <calculation>
+      <field_name>taux/unicite</field_name>
+      <calc_type>DIVIDE</calc_type>
+      <field_a>nb_distinct</field_a>
+      <field_b>nb_total</field_b>
+      <field_c/>
+      <value_type/>
+      <value_length>-1</value_length>
+      <value_precision>-1</value_precision>
+      <conversion_mask/>
+      <decimal_symbol/>
+      <grouping_symbol/>
+      <currency_symbol/>
+      <remove>N</remove>
+    </calculation>
+    <failIfNoFile>Y</failIfNoFile>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1152</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Select values adresse</name>
+    <fields>
+      <select_unspecified>N</select_unspecified>
+      <meta>
+        <name>nb_distinct</name>
+        <rename>nb_distinct</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>nb_total</name>
+        <rename>nb_total</rename>
+        <type>Number</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask/>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>976</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>GroupBy</type>
+    <name>Calcule_Indicateurs adresse</name>
+    <all_rows>N</all_rows>
+    <directory>${java.io.tmpdir}</directory>
+    <prefix>grp</prefix>
+    <ignore_aggregate>N</ignore_aggregate>
+    <group/>
+    <fields>
+      <field>
+        <aggregate>nb_distinct</aggregate>
+        <subject/>
+        <type>COUNT_ANY</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
+      <field>
+        <aggregate>nb_total</aggregate>
+        <subject>nb_occurence</subject>
+        <type>SUM</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
+    </fields>
+    <add_linenr>N</add_linenr>
+    <linenr_fieldname/>
+    <give_back_row>N</give_back_row>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>800</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>GroupBy</type>
+    <name>Group by ID_Adr adresse</name>
+    <all_rows>N</all_rows>
+    <directory>${java.io.tmpdir}</directory>
+    <prefix>grp</prefix>
+    <ignore_aggregate>N</ignore_aggregate>
+    <group>
+      <field>
+        <name>N</name>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+      </field>
+    </group>
+    <fields>
+      <field>
+        <aggregate>nb_occurence</aggregate>
+        <subject/>
+        <type>COUNT_ANY</type>
+        <valuefield/>
+        <orderfield/>
+      </field>
+    </fields>
+    <add_linenr>N</add_linenr>
+    <linenr_fieldname/>
+    <give_back_row>N</give_back_row>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>624</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SortRows</type>
+    <name>Sort rows adresse</name>
+    <fields>
+      <field>
+        <name>N</name>
+        <ascending>Y</ascending>
+        <case_sensitive>Y</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <ascending>Y</ascending>
+        <case_sensitive>Y</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <ascending>Y</ascending>
+        <case_sensitive>Y</case_sensitive>
+        <collator_enabled>N</collator_enabled>
+        <collator_strength>0</collator_strength>
+        <presorted>N</presorted>
+      </field>
+    </fields>
+    <directory>${java.io.tmpdir}</directory>
+    <sort_prefix>out</sort_prefix>
+    <sort_size>1000000</sort_size>
+    <free_memory/>
+    <unique_rows>N</unique_rows>
+    <compress>N</compress>
+    <compress_variables/>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>480</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Constant</type>
+    <name>Axe et table adresse</name>
+    <fields>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>unicite</nullif>
+        <name>axe</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>Consommation_Evry</nullif>
+        <name>table</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>N, Nom_Rue, Code_Postal</nullif>
+        <name>attribut</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+      <field>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>unicite_exacte</nullif>
+        <name>metrique</name>
+        <type>String</type>
+        <format/>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1312</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <description/>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>SelectValues</type>
+    <name>Colonnes des mesures adresse</name>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>table</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename/>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_distinct</name>
+        <rename>nb_ok</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>nb_total</name>
+        <rename>nb_total</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <select_unspecified>N</select_unspecified>
+      <meta>
+        <name>nb_ok</name>
+        <rename>nb_ok</rename>
+        <type>Integer</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask>#</conversion_mask>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+      <meta>
+        <name>nb_total</name>
+        <rename>nb_total</rename>
+        <type>Integer</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <storage_type/>
+        <conversion_mask>#</conversion_mask>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>N</lenient_string_to_number>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <encoding/>
+        <roundingType>half_even</roundingType>
+      </meta>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1472</xloc>
+      <yloc>688</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+  </transform>
+  <transform>
+    <type>Dummy</type>
+    <name>Reunir les mesures</name>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
       <xloc>1632</xloc>
-      <yloc>288</yloc>
+      <yloc>488</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -710,7 +1144,62 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
+      <from>Filter rows adresse</from>
+      <to>Doublons_ID adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Select values adresse</from>
+      <to>Calculator adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Group by ID_Adr adresse</from>
+      <to>Calcule_Indicateurs adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Calcule_Indicateurs adresse</from>
+      <to>Select values adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Group by ID_Adr adresse</from>
+      <to>Filter rows adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>S2_Consommation_Evry</from>
+      <to>Sort rows adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Sort rows adresse</from>
+      <to>Group by ID_Adr adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Calculator adresse</from>
+      <to>Axe et table adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Axe et table adresse</from>
+      <to>Colonnes des mesures adresse</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
       <from>Colonnes des mesures</from>
+      <to>Reunir les mesures</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Colonnes des mesures adresse</from>
+      <to>Reunir les mesures</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Reunir les mesures</from>
       <to>Ecrire les mesures</to>
       <enabled>Y</enabled>
     </hop>

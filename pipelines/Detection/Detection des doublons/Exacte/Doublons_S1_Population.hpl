@@ -802,7 +802,7 @@
   </transform>
   <transform>
     <type>TextFileOutput</type>
-    <name>Ecrire les mesures_identite</name>
+    <name>Ecrire les mesures</name>
     <compression>None</compression>
     <create_parent_folder>Y</create_parent_folder>
     <separator>;</separator>
@@ -819,7 +819,7 @@
     <schema_definition/>
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/mesures/unicite_population_paris_identite</name>
+      <name>${PROJECT_HOME}/output/mesures/unicite_population_paris</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -917,8 +917,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>2592</xloc>
-      <yloc>960</yloc>
+      <xloc>2752</xloc>
+      <yloc>1024</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1083,124 +1083,13 @@
     <attributes/>
   </transform>
   <transform>
-    <type>TextFileOutput</type>
-    <name>Ecrire les mesures_id</name>
-    <compression>None</compression>
-    <create_parent_folder>Y</create_parent_folder>
-    <separator>;</separator>
-    <enclosure>"</enclosure>
-    <enclosure_forced>N</enclosure_forced>
-    <enclosure_fix_disabled>N</enclosure_fix_disabled>
-    <header>Y</header>
-    <footer>N</footer>
-    <format>DOS</format>
-    <encoding>UTF-8</encoding>
-    <endedLine/>
-    <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
-    <ignore_fields>N</ignore_fields>
-    <file>
-      <name>${PROJECT_HOME}/output/mesures/unicite_population_paris_id</name>
-      <do_not_open_new_file_init>Y</do_not_open_new_file_init>
-      <extension>csv</extension>
-      <append>N</append>
-      <split>N</split>
-      <haspartno>N</haspartno>
-      <add_date>N</add_date>
-      <add_time>N</add_time>
-      <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
-      <add_to_result_filenames>Y</add_to_result_filenames>
-      <pad>N</pad>
-      <fast_dump>N</fast_dump>
-      <splitevery/>
-    </file>
-    <fields>
-      <field>
-        <name>axe</name>
-        <type>String</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-      <field>
-        <name>table</name>
-        <type>String</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-      <field>
-        <name>attribut</name>
-        <type>String</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-      <field>
-        <name>metrique</name>
-        <type>String</type>
-        <format/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-      <field>
-        <name>nb_ok</name>
-        <type>Integer</type>
-        <format>#</format>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-      <field>
-        <name>nb_total</name>
-        <type>Integer</type>
-        <format>#</format>
-        <length>-1</length>
-        <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
-        <trim_type>none</trim_type>
-        <roundingType>half_even</roundingType>
-      </field>
-    </fields>
+    <type>Dummy</type>
+    <name>Reunir les mesures</name>
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
       <xloc>2592</xloc>
-      <yloc>1088</yloc>
+      <yloc>1024</yloc>
     </GUI>
     <partitioning>
       <method>none</method>
@@ -1291,7 +1180,7 @@
     </hop>
     <hop>
       <from>Colonnes des mesures_identite</from>
-      <to>Ecrire les mesures_identite</to>
+      <to>Reunir les mesures</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
@@ -1306,7 +1195,12 @@
     </hop>
     <hop>
       <from>Colonnes des mesures_id</from>
-      <to>Ecrire les mesures_id</to>
+      <to>Reunir les mesures</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Reunir les mesures</from>
+      <to>Ecrire les mesures</to>
       <enabled>Y</enabled>
     </hop>
   </order>
