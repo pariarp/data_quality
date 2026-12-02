@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <pipeline>
   <info>
     <capture_transform_performance>N</capture_transform_performance>
@@ -6,8 +6,8 @@
     <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
     <pipeline_type>Normal</pipeline_type>
     <pipeline_status>-1</pipeline_status>
-    <parameters/>
-    <name>New pipeline</name>
+    <parameters />
+    <name>Consommation_CSP</name>
     <name_sync_with_filename>Y</name_sync_with_filename>
     <created_user>-</created_user>
     <modified_user>-</modified_user>
@@ -38,9 +38,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -74,10 +74,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -86,9 +86,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -122,10 +122,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
@@ -134,9 +134,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -154,10 +154,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -166,21 +166,21 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ExcelInput</type>
     <name>S1_Population_Paris</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>Population_Paris</name>
@@ -189,14 +189,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -206,9 +206,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -217,10 +217,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -229,10 +229,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -241,10 +241,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -254,34 +254,34 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -292,21 +292,21 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ExcelInput</type>
     <name>S1_Consommation_Paris</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>Consommation_Paris</name>
@@ -315,14 +315,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -332,9 +332,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -344,9 +344,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -355,10 +355,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -368,9 +368,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -379,35 +379,35 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -418,16 +418,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Validité_Code_Postal</name>
     <script>^(75)0([0-1][1-9]||10|20)</script>
     <matcher>Code_Postal</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -442,27 +442,27 @@
       <field>
         <name>dep</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>arr</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -474,9 +474,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -484,7 +484,7 @@
     <fields>
       <field>
         <in_stream_name>Nom_Rue</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -492,12 +492,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>N</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -505,8 +505,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -517,9 +517,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>FilterRows</type>
@@ -530,8 +530,8 @@
         <operator>-</operator>
         <leftvalue>dep</leftvalue>
         <function>IS NOT NULL</function>
-        <rightvalue/>
-        <conditions/>
+        <rightvalue />
+        <conditions />
       </condition>
     </compare>
     <send_true_to>UPPER(Nom_Rue)</send_true_to>
@@ -544,9 +544,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -561,77 +561,77 @@
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/CSP_Consommation_Paris_code_postal_invalide.csv</name>
+      <name>${PROJECT_HOME}/output/mappings/rejets/CSP_Consommation_Paris_code_postal_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
-      <extension/>
+      <extension />
       <append>N</append>
       <split>N</split>
       <haspartno>N</haspartno>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_Adr</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>N</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Code_Postal</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -641,10 +641,10 @@
         <format>0.00</format>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
+        <currency />
         <decimal>.</decimal>
-        <group/>
-        <nullif/>
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -657,16 +657,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Extraction de (Ville, N, Nom_Rue)</name>
     <script>(?i)^\s*(.*?)\s*(?:,\s*|\s+)(\d+\s*(?:BIS|TER|QUATER)?)\s+(?:(?:ALL[EÉ]E|AVENUE|AV|BOULEVARD|BD|BLD|CHEMIN|CIT[EÉ]|COURS|ESPLANADE|IMPASSE|PASSAGE|PLACE|PROMENADE|QUAI|ROUTE|RUE|SENTIER|SQUARE|VILLA)\.?\s+)?(.+?)\s*$</script>
     <matcher>Adresse</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -681,40 +681,40 @@
       <field>
         <name>Ville</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>N</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>Nom_Rue</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -727,9 +727,9 @@
     <description>On peut chercher à élargir la regex (ex. Paris à la fin)</description>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -737,7 +737,7 @@
     <fields>
       <field>
         <in_stream_name>Nom_Rue</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -745,12 +745,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>Ville</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -758,12 +758,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>N</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -771,8 +771,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -783,9 +783,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>FilterRows</type>
@@ -803,12 +803,12 @@
           <length>-1</length>
           <precision>-1</precision>
           <isnull>N</isnull>
-          <mask/>
+          <mask />
         </value>
-        <conditions/>
+        <conditions />
       </condition>
     </compare>
-    <send_true_to>MAP (Paris-->75)</send_true_to>
+    <send_true_to>MAP (Paris--&gt;75)</send_true_to>
     <send_false_to>Rejets ville S1</send_false_to>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -818,9 +818,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -835,77 +835,77 @@
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/CSP_Population_Paris_ville_invalide.csv</name>
+      <name>${PROJECT_HOME}/output/mappings/rejets/CSP_Population_Paris_ville_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
-      <extension/>
+      <extension />
       <append>N</append>
       <split>N</split>
       <haspartno>N</haspartno>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_Adr</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>N</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Code_Postal</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -915,10 +915,10 @@
         <format>0.00</format>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
+        <currency />
         <decimal>.</decimal>
-        <group/>
-        <nullif/>
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -931,16 +931,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Extraction Nom_Rue</name>
     <script>^\s*(?:(?:ALL[EÉ]E|AVENUE|AV|BOULEVARD|BD|BLD|CHEMIN|CIT[EÉ]|COURS|ESPLANADE|IMPASSE|PASSAGE|PLACE|PROMENADE|QUAI|ROUTE|RUE|SENTIER|SQUARE|VILLA)\.?\s+)?(.+?)\s*</script>
     <matcher>Nom_Rue</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -955,14 +955,14 @@
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -974,18 +974,18 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ValueMapper</type>
-    <name>MAP (Paris-->75)</name>
+    <name>MAP (Paris--&gt;75)</name>
     <field_to_use>Ville</field_to_use>
     <target_field>dep</target_field>
-    <non_match_default/>
+    <non_match_default />
     <keep_original_value_on_non_match>Y</keep_original_value_on_non_match>
-    <target_type/>
+    <target_type />
     <fields>
       <field>
         <source_value>PARIS</source_value>
@@ -1001,9 +1001,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>MergeJoin</type>
@@ -1029,9 +1029,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -1065,10 +1065,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -1077,9 +1077,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -1113,10 +1113,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
@@ -1125,21 +1125,21 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ExcelInput</type>
     <name>S2_Population_Evry</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>Population_Evry</name>
@@ -1148,14 +1148,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -1165,9 +1165,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1176,10 +1176,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1188,10 +1188,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1200,10 +1200,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1213,34 +1213,34 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -1251,21 +1251,21 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ExcelInput</type>
     <name>S2_Consommation_Evry</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>Consommation_Evry</name>
@@ -1274,14 +1274,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -1291,9 +1291,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1303,9 +1303,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1314,10 +1314,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1327,9 +1327,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -1338,35 +1338,35 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -1377,16 +1377,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Validité_Code_Postal </name>
     <script>^(91)0([0-7][0-9]|80)</script>
     <matcher>Code_Postal</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -1401,27 +1401,27 @@
       <field>
         <name>dep</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>arr</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -1433,9 +1433,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -1443,7 +1443,7 @@
     <fields>
       <field>
         <in_stream_name>Nom_Rue</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -1451,12 +1451,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>N</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -1464,8 +1464,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -1476,9 +1476,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>FilterRows</type>
@@ -1489,8 +1489,8 @@
         <operator>-</operator>
         <leftvalue>dep</leftvalue>
         <function>IS NOT NULL</function>
-        <rightvalue/>
-        <conditions/>
+        <rightvalue />
+        <conditions />
       </condition>
     </compare>
     <send_true_to>UPPER(Nom_Rue) </send_true_to>
@@ -1503,9 +1503,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -1520,77 +1520,77 @@
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/CSP_Consommation_Evry_code_postal_invalide.csv</name>
+      <name>${PROJECT_HOME}/output/mappings/rejets/CSP_Consommation_Evry_code_postal_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
-      <extension/>
+      <extension />
       <append>N</append>
       <split>N</split>
       <haspartno>N</haspartno>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_Adr</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>N</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Code_Postal</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -1600,10 +1600,10 @@
         <format>0.00</format>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
+        <currency />
         <decimal>.</decimal>
-        <group/>
-        <nullif/>
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -1616,16 +1616,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Extraction de (Ville, Code_Postal, N, Nom_Rue) </name>
     <script>(?i)^\s*(.*?)\s*(?:,\s*|\s+)(?:(\d{5})\s*(?:,\s*|\s+))?(\d+\s*(?:BIS|TER|QUATER)?)\s+(?:(?:ALL[EÉ]E|AVENUE|AV|BOULEVARD|BD|BLD|CHEMIN|CIT[EÉ]|COURS|ESPLANADE|IMPASSE|PASSAGE|PLACE|PROMENADE|QUAI|ROUTE|RUE|SENTIER|SQUARE|VILLA)\.?\s+)?(.+?)\s*$</script>
     <matcher>Adresse</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -1640,53 +1640,53 @@
       <field>
         <name>Ville</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>Code_Postal</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>N</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
       <field>
         <name>Nom_Rue</name>
         <type>None</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -1699,9 +1699,9 @@
     <description>On peut chercher à élargir la regex (ex. Paris à la fin)</description>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -1709,7 +1709,7 @@
     <fields>
       <field>
         <in_stream_name>Nom_Rue</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -1717,12 +1717,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>Ville</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -1730,12 +1730,12 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
       <field>
         <in_stream_name>N</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>none</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -1743,8 +1743,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -1755,9 +1755,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>FilterRows</type>
@@ -1775,9 +1775,9 @@
           <length>-1</length>
           <precision>-1</precision>
           <isnull>N</isnull>
-          <mask/>
+          <mask />
         </value>
-        <conditions/>
+        <conditions />
       </condition>
     </compare>
     <send_true_to>Tri de S2_Population_Evry</send_true_to>
@@ -1791,9 +1791,9 @@
     <description>ne vérifie que le code postal et non la ville</description>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -1808,77 +1808,77 @@
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/rejets/CSP_Population_Evry_ville_invalide.csv</name>
+      <name>${PROJECT_HOME}/output/mappings/rejets/CSP_Population_Evry_ville_invalide.csv</name>
       <do_not_open_new_file_init>Y</do_not_open_new_file_init>
-      <extension/>
+      <extension />
       <append>N</append>
       <split>N</split>
       <haspartno>N</haspartno>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_Personne</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Nom</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Prénom</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
       <field>
         <name>Adresse</name>
         <type>String</type>
-        <format/>
+        <format />
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -1888,10 +1888,10 @@
         <format>0.00</format>
         <length>-1</length>
         <precision>-1</precision>
-        <currency/>
+        <currency />
         <decimal>.</decimal>
-        <group/>
-        <nullif/>
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <roundingType>half_even</roundingType>
       </field>
@@ -1904,16 +1904,16 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>RegexEval</type>
     <name>Extraction Nom_Rue </name>
     <script>^\s*(?:(?:ALL[EÉ]E|AVENUE|AV|BOULEVARD|BD|BLD|CHEMIN|CIT[EÉ]|COURS|ESPLANADE|IMPASSE|PASSAGE|PLACE|PROMENADE|QUAI|ROUTE|RUE|SENTIER|SQUARE|VILLA)\.?\s+)?(.+?)\s*</script>
     <matcher>Nom_Rue</matcher>
-    <resultfieldname/>
+    <resultfieldname />
     <usevar>N</usevar>
     <allowcapturegroups>Y</allowcapturegroups>
     <replacefields>Y</replacefields>
@@ -1928,14 +1928,14 @@
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
-        <group/>
-        <decimal/>
-        <currency/>
+        <format />
+        <group />
+        <decimal />
+        <currency />
         <length>-1</length>
         <precision>-1</precision>
-        <nullif/>
-        <ifnull/>
+        <nullif />
+        <ifnull />
         <trimtype>none</trimtype>
       </field>
     </fields>
@@ -1947,9 +1947,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -1974,12 +1974,12 @@
         <aggregate>avg_kwj</aggregate>
         <subject>NB_KW_Jour</subject>
         <type>AVERAGE</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -1989,9 +1989,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -2009,10 +2009,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -2021,9 +2021,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>MergeJoin</type>
@@ -2045,18 +2045,18 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>Constant</type>
     <name>Jours/année</name>
     <fields>
       <field>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <nullif>365</nullif>
         <name>jours</name>
         <type>Number</type>
@@ -2074,9 +2074,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>Calculator</type>
@@ -2086,14 +2086,14 @@
       <calc_type>MULTIPLY</calc_type>
       <field_a>avg_kwj</field_a>
       <field_b>jours</field_b>
-      <field_c/>
+      <field_c />
       <value_type>Number</value_type>
       <value_length>-1</value_length>
       <value_precision>-1</value_precision>
-      <conversion_mask/>
-      <decimal_symbol/>
-      <grouping_symbol/>
-      <currency_symbol/>
+      <conversion_mask />
+      <decimal_symbol />
+      <grouping_symbol />
+      <currency_symbol />
       <remove>N</remove>
     </calculation>
     <failIfNoFile>Y</failIfNoFile>
@@ -2105,9 +2105,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2121,7 +2121,7 @@
       </field>
       <field>
         <name>Desc</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2133,7 +2133,7 @@
       </field>
       <field>
         <name>Consommation_moyenne_annuelle</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2147,9 +2147,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>TextFileOutput</type>
@@ -2164,28 +2164,28 @@
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/Consommation_CSP.csv</name>
+      <name>${PROJECT_HOME}/output/mappings/Consommation_CSP.csv</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
-      <extension/>
+      <extension />
       <append>N</append>
       <split>N</split>
       <haspartno>N</haspartno>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
-    <fields/>
+    <fields />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -2194,9 +2194,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2204,19 +2204,19 @@
     <fields>
       <field>
         <name>ID_CSP</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Desc</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2230,21 +2230,21 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ExcelInput</type>
     <name>S3_CSP</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>CSP</name>
@@ -2253,14 +2253,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -2270,9 +2270,9 @@
         <precision>-1</precision>
         <trim_type>none</trim_type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -2281,10 +2281,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -2293,10 +2293,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -2305,10 +2305,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -2317,35 +2317,35 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>N</distribute>
@@ -2356,9 +2356,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2366,61 +2366,61 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Prénom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Adresse</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>CSP</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>N</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom_Rue</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>ID_Adr</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Code_Postal</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2434,9 +2434,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2444,61 +2444,61 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Prénom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Adresse</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>CSP</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>N</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom_Rue</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>ID_Adr</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Code_Postal</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2512,9 +2512,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -2530,8 +2530,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -2542,43 +2542,43 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>DataGrid</type>
     <name>Table de correspondances</name>
     <fields>
       <field>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <name>CSP_cle_REF</name>
-        <type/>
-        <format/>
+        <type />
+        <format />
         <length>-1</length>
         <precision>-1</precision>
         <set_empty_string>N</set_empty_string>
       </field>
       <field>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <name>CSP_normalisée</name>
-        <type/>
-        <format/>
+        <type />
+        <format />
         <length>-1</length>
         <precision>-1</precision>
         <set_empty_string>N</set_empty_string>
       </field>
       <field>
-        <currency/>
-        <decimal/>
-        <group/>
+        <currency />
+        <decimal />
+        <group />
         <name>Code_CSP</name>
-        <type/>
-        <format/>
+        <type />
+        <format />
         <length>-1</length>
         <precision>-1</precision>
         <set_empty_string>N</set_empty_string>
@@ -2649,9 +2649,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>MergeJoin</type>
@@ -2673,9 +2673,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -2693,10 +2693,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -2705,9 +2705,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -2725,10 +2725,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -2737,9 +2737,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2747,25 +2747,25 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Prénom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Adresse</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2777,43 +2777,43 @@
       </field>
       <field>
         <name>N</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom_Rue</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>ID_Adr</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Code_Postal</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Desc</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2827,9 +2827,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2837,73 +2837,73 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Prénom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Adresse</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>CSP</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>N</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom_Rue</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>ID_Adr</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Code_Postal</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Desc</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -2917,9 +2917,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SelectValues</type>
@@ -2927,73 +2927,73 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Prénom</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Adresse</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>CSP</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>N</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Nom_Rue</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>ID_Adr</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Code_Postal</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
       <field>
         <name>Desc</name>
-        <rename/>
+        <rename />
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -3007,9 +3007,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -3027,10 +3027,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -3039,9 +3039,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>StringOperations</type>
@@ -3049,7 +3049,7 @@
     <fields>
       <field>
         <in_stream_name>Adresse</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <trim_type>both</trim_type>
         <lower_upper>upper</lower_upper>
         <init_cap>no</init_cap>
@@ -3057,8 +3057,8 @@
         <digits>none</digits>
         <remove_special_characters>none</remove_special_characters>
         <padding_type>none</padding_type>
-        <pad_len/>
-        <pad_char/>
+        <pad_len />
+        <pad_char />
       </field>
     </fields>
     <distribute>Y</distribute>
@@ -3069,9 +3069,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>MergeJoin</type>
@@ -3093,9 +3093,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -3113,10 +3113,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -3125,9 +3125,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -3145,10 +3145,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -3157,9 +3157,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>ReplaceString</type>
@@ -3167,12 +3167,12 @@
     <fields>
       <field>
         <in_stream_name>Desc</in_stream_name>
-        <out_stream_name/>
+        <out_stream_name />
         <use_regex>Y</use_regex>
         <replace_string>^[\p{Z}\s\u200B\uFEFF]+|[\p{Z}\s\u200B\uFEFF]+$</replace_string>
-        <replace_by_string/>
+        <replace_by_string />
         <set_empty_string>N</set_empty_string>
-        <replace_field_by_string/>
+        <replace_field_by_string />
         <whole_word>N</whole_word>
         <case_sensitive>N</case_sensitive>
         <is_unicode>N</is_unicode>
@@ -3186,9 +3186,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <order>
     <hop>
@@ -3248,7 +3248,7 @@
     </hop>
     <hop>
       <from>Ville valide ?</from>
-      <to>MAP (Paris-->75)</to>
+      <to>MAP (Paris--&gt;75)</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
@@ -3257,7 +3257,7 @@
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>MAP (Paris-->75)</from>
+      <from>MAP (Paris--&gt;75)</from>
       <to>Tri de S1_Population_Paris</to>
       <enabled>Y</enabled>
     </hop>
@@ -3467,7 +3467,7 @@
       <enabled>Y</enabled>
     </hop>
   </order>
-  <notepads/>
-  <attributes/>
-  <transform_error_handling/>
+  <notepads />
+  <attributes />
+  <transform_error_handling />
 </pipeline>

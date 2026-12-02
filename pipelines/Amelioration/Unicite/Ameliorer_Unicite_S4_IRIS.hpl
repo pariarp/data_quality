@@ -660,7 +660,7 @@ var detail = motifs.join(" | ");</jsScript_script>
     <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/unicite/iris_unicite_ameliore</name>
+      <name>${PROJECT_HOME}/output/amelioration/unicite/iris</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>

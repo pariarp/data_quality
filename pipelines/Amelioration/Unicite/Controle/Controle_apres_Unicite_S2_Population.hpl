@@ -693,7 +693,7 @@
     <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/mesures/unicite_population_evry_ameliore</name>
+      <name>${PROJECT_HOME}/output/mesures/unicite/apres/population_evry</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -1177,7 +1177,7 @@
     </partitioning>
     <attributes />
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/unicite/population_evry_unicite_ameliore.csv</name>
+      <name>${PROJECT_HOME}/output/amelioration/unicite/population_evry.csv</name>
       <filemask />
       <exclude_filemask />
       <file_required>Y</file_required>

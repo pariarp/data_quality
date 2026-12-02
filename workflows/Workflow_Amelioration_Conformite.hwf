@@ -28,7 +28,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Consommation_Paris.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Conformite_S1_Consommation.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -46,7 +46,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Ameliorer_Consommation_Paris</name>
+      <name>Ameliorer_Conformite_S1_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>240</xloc>
@@ -55,7 +55,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Consommation_Evry.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Conformite_S2_Consommation.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -73,7 +73,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Ameliorer_Consommation_Evry</name>
+      <name>Ameliorer_Conformite_S2_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>496</xloc>
@@ -82,7 +82,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Population_Paris.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Conformite_S1_Population.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -100,7 +100,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Ameliorer_Population_Paris</name>
+      <name>Ameliorer_Conformite_S1_Population</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>752</xloc>
@@ -109,7 +109,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Population_Evry.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Ameliorer_Conformite_S2_Population.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -127,7 +127,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Ameliorer_Population_Evry</name>
+      <name>Ameliorer_Conformite_S2_Population</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>1008</xloc>
@@ -136,7 +136,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Consommation_Paris.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Conformite_S1_Consommation.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -154,7 +154,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Controle_apres_Consommation_Paris</name>
+      <name>Controle_apres_Conformite_S1_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>240</xloc>
@@ -163,7 +163,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Consommation_Evry.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Conformite_S2_Consommation.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -181,7 +181,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Controle_apres_Consommation_Evry</name>
+      <name>Controle_apres_Conformite_S2_Consommation</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>496</xloc>
@@ -190,7 +190,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Population_Paris.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Conformite_S1_Population.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -208,7 +208,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Controle_apres_Population_Paris</name>
+      <name>Controle_apres_Conformite_S1_Population</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>752</xloc>
@@ -217,7 +217,7 @@
       <attributes_hac />
     </action>
     <action>
-      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Population_Evry.hpl</filename>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Conformite/Controle/Controle_apres_Conformite_S2_Population.hpl</filename>
       <params_from_previous>N</params_from_previous>
       <exec_per_row>N</exec_per_row>
       <clear_rows>N</clear_rows>
@@ -235,7 +235,7 @@
         <pass_all_parameters>Y</pass_all_parameters>
       </parameters>
       <run_configuration>local</run_configuration>
-      <name>Controle_apres_Population_Evry</name>
+      <name>Controle_apres_Conformite_S2_Population</name>
       <type>PIPELINE</type>
       <attributes />
       <xloc>1008</xloc>
@@ -255,7 +255,7 @@
     </action>
   </actions>
   <hops>
-    <hop><from>Start</from><to>Ameliorer_Consommation_Paris</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Consommation_Paris</from><to>Ameliorer_Consommation_Evry</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Consommation_Evry</from><to>Ameliorer_Population_Paris</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Population_Paris</from><to>Ameliorer_Population_Evry</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Population_Evry</from><to>Controle_apres_Consommation_Paris</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Consommation_Paris</from><to>Controle_apres_Consommation_Evry</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Consommation_Evry</from><to>Controle_apres_Population_Paris</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Population_Paris</from><to>Controle_apres_Population_Evry</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Population_Evry</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
+    <hop><from>Start</from><to>Ameliorer_Conformite_S1_Consommation</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Conformite_S1_Consommation</from><to>Ameliorer_Conformite_S2_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Conformite_S2_Consommation</from><to>Ameliorer_Conformite_S1_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Conformite_S1_Population</from><to>Ameliorer_Conformite_S2_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Conformite_S2_Population</from><to>Controle_apres_Conformite_S1_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Conformite_S1_Consommation</from><to>Controle_apres_Conformite_S2_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Conformite_S2_Consommation</from><to>Controle_apres_Conformite_S1_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Conformite_S1_Population</from><to>Controle_apres_Conformite_S2_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Conformite_S2_Population</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
   <notepads />
   <attributes />
 </workflow>

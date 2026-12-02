@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pipeline><info><name>Ameliorer_Completude_S1_Consommation</name><name_sync_with_filename>Y</name_sync_with_filename><description /><extended_description /><pipeline_version /><pipeline_type>Normal</pipeline_type><parameters /></info><notepads /><order><hop><from>Lire Consommation_Paris</from><to>Preparer les cles</to><enabled>Y</enabled></hop><hop><from>Preparer les cles</from><to>Valeurs de reference</to><enabled>Y</enabled></hop><hop><from>Valeurs de reference</from><to>Mediane par rue</to><enabled>Y</enabled></hop><hop><from>Preparer les cles</from><to>Associer la mediane</to><enabled>Y</enabled></hop><hop><from>Mediane par rue</from><to>Associer la mediane</to><enabled>Y</enabled></hop><hop><from>Associer la mediane</from><to>Completer NB_KW_Jour</to><enabled>Y</enabled></hop><hop><from>Completer NB_KW_Jour</from><to>Colonnes ameliorees</to><enabled>Y</enabled></hop><hop><from>Colonnes ameliorees</from><to>Ecrire la table amelioree</to><enabled>Y</enabled></hop></order><transform>
+    <type>ExcelInput</type>
+    <name>Lire Consommation_Paris</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>Consommation_Paris</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields>
+      <field>
+        <name>ID_Adr</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>N</name>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <type>Number</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>96</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform><name>Preparer les cles</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function texte(v) { return v == null ? "" : String(v); }
+function propre(v) { return texte(v).replace(/[\s\u00a0\ufeff]+/g, " ").replace(/^ | $/g, ""); }
+function cle(v) { return propre(v).toLowerCase().replace(/[\u00e9\u00e8\u00ea\u00eb]/g, "e").replace(/[\u00e0\u00e2\u00e4]/g, "a").replace(/[\u00ee\u00ef]/g, "i").replace(/[\u00f4\u00f6]/g, "o").replace(/[\u00f9\u00fb\u00fc]/g, "u").replace(/\u00e7/g, "c"); }
+// libelle texte (Population_Paris) -&gt; code S3 (1 a 6) ; "" si aucune categorie du referentiel ne correspond
+function codeCSP(v) {
+  var c = cle(v);
+  if (/^[1-6]$/.test(c)) return c;
+  if (/^agricult/.test(c)) return "1";
+  if (/^(artisan|commer)/.test(c)) return "2";
+  if (/^cadre/.test(c)) return "3";
+  if (/^professions interm/.test(c)) return "4";
+  if (/^employ/.test(c)) return "5";
+  if (/^ouvrier/.test(c)) return "6";
+  return "";
+}
+var rue_cle = cle(Nom_Rue).toUpperCase();
+var s = texte(NB_KW_Jour).replace(/[\s\u00a0]/g, "").replace(",", ".");
+var kw_num = (s === "" || isNaN(Number(s))) ? null : Number(s);
+var kw_present = kw_num === null ? "N" : "Y";
+// seules les valeurs strictement positives servent de reference
+var kw_ref_ok = (kw_num !== null &amp;&amp; kw_num &gt; 0) ? "Y" : "N";</jsScript_script></jsScript></jsScripts><fields><field><name>rue_cle</name><rename>rue_cle</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>kw_num</name><rename>kw_num</rename><type>Number</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>kw_present</name><rename>kw_present</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>kw_ref_ok</name><rename>kw_ref_ok</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>96</yloc></GUI></transform><transform><name>Valeurs de reference</name><type>FilterRows</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><send_true_to>Mediane par rue</send_true_to><send_false_to /><compare><condition><negated>N</negated><operator>-</operator><leftvalue>kw_ref_ok</leftvalue><function>=</function><value><name>constant</name><type>String</type><text>Y</text><length>-1</length><precision>-1</precision><isnull>N</isnull><mask /></value><conditions /></condition></compare><attributes /><GUI><xloc>512</xloc><yloc>240</yloc></GUI></transform><transform><name>Mediane par rue</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group><field><name>rue_cle</name></field></group><fields><field><aggregate>kw_mediane_rue</aggregate><subject>kw_num</subject><type>MEDIAN</type><valuefield /></field><field><aggregate>nb_valeurs_rue</aggregate><subject>kw_num</subject><type>COUNT_ALL</type><valuefield /></field></fields><attributes /><GUI><xloc>720</xloc><yloc>240</yloc></GUI></transform><transform><name>Associer la mediane</name><type>StreamLookup</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><from>Mediane par rue</from><input_sorted>N</input_sorted><preserve_memory>Y</preserve_memory><sorted_list>N</sorted_list><integer_pair>N</integer_pair><lookup><key><name>rue_cle</name><field>rue_cle</field></key><value><name>kw_mediane_rue</name><rename>kw_mediane_rue</rename><default /><type>Number</type></value><value><name>nb_valeurs_rue</name><rename>nb_valeurs_rue</rename><default /><type>Integer</type></value></lookup><attributes /><GUI><xloc>720</xloc><yloc>96</yloc></GUI></transform><transform><name>Completer NB_KW_Jour</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var kw_out = NB_KW_Jour;
+var statut = "INCHANGE";
+var detail = "";
+if (kw_present == "N") {
+  if (kw_mediane_rue == null) {
+    statut = "A_VERIFIER";
+    detail = "NB_KW_Jour absent, aucune valeur de reference sur la meme rue : non estime";
+  } else {
+    kw_out = String(Math.round(kw_mediane_rue * 100) / 100);
+    statut = "ESTIME";
+    detail = "NB_KW_Jour = mediane de la rue (" + nb_valeurs_rue + " valeurs)";
+  }
+}</jsScript_script></jsScript></jsScripts><fields><field><name>kw_out</name><rename>kw_out</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>statut</name><rename>statut</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>detail</name><rename>detail</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>928</xloc><yloc>96</yloc></GUI></transform><transform><name>Colonnes ameliorees</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>ID_Adr</name><rename /><length>-2</length><precision>-2</precision></field><field><name>N</name><rename /><length>-2</length><precision>-2</precision></field><field><name>Nom_Rue</name><rename /><length>-2</length><precision>-2</precision></field><field><name>Code_Postal</name><rename /><length>-2</length><precision>-2</precision></field><field><name>kw_out</name><rename>NB_KW_Jour</rename><length>-2</length><precision>-2</precision></field><field><name>statut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>detail</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>1136</xloc><yloc>96</yloc></GUI></transform><transform>
+    <type>TextFileOutput</type>
+    <name>Ecrire la table amelioree</name>
+    <compression>None</compression>
+    <create_parent_folder>Y</create_parent_folder>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>N</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <encoding>UTF-8</encoding>
+    <endedLine />
+    <fileNameInField>N</fileNameInField>
+    <fileNameField />
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/consommation_paris</name>
+      <do_not_open_new_file_init>Y</do_not_open_new_file_init>
+      <extension>csv</extension>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <date_time_format />
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+      <splitevery />
+    </file>
+    <fields><field><name>ID_Adr</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>N</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>Nom_Rue</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>Code_Postal</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>NB_KW_Jour</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>statut</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>detail</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1500</xloc>
+      <yloc>96</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform_error_handling /><attributes /></pipeline>

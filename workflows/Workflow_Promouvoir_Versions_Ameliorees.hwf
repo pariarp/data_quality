@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<workflow>
+  <name>Workflow_Promouvoir_Versions_Ameliorees</name>
+  <name_sync_with_filename>Y</name_sync_with_filename>
+  <created_user>-</created_user>
+  <modified_user>-</modified_user>
+  <created_date>2026/10/31 12:29:12.949</created_date>
+  <modified_date>2026/10/31 12:29:12.949</modified_date>
+  <parameters />
+  <actions>
+    <action>
+      <repeat>N</repeat>
+      <schedulerType>0</schedulerType>
+      <intervalSeconds>0</intervalSeconds>
+      <intervalMinutes>60</intervalMinutes>
+      <DayOfMonth>1</DayOfMonth>
+      <weekDay>1</weekDay>
+      <minutes>0</minutes>
+      <hour>12</hour>
+      <doNotWaitOnFirstExecution>N</doNotWaitOnFirstExecution>
+      <name>Start</name>
+      <description />
+      <type>SPECIAL</type>
+      <attributes />
+      <xloc>50</xloc>
+      <yloc>50</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+    <action>
+      <filename>${PROJECT_HOME}/pipelines/Promotion/Date_Archive.hpl</filename>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>N</clear_rows>
+      <clear_files>N</clear_files>
+      <create_parent_folder>N</create_parent_folder>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <logfile />
+      <logext />
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+      </parameters>
+      <run_configuration>local</run_configuration>
+      <name>Date_Archive</name>
+      <type>PIPELINE</type>
+      <attributes />
+      <xloc>240</xloc>
+      <yloc>48</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+    <action><foldername>${PROJECT_HOME}/input/propre/completude</foldername><fail_of_folder_exists>N</fail_of_folder_exists><name>Dossier propre completude</name><description /><type>CREATE_FOLDER</type><attributes /><xloc>528</xloc><yloc>48</yloc><parallel>N</parallel><attributes_hac /></action><action><foldername>${PROJECT_HOME}/input/propre/conformite</foldername><fail_of_folder_exists>N</fail_of_folder_exists><name>Dossier propre conformite</name><description /><type>CREATE_FOLDER</type><attributes /><xloc>816</xloc><yloc>48</yloc><parallel>N</parallel><attributes_hac /></action><action><foldername>${PROJECT_HOME}/input/propre/coherence</foldername><fail_of_folder_exists>N</fail_of_folder_exists><name>Dossier propre coherence</name><description /><type>CREATE_FOLDER</type><attributes /><xloc>240</xloc><yloc>208</yloc><parallel>N</parallel><attributes_hac /></action><action><foldername>${PROJECT_HOME}/input/propre/unicite</foldername><fail_of_folder_exists>N</fail_of_folder_exists><name>Dossier propre unicite</name><description /><type>CREATE_FOLDER</type><attributes /><xloc>528</xloc><yloc>208</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>N</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/input/propre/completude</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/archive/${ARCHIVE_DATE}/completude</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Archiver completude</name><description /><type>COPY_FILES</type><attributes /><xloc>816</xloc><yloc>208</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>N</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/input/propre/conformite</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/archive/${ARCHIVE_DATE}/conformite</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Archiver conformite</name><description /><type>COPY_FILES</type><attributes /><xloc>240</xloc><yloc>368</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>N</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/input/propre/coherence</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/archive/${ARCHIVE_DATE}/coherence</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Archiver coherence</name><description /><type>COPY_FILES</type><attributes /><xloc>528</xloc><yloc>368</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>N</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/input/propre/unicite</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/archive/${ARCHIVE_DATE}/unicite</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Archiver unicite</name><description /><type>COPY_FILES</type><attributes /><xloc>816</xloc><yloc>368</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>Y</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/output/amelioration/completude</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/propre/completude</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Promouvoir completude</name><description /><type>COPY_FILES</type><attributes /><xloc>240</xloc><yloc>528</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>Y</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/output/amelioration/conformite</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/propre/conformite</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Promouvoir conformite</name><description /><type>COPY_FILES</type><attributes /><xloc>528</xloc><yloc>528</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>Y</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/output/amelioration/coherence</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/propre/coherence</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Promouvoir coherence</name><description /><type>COPY_FILES</type><attributes /><xloc>816</xloc><yloc>528</yloc><parallel>N</parallel><attributes_hac /></action><action><copy_empty_folders>N</copy_empty_folders><arg_from_previous>N</arg_from_previous><overwrite_files>Y</overwrite_files><include_subfolders>N</include_subfolders><remove_source_files>N</remove_source_files><add_result_filesname>N</add_result_filesname><destination_is_a_file>N</destination_is_a_file><create_destination_folder>Y</create_destination_folder><fields><field><source_filefolder>${PROJECT_HOME}/output/amelioration/unicite</source_filefolder><destination_filefolder>${PROJECT_HOME}/input/propre/unicite</destination_filefolder><wildcard>.*\.csv</wildcard></field></fields><name>Promouvoir unicite</name><description /><type>COPY_FILES</type><attributes /><xloc>240</xloc><yloc>688</yloc><parallel>N</parallel><attributes_hac /></action><action>
+      <name>Success</name>
+      <description />
+      <type>SUCCESS</type>
+      <attributes />
+      <xloc>528</xloc>
+      <yloc>688</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+  </actions>
+  <hops>
+    <hop><from>Start</from><to>Date_Archive</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Date_Archive</from><to>Dossier propre completude</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Dossier propre completude</from><to>Dossier propre conformite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Dossier propre conformite</from><to>Dossier propre coherence</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Dossier propre coherence</from><to>Dossier propre unicite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Dossier propre unicite</from><to>Archiver completude</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Archiver completude</from><to>Archiver conformite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Archiver conformite</from><to>Archiver coherence</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Archiver coherence</from><to>Archiver unicite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Archiver unicite</from><to>Promouvoir completude</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Promouvoir completude</from><to>Promouvoir conformite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Promouvoir conformite</from><to>Promouvoir coherence</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Promouvoir coherence</from><to>Promouvoir unicite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Promouvoir unicite</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
+  <notepads />
+  <attributes />
+</workflow>

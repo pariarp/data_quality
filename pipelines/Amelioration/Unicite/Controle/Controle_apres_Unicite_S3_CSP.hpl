@@ -430,7 +430,7 @@
     <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/mesures/unicite_csp_ameliore</name>
+      <name>${PROJECT_HOME}/output/mesures/unicite/apres/csp</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -758,7 +758,7 @@
     </partitioning>
     <attributes />
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/unicite/csp_unicite_ameliore.csv</name>
+      <name>${PROJECT_HOME}/output/amelioration/unicite/csp.csv</name>
       <filemask />
       <exclude_filemask />
       <file_required>Y</file_required>

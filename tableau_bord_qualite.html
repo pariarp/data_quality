@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivi qualité des données</title>
+<style>
+/* Plan : barre de chargement, bandeau de synthèse, courbes à gauche et filtres à droite, puis tableaux de détail */
+:root{
+  --bg:#f5f6f4; --panel:#ffffff; --ink:#1d2a26; --muted:#5d6b66; --line:#dde2df;
+  --accent:#0f6e5c; --accent-soft:#dcefe9;
+  --good:#1b7f3b; --warn:#a96400; --crit:#b3261e;
+  --good-bg:#e0f2e5; --warn-bg:#fbeccf; --crit-bg:#f8dcd9;
+  --font-display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#121917; --panel:#1a2320; --ink:#e6ece9; --muted:#9aa8a2; --line:#2b3733;
+    --accent:#4fc3a8; --accent-soft:#1d3a33;
+    --good:#6fd08c; --warn:#f0b955; --crit:#ff8a80;
+    --good-bg:#1b3626; --warn-bg:#3d3015; --crit-bg:#432220; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121917; --panel:#1a2320; --ink:#e6ece9; --muted:#9aa8a2; --line:#2b3733;
+  --accent:#4fc3a8; --accent-soft:#1d3a33;
+  --good:#6fd08c; --warn:#f0b955; --crit:#ff8a80;
+  --good-bg:#1b3626; --warn-bg:#3d3015; --crit-bg:#432220; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--font-body)}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:16px}
+h1{font:600 28px/1.2 var(--font-display);margin:0;text-wrap:balance}
+h2{font:600 17px/1.3 var(--font-display);margin:0 0 10px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+header p{margin:4px 0 0;color:var(--muted);max-width:62ch}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,input[type=number]{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:6px 10px}
+button{cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] button.primary{color:#0b1512}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.primary{color:#0b1512}}
+button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#drop{border:2px dashed var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+#drop.over{border-color:var(--accent);background:var(--accent-soft)}
+#drop .hint{color:var(--muted);max-width:70ch}
+#files{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font:12px var(--mono);background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:2px 10px}
+#banner{display:none;border-radius:8px;padding:8px 12px;background:var(--warn-bg);color:var(--ink);border:1px solid var(--warn)}
+#banner.on{display:block}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-left-width:5px}
+.tile .v{font:600 26px/1.1 var(--font-display);font-variant-numeric:tabular-nums}
+.tile .l{color:var(--muted);font-size:13px}
+.tile.good{border-left-color:var(--good)} .tile.warn{border-left-color:var(--warn)} .tile.crit{border-left-color:var(--crit)} .tile.neutral{border-left-color:var(--accent)}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:16px}
+@media (max-width:860px){.main{grid-template-columns:1fr}}
+.filters{display:flex;flex-direction:column;gap:10px}
+.filters label{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--muted)}
+.filters select{width:100%}
+#series{max-height:230px;overflow:auto;border:1px solid var(--line);border-radius:7px;padding:6px;display:flex;flex-direction:column;gap:4px}
+#series label{flex-direction:row;align-items:flex-start;gap:6px;color:var(--ink);font-size:12.5px;line-height:1.3}
+.sw{width:12px;height:12px;border-radius:3px;flex:none;margin-top:2px}
+#chartbox{position:relative}
+svg text{fill:var(--muted);font:11px var(--font-body)}
+svg .grid{stroke:var(--line);stroke-width:1}
+svg .thr{stroke:var(--crit);stroke-dasharray:4 4;stroke-width:1}
+#tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);display:none;max-width:300px;z-index:3}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:600;cursor:pointer;user-select:none;position:sticky;top:0;background:var(--panel)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.pill.good{background:var(--good-bg);color:var(--good)} .pill.warn{background:var(--warn-bg);color:var(--warn)} .pill.crit{background:var(--crit-bg);color:var(--crit)}
+.delta.up{color:var(--good)} .delta.down{color:var(--crit)}
+.muted{color:var(--muted)}
+.empty{color:var(--muted);padding:18px 4px}
+.demo{background:var(--warn-bg);border:1px solid var(--warn);border-radius:8px;padding:6px 12px;display:none}
+.demo.on{display:block}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tabs button[aria-selected=true]{background:var(--accent-soft);border-color:var(--accent)}
+@media (prefers-reduced-motion:no-preference){.tile,.chip{transition:transform .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Suivi qualité des données</h1>
+    <p>Projet QD, consommation énergétique. Chargez les CSV produits par Hop : tout reste dans votre navigateur, rien n'est envoyé.</p>
+  </div>
+  <div class="bar"><button id="btnDemo" type="button">Voir un exemple simulé</button><button id="btnClear" type="button">Vider</button></div>
+</header>
+
+<div id="demoTag" class="demo" role="status"><strong>Données simulées.</strong> Cet exemple illustre la page, il ne reflète aucune exécution de Hop.</div>
+
+<section class="panel" aria-label="Chargement des fichiers">
+  <div id="drop">
+    <div class="hint"><strong>Déposez ici</strong> <code>output/historique/historique_qualite.csv</code>, et si vous le souhaitez les fichiers <code>*_ameliore.csv</code> de <code>output/amelioration/</code> et les listes de paires de doublons. Le type de chaque fichier est reconnu à ses colonnes.</div>
+    <div><input id="picker" type="file" accept=".csv,.txt" multiple hidden><button class="primary" id="btnPick" type="button">Choisir des fichiers</button></div>
+  </div>
+  <div id="files" aria-live="polite"></div>
+</section>
+
+<div id="banner" role="status"></div>
+
+<section class="tiles" id="tiles" aria-label="Synthèse"></section>
+
+<div class="main">
+  <section class="panel">
+    <h2>Évolution du taux de conformité par exécution</h2>
+    <div id="chartbox"><div id="chart"></div><div id="tip"></div></div>
+  </section>
+  <aside class="panel filters" aria-label="Filtres">
+    <h2>Filtres</h2>
+    <label>Axe<select id="fAxe"></select></label>
+    <label>Table<select id="fTable"></select></label>
+    <label>Niveau<select id="fNiveau"></select></label>
+    <label>Métrique<select id="fMetrique"></select></label>
+    <label>Seuil d'alerte (%)<input id="fSeuil" type="number" min="0" max="100" step="1" value="90"></label>
+    <div><div class="muted" style="font-size:13px;margin-bottom:4px">Séries affichées</div><div id="series"></div></div>
+  </aside>
+</div>
+
+<section class="panel">
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tabC" aria-selected="true" type="button">Contrôles (dernière exécution)</button>
+    <button role="tab" id="tabA" aria-selected="false" type="button">Avant / après amélioration</button>
+    <button role="tab" id="tabF" aria-selected="false" type="button">Fichiers chargés</button>
+  </div>
+  <div id="view" class="tablewrap"></div>
+</section>
+</div>
+
+<script>
+"use strict";
+/* ---------- Lecture CSV ---------- */
+function parseCSV(text){
+  text=text.replace(/^﻿/,"");
+  const first=text.split(/\r?\n/,1)[0]||"";
+  const d=(first.split(";").length>=first.split(",").length)?";":",";
+  const rows=[];let row=[],cur="",q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
+    else if(c==='"') q=true;
+    else if(c===d){row.push(cur);cur="";}
+    else if(c==="\n"){row.push(cur.replace(/\r$/,""));rows.push(row);row=[];cur="";}
+    else cur+=c;
+  }
+  if(cur!==""||row.length){row.push(cur.replace(/\r$/,""));rows.push(row);}
+  const head=(rows.shift()||[]).map(h=>h.trim());
+  const data=rows.filter(r=>r.length>1||(r[0]||"")!=="").map(r=>{const o={};head.forEach((h,i)=>o[h]=(r[i]??"").trim());return o;});
+  return {head,data};
+}
+function num(s){ if(s==null||s==="")return NaN; return parseFloat(String(s).replace(/\s/g,"").replace(",",".")); }
+function isoKey(s){
+  let m=/^(\d{2})\/(\d{2})\/(\d{4})[ T]?(.*)$/.exec(s);
+  if(m) return m[3]+"-"+m[2]+"-"+m[1]+" "+m[4];
+  return s.replace("T"," ");
+}
+function getF(o,names){ for(const n of names){ for(const k in o){ if(k.toLowerCase()===n) return o[k]; } } return ""; }
+
+/* ---------- État ---------- */
+const S={hist:[],files:[],improved:[],demo:false};
+const PALETTE=["#0f6e5c","#c2410c","#2563eb","#9333ea","#b45309","#0e7490","#be185d","#4d7c0f","#6d28d9","#475569"];
+
+function ingest(name,text){
+  const {head,data}=parseCSV(text);
+  const low=head.map(h=>h.toLowerCase());
+  const has=x=>low.includes(x);
+  let kind="autre";
+  if(has("serie")&&has("date_execution")&&has("nb_total")){
+    kind="historique";
+    for(const r of data){
+      const ok=num(getF(r,["nb_ok"])),tot=num(getF(r,["nb_total"]));
+      let t=num(getF(r,["taux"])); if(isNaN(t)&&tot>0)t=ok/tot;
+      S.hist.push({date:isoKey(getF(r,["date_execution"])),serie:getF(r,["serie"]),axe:getF(r,["axe"]),table:getF(r,["table"]),
+        attribut:getF(r,["attribut"]),metrique:getF(r,["metrique"]),ok,tot,taux:t,
+        niveau:getF(r,["niveau_final"])||getF(r,["niveau"])||"attribut"});
+    }
+  } else if(/_ameliore\.csv$/i.test(name)||/_ameliore$/i.test(name)){
+    kind="amelioré";
+    const col=head.find(h=>h.toLowerCase()==="a_verifier");
+    const flagged=col?data.filter(r=>{const v=(r[col]||"").toLowerCase();return v!==""&&!["n","non","0","false","faux"].includes(v);}).length:0;
+    S.improved.push({name,rows:data.length,flagged,hasCol:!!col});
+  } else if(/doublon|paire|pairs/i.test(name)){
+    kind="paires de doublons";
+  }
+  S.files.push({name,kind,rows:data.length,cols:head.length});
+}
+
+/* ---------- Données dérivées ---------- */
+function status(t,seuil){ return t>=0.95?"good":(t>=seuil/100?"warn":"crit"); }
+function pct(t){ return isNaN(t)?"–":(t*100).toFixed(1).replace(".",",")+" %"; }
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function seuil(){ const v=parseFloat(document.getElementById("fSeuil").value); return isNaN(v)?90:v; }
+
+function bySerie(rows){
+  const m=new Map();
+  for(const r of rows){ if(!m.has(r.serie))m.set(r.serie,[]); m.get(r.serie).push(r); }
+  for(const a of m.values()) a.sort((x,y)=>x.date<y.date?-1:x.date>y.date?1:0);
+  return m;
+}
+function latestPerSerie(rows){
+  const out=[];
+  for(const [k,a] of bySerie(rows)){ const l=a[a.length-1],p=a.length>1?a[a.length-2]:null; out.push({...l,prev:p?p.taux:NaN,n:a.length}); }
+  return out;
+}
+
+/* ---------- Filtres ---------- */
+const F={axe:"",table:"",niveau:"",metrique:""};
+function fillSelect(id,key,values){
+  const sel=document.getElementById(id), cur=F[key];
+  const vs=[...new Set(values.filter(Boolean))].sort();
+  sel.innerHTML='<option value="">Tous</option>'+vs.map(v=>`<option${v===cur?" selected":""}>${esc(v)}</option>`).join("");
+  if(cur&&!vs.includes(cur)){F[key]="";}
+}
+function filtered(){
+  return S.hist.filter(r=>(!F.axe||r.axe===F.axe)&&(!F.table||r.table===F.table)&&(!F.niveau||r.niveau===F.niveau)&&(!F.metrique||r.metrique===F.metrique));
+}
+let hidden=new Set();
+
+/* ---------- Rendu ---------- */
+function renderAll(){
+  fillSelect("fAxe","axe",S.hist.map(r=>r.axe));
+  fillSelect("fTable","table",S.hist.filter(r=>!F.axe||r.axe===F.axe).map(r=>r.table));
+  fillSelect("fNiveau","niveau",S.hist.map(r=>r.niveau));
+  fillSelect("fMetrique","metrique",S.hist.filter(r=>!F.axe||r.axe===F.axe).map(r=>r.metrique));
+  document.getElementById("demoTag").classList.toggle("on",S.demo);
+  renderBanner(); renderTiles(); renderSeriesList(); renderChart(); renderView();
+}
+function renderBanner(){
+  const b=document.getElementById("banner");
+  const n=S.improved.reduce((a,x)=>a+x.flagged,0);
+  if(S.improved.length){
+    b.classList.add("on");
+    b.innerHTML=`<strong>${S.improved.length} version(s) améliorée(s) chargée(s).</strong> `+
+      (n?`${n} ligne(s) marquée(s) <code>A_VERIFIER</code> : relisez-les avant la promotion. `:"Aucune ligne à vérifier. ")+
+      `Cette page ne peut pas écrire de fichier : lancez <code>Workflow_Promouvoir_Versions_Ameliorees</code> dans Hop pour archiver les versions actuelles puis copier les versions améliorées dans <code>input/propre/</code>.`;
+  } else b.classList.remove("on");
+}
+function renderTiles(){
+  const t=document.getElementById("tiles");
+  if(!S.hist.length){ t.innerHTML=""; return; }
+  const rows=filtered(), last=latestPerSerie(rows), sd=seuil();
+  const dates=[...new Set(S.hist.map(r=>r.date))].sort();
+  const valid=last.filter(r=>!isNaN(r.taux));
+  const moy=valid.length?valid.reduce((a,r)=>a+r.taux,0)/valid.length:NaN;
+  const bad=valid.filter(r=>r.taux<sd/100).length;
+  const worst=valid.slice().sort((a,b)=>a.taux-b.taux)[0];
+  t.innerHTML=
+   `<div class="tile neutral"><div class="v">${dates.length}</div><div class="l">exécutions historisées<br>dernière : ${esc(dates[dates.length-1]||"")}</div></div>`+
+   `<div class="tile ${isNaN(moy)?"neutral":status(moy,sd)}"><div class="v">${pct(moy)}</div><div class="l">taux moyen des séries affichées</div></div>`+
+   `<div class="tile ${bad?"crit":"good"}"><div class="v">${bad} / ${valid.length}</div><div class="l">séries sous le seuil de ${sd} %</div></div>`+
+   (worst?`<div class="tile ${status(worst.taux,sd)}"><div class="v">${pct(worst.taux)}</div><div class="l">plus faible : ${esc(worst.table)} ${esc(worst.attribut||"")} ${esc(worst.metrique)}</div></div>`:"");
+}
+function seriesLabel(k){ return k.split("|").map(s=>s.trim()).filter(s=>s&&s!=="-").join(" · "); }
+function visibleSeries(){
+  const m=bySerie(filtered()); return [...m.keys()].sort();
+}
+function renderSeriesList(){
+  const box=document.getElementById("series"), keys=visibleSeries();
+  if(!keys.length){box.innerHTML='<span class="muted">Aucune série</span>';return;}
+  if(!window._init||window._initKeys!==keys.length&&hidden.size===0){ keys.slice(8).forEach(k=>hidden.add(k)); window._init=true; window._initKeys=keys.length; }
+  box.innerHTML=keys.map((k,i)=>`<label><input type="checkbox" data-k="${esc(k)}"${hidden.has(k)?"":" checked"}><span class="sw" style="background:${PALETTE[i%PALETTE.length]}"></span><span>${esc(seriesLabel(k))}</span></label>`).join("");
+  box.querySelectorAll("input").forEach(cb=>cb.addEventListener("change",()=>{ cb.checked?hidden.delete(cb.dataset.k):hidden.add(cb.dataset.k); renderChart(); }));
+}
+let pts=[];
+function renderChart(){
+  const host=document.getElementById("chart");
+  const rows=filtered();
+  if(!rows.length){ host.innerHTML='<div class="empty">Chargez l\'historique (<code>historique_qualite.csv</code>) pour tracer les courbes, ou ouvrez l\'exemple simulé.</div>'; return; }
+  const m=bySerie(rows), keys=[...m.keys()].sort();
+  const dates=[...new Set(S.hist.map(r=>r.date))].sort();
+  const W=Math.max(520,host.clientWidth||700),H=360,L=48,R=70,T=14,B=50;
+  const pw=W-L-R,ph=H-T-B;
+  const X=i=>L+(dates.length<2?pw/2:i*pw/(dates.length-1));
+  const Y=v=>T+(1-v)*ph;
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Courbes d'évolution du taux de conformité">`;
+  for(let g=0;g<=10;g+=2){ const v=g/10; s+=`<line class="grid" x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${g*10} %</text>`; }
+  s+=`<line class="thr" x1="${L}" x2="${W-R}" y1="${Y(seuil()/100)}" y2="${Y(seuil()/100)}"/><text x="${W-R+4}" y="${Y(seuil()/100)+4}" style="fill:var(--crit)">seuil ${seuil()} %</text>`;
+  const step=Math.ceil(dates.length/8);
+  dates.forEach((d,i)=>{ if(i%step===0||i===dates.length-1){ s+=`<text transform="translate(${X(i)},${H-B+14}) rotate(-30)" text-anchor="end">${esc(d.slice(5,16))}</text>`; } });
+  pts=[];
+  keys.forEach((k,ki)=>{
+    if(hidden.has(k))return;
+    const col=PALETTE[ki%PALETTE.length]; const a=m.get(k);
+    const xy=a.filter(r=>!isNaN(r.taux)).map(r=>({x:X(dates.indexOf(r.date)),y:Y(r.taux),r,k,col}));
+    if(!xy.length)return;
+    s+=`<polyline fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" points="${xy.map(p=>p.x+","+p.y).join(" ")}"/>`;
+    xy.forEach(p=>{ s+=`<circle cx="${p.x}" cy="${p.y}" r="3" fill="${col}"/>`; pts.push(p); });
+    const e=xy[xy.length-1]; s+=`<circle cx="${e.x}" cy="${e.y}" r="5" fill="${col}" stroke="var(--panel)" stroke-width="2"/>`;
+  });
+  s+=`<rect id="hit" x="${L}" y="${T}" width="${pw}" height="${ph}" fill="transparent"/></svg>`;
+  host.innerHTML=s;
+  const hit=document.getElementById("hit"), tip=document.getElementById("tip"), box=document.getElementById("chartbox");
+  hit.addEventListener("mousemove",ev=>{
+    const svg=host.querySelector("svg"), r=svg.getBoundingClientRect(), sc=W/r.width;
+    const mx=(ev.clientX-r.left)*sc, my=(ev.clientY-r.top)*sc;
+    let best=null,bd=1e9; for(const p of pts){ const d=(p.x-mx)**2+(p.y-my)**2; if(d<bd){bd=d;best=p;} }
+    if(!best||bd>40*40){tip.style.display="none";return;}
+    const q=best.r;
+    tip.innerHTML=`<strong style="color:${best.col}">${esc(seriesLabel(best.k))}</strong><br>${esc(q.date)}<br>${pct(q.taux)} (${isNaN(q.ok)?"?":q.ok} / ${isNaN(q.tot)?"?":q.tot})`;
+    const br=box.getBoundingClientRect();
+    tip.style.display="block"; tip.style.left=Math.min(ev.clientX-br.left+12,br.width-220)+"px"; tip.style.top=(ev.clientY-br.top+12)+"px";
+  });
+  hit.addEventListener("mouseleave",()=>tip.style.display="none");
+}
+
+/* ---------- Tableaux ---------- */
+let tab="C", sortKey="taux", sortDir=1;
+function renderView(){
+  const v=document.getElementById("view");
+  ["C","A","F"].forEach(t=>document.getElementById("tab"+t).setAttribute("aria-selected",t===tab));
+  if(tab==="F"){ v.innerHTML=S.files.length?table(["Fichier","Type reconnu","Lignes","Colonnes"],S.files.map(f=>[esc(f.name),esc(f.kind),f.rows,f.cols]),[2,3]):'<div class="empty">Aucun fichier chargé.</div>'; return; }
+  if(!S.hist.length){ v.innerHTML='<div class="empty">Chargez l\'historique pour voir les contrôles.</div>'; return; }
+  const sd=seuil();
+  if(tab==="A"){
+    const last=latestPerSerie(S.hist), map=new Map(last.map(r=>[r.serie,r])), pairs=[];
+    const norm=k=>k.replace(/_(unicite_)?ameliore/gi,"");
+    for(const r of last){ if(/_ameliore/i.test(r.serie)){ const base=[...map.values()].find(x=>x.serie!==r.serie&&norm(r.serie)===norm(x.serie)&&!/_ameliore/i.test(x.serie)); if(base)pairs.push([base,r]); } }
+    if(!pairs.length){ v.innerHTML='<div class="empty">Aucune paire avant/après trouvée. Une série améliorée se reconnaît à <code>_ameliore</code> (ou <code>_unicite_ameliore</code>) dans son nom de métrique ou de table, avec la même série non améliorée dans l\'historique.</div>'; return; }
+    v.innerHTML=table(["Série","Avant","Après","Gain"],pairs.map(([a,b])=>{const g=(b.taux-a.taux)*100;return [esc(seriesLabel(a.serie)),pct(a.taux),pct(b.taux),`<span class="delta ${g>=0?"up":"down"}">${g>=0?"+":""}${g.toFixed(1).replace(".",",")} pt</span>`];}),[1,2,3]);
+    return;
+  }
+  const last=latestPerSerie(filtered()).filter(r=>!isNaN(r.taux));
+  const keyf={taux:r=>r.taux,serie:r=>seriesLabel(r.serie),delta:r=>isNaN(r.prev)?0:r.taux-r.prev,ok:r=>r.ok};
+  last.sort((a,b)=>{const x=keyf[sortKey](a),y=keyf[sortKey](b);return (x<y?-1:x>y?1:0)*sortDir;});
+  const cols=[["serie","Contrôle"],["niveau","Niveau"],["ok","Conformes / total"],["taux","Taux"],["delta","Évolution"],["st","État"]];
+  let h="<table><thead><tr>"+cols.map(([k,l])=>`<th data-k="${k}" class="${["ok","taux","delta"].includes(k)?"n":""}">${l}${sortKey===k?(sortDir>0?" ▲":" ▼"):""}</th>`).join("")+"</tr></thead><tbody>";
+  for(const r of last){
+    const d=isNaN(r.prev)?null:(r.taux-r.prev)*100, st=status(r.taux,sd);
+    h+=`<tr><td>${esc(seriesLabel(r.serie))}</td><td>${esc(r.niveau)}</td><td class="n">${isNaN(r.ok)?"?":r.ok} / ${isNaN(r.tot)?"?":r.tot}</td><td class="n">${pct(r.taux)}</td><td class="n">${d===null?'<span class="muted">1re mesure</span>':`<span class="delta ${d>=0?"up":"down"}">${d>=0?"+":""}${d.toFixed(1).replace(".",",")} pt</span>`}</td><td><span class="pill ${st}">${st==="good"?"Conforme":st==="warn"?"À surveiller":"Sous le seuil"}</span></td></tr>`;
+  }
+  v.innerHTML=h+"</tbody></table>";
+  v.querySelectorAll("th").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.k;if(!keyf[k])return;sortDir=sortKey===k?-sortDir:1;sortKey=k;renderView();}));
+}
+function table(head,rows,numCols){
+  return "<table><thead><tr>"+head.map((h,i)=>`<th class="${numCols.includes(i)?"n":""}">${h}</th>`).join("")+"</tr></thead><tbody>"+rows.map(r=>"<tr>"+r.map((c,i)=>`<td class="${numCols.includes(i)?"n":""}">${c}</td>`).join("")+"</tr>").join("")+"</tbody></table>";
+}
+
+/* ---------- Fichiers ---------- */
+function showFiles(){ document.getElementById("files").innerHTML=S.files.map(f=>`<span class="chip">${esc(f.name)} · ${esc(f.kind)} · ${f.rows} l.</span>`).join(""); }
+function loadFiles(list){
+  const arr=[...list]; if(!arr.length)return;
+  if(S.demo){clearAll(true);}
+  Promise.all(arr.map(f=>f.text().then(t=>({n:f.name,t})))).then(res=>{
+    res.forEach(x=>ingest(x.n,x.t)); showFiles(); window._init=false; hidden=new Set(); renderAll();
+  });
+}
+function clearAll(silent){ S.hist=[];S.files=[];S.improved=[];S.demo=false;hidden=new Set();window._init=false; showFiles(); if(!silent)renderAll(); }
+
+/* ---------- Exemple simulé ---------- */
+function demo(){
+  clearAll(true); S.demo=true;
+  const defs=[
+    ["conformite","Consommation_Paris","","score_tuple_moyen","tuple",.80,.97],
+    ["conformite","Consommation_Evry","","score_tuple_moyen","tuple",.55,.78],
+    ["conformite","Population_Paris_Evry","nom","alphabetique","attribut",.86,1],
+    ["conformite","Consommation_Evry","date","format_date","attribut",.70,.92],
+    ["unicite","IRIS","","unicite_exacte","table",.90,.92],
+    ["unicite","Population_Paris_Evry","","unicite_approchee_stricte","table",.60,.75],
+    ["unicite","CSP","","unicite_exacte","table",1,1],
+    ["conformite","Consommation_Evry","date","format_date_ameliore","attribut",.90,1]
+  ];
+  const dates=[]; for(let i=0;i<8;i++){const d=new Date(Date.UTC(2026,10,18+i*2));dates.push(d.toISOString().slice(0,10)+" 10:00:00");}
+  let seed=7; const rnd=()=>{seed=(seed*9301+49297)%233280;return seed/233280;};
+  for(const [axe,table,attr,met,niv,a,b] of defs){
+    const tot=table.startsWith("Consommation")?13:24;
+    dates.forEach((d,i)=>{
+      const t=Math.min(1,a+(b-a)*(i/(dates.length-1))+(rnd()-.5)*.03), ok=Math.round(t*tot);
+      S.hist.push({date:d,serie:[axe,table,attr||"-",met].join(" | "),axe,table,attribut:attr,metrique:met,ok,tot,taux:ok/tot,niveau:niv});
+    });
+  }
+  S.improved.push({name:"Consommation_Evry_ameliore.csv",rows:12,flagged:3,hasCol:true});
+  S.files.push({name:"historique_qualite.csv (simulé)",kind:"historique",rows:S.hist.length,cols:10},{name:"Consommation_Evry_ameliore.csv (simulé)",kind:"amelioré",rows:12,cols:8});
+  showFiles(); renderAll();
+}
+
+/* ---------- Événements ---------- */
+const drop=document.getElementById("drop"),picker=document.getElementById("picker");
+document.getElementById("btnPick").onclick=()=>picker.click();
+picker.onchange=()=>{loadFiles(picker.files);picker.value="";};
+["dragenter","dragover"].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault();drop.classList.add("over");}));
+["dragleave","drop"].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault();drop.classList.remove("over");}));
+drop.addEventListener("drop",ev=>loadFiles(ev.dataTransfer.files));
+document.getElementById("btnDemo").onclick=demo;
+document.getElementById("btnClear").onclick=()=>clearAll();
+[["fAxe","axe"],["fTable","table"],["fNiveau","niveau"],["fMetrique","metrique"]].forEach(([id,k])=>document.getElementById(id).addEventListener("change",e=>{F[k]=e.target.value;hidden=new Set();window._init=false;renderAll();}));
+document.getElementById("fSeuil").addEventListener("input",()=>{renderTiles();renderChart();renderView();});
+document.getElementById("tabC").onclick=()=>{tab="C";renderView();};
+document.getElementById("tabA").onclick=()=>{tab="A";renderView();};
+document.getElementById("tabF").onclick=()=>{tab="F";renderView();};
+window.addEventListener("resize",renderChart);
+renderAll();
+</script>
+</body>
+</html>

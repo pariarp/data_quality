@@ -3,13 +3,13 @@
   <info>
     <name>Ameliorer_Unicite_S1_Consommation</name>
     <name_sync_with_filename>Y</name_sync_with_filename>
-    <description/>
-    <extended_description/>
-    <pipeline_version/>
+    <description />
+    <extended_description />
+    <pipeline_version />
     <pipeline_type>Normal</pipeline_type>
-    <parameters/>
+    <parameters />
   </info>
-  <notepads/>
+  <notepads />
   <order>
     <hop>
       <from>Lire les donnees originales</from>
@@ -72,19 +72,19 @@
       <enabled>Y</enabled>
     </hop>
   </order>
-  <transform_error_handling/>
-  <attributes/>
+  <transform_error_handling />
+  <attributes />
   <transform>
     <type>ExcelInput</type>
     <name>Lire les donnees originales</name>
     <file>
       <name>${PROJECT_HOME}/input/Data.ods</name>
-      <filemask/>
-      <exclude_filemask/>
-      <file_required/>
-      <include_subfolders/>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
     </file>
-    <filefield/>
+    <filefield />
     <sheets>
       <sheet>
         <name>Consommation_Paris</name>
@@ -93,14 +93,14 @@
         <is_regex>N</is_regex>
       </sheet>
     </sheets>
-    <sheetfield/>
+    <sheetfield />
     <header>Y</header>
-    <schema_definition/>
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <stoponempty>N</stoponempty>
     <noempty>Y</noempty>
-    <rownumfield/>
-    <sheetrownumfield/>
+    <rownumfield />
+    <sheetrownumfield />
     <limit>0</limit>
     <fields>
       <field>
@@ -109,10 +109,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -121,10 +121,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -133,10 +133,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -145,10 +145,10 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
       <field>
@@ -157,35 +157,35 @@
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
         <repeat>N</repeat>
       </field>
     </fields>
     <strict_types>N</strict_types>
     <error_ignored>N</error_ignored>
     <error_line_skipped>N</error_line_skipped>
-    <bad_line_files_destination_directory/>
+    <bad_line_files_destination_directory />
     <bad_line_files_extension>warning</bad_line_files_extension>
-    <error_line_files_destination_directory/>
+    <error_line_files_destination_directory />
     <error_line_files_extension>error</error_line_files_extension>
-    <line_number_files_destination_directory/>
+    <line_number_files_destination_directory />
     <line_number_files_extension>line</line_number_files_extension>
     <accept_filenames>N</accept_filenames>
-    <accept_field/>
-    <accept_transform_name/>
-    <encoding/>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
     <add_to_result_filenames>Y</add_to_result_filenames>
-    <shortFileFieldName/>
-    <pathFieldName/>
-    <hiddenFieldName/>
-    <lastModificationTimeFieldName/>
-    <uriNameFieldName/>
-    <rootUriNameFieldName/>
-    <extensionFieldName/>
-    <sizeFieldName/>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
     <distribute>Y</distribute>
@@ -196,9 +196,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -248,10 +248,10 @@
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -260,9 +260,9 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -291,14 +291,14 @@
     <fields>
       <field>
         <aggregate>nb_occurrences</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -308,20 +308,20 @@
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <name>Preparer valeurs de fusion</name>
     <type>ScriptValueMod</type>
-    <description/>
+    <description />
     <distribute>Y</distribute>
-    <custom_distribution/>
+    <custom_distribution />
     <copies>1</copies>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
     <jsScripts>
       <jsScript>
@@ -370,7 +370,7 @@ var val_nb_kw_jour = valeur(this["NB_KW_Jour"]);
       </field>
     </fields>
     <optimizationLevel>9</optimizationLevel>
-    <attributes/>
+    <attributes />
     <GUI>
       <xloc>752</xloc>
       <yloc>128</yloc>
@@ -391,73 +391,73 @@ var val_nb_kw_jour = valeur(this["NB_KW_Jour"]);
     <fields>
       <field>
         <aggregate>taille_fusion</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>total_occurrences</aggregate>
         <subject>nb_occurrences</subject>
         <type>SUM</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>min_n</aggregate>
         <subject>val_n</subject>
         <type>MIN</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>max_n</aggregate>
         <subject>val_n</subject>
         <type>MAX</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>min_nom_rue</aggregate>
         <subject>val_nom_rue</subject>
         <type>MIN</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>max_nom_rue</aggregate>
         <subject>val_nom_rue</subject>
         <type>MAX</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>min_code_postal</aggregate>
         <subject>val_code_postal</subject>
         <type>MIN</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>max_code_postal</aggregate>
         <subject>val_code_postal</subject>
         <type>MAX</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>min_nb_kw_jour</aggregate>
         <subject>val_nb_kw_jour</subject>
         <type>MIN</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
       <field>
         <aggregate>max_nb_kw_jour</aggregate>
         <subject>val_nb_kw_jour</subject>
         <type>MAX</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>Y</add_linenr>
@@ -471,20 +471,20 @@ var val_nb_kw_jour = valeur(this["NB_KW_Jour"]);
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <name>Fusionner sans contradiction</name>
     <type>ScriptValueMod</type>
-    <description/>
+    <description />
     <distribute>Y</distribute>
-    <custom_distribution/>
+    <custom_distribution />
     <copies>1</copies>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
     <jsScripts>
       <jsScript>
@@ -588,7 +588,7 @@ if (fusion_possible) {
       </field>
     </fields>
     <optimizationLevel>9</optimizationLevel>
-    <attributes/>
+    <attributes />
     <GUI>
       <xloc>1168</xloc>
       <yloc>128</yloc>
@@ -610,10 +610,10 @@ if (fusion_possible) {
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -622,9 +622,9 @@ if (fusion_possible) {
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -641,14 +641,14 @@ if (fusion_possible) {
     <fields>
       <field>
         <aggregate>nb_cle_1</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -658,20 +658,20 @@ if (fusion_possible) {
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <name>Tracer les corrections et conflits</name>
     <type>ScriptValueMod</type>
-    <description/>
+    <description />
     <distribute>Y</distribute>
-    <custom_distribution/>
+    <custom_distribution />
     <copies>1</copies>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
     <jsScripts>
       <jsScript>
@@ -716,7 +716,7 @@ var detail = motifs.join(" | ");</jsScript_script>
       </field>
     </fields>
     <optimizationLevel>9</optimizationLevel>
-    <attributes/>
+    <attributes />
     <GUI>
       <xloc>2208</xloc>
       <yloc>128</yloc>
@@ -725,13 +725,13 @@ var detail = motifs.join(" | ");</jsScript_script>
   <transform>
     <name>Selectionner les attributs finaux</name>
     <type>SelectValues</type>
-    <description/>
+    <description />
     <distribute>Y</distribute>
-    <custom_distribution/>
+    <custom_distribution />
     <copies>1</copies>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
     <fields>
       <field>
@@ -790,7 +790,7 @@ var detail = motifs.join(" | ");</jsScript_script>
       </field>
       <select_unspecified>N</select_unspecified>
     </fields>
-    <attributes/>
+    <attributes />
     <GUI>
       <xloc>2416</xloc>
       <yloc>128</yloc>
@@ -809,13 +809,13 @@ var detail = motifs.join(" | ");</jsScript_script>
     <footer>N</footer>
     <format>DOS</format>
     <encoding>UTF-8</encoding>
-    <endedLine/>
+    <endedLine />
     <fileNameInField>N</fileNameInField>
-    <fileNameField/>
-    <schema_definition/>
+    <fileNameField />
+    <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/unicite/consommation_paris_unicite_ameliore</name>
+      <name>${PROJECT_HOME}/output/amelioration/unicite/consommation_paris</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -824,21 +824,21 @@ var detail = motifs.join(" | ");</jsScript_script>
       <add_date>N</add_date>
       <add_time>N</add_time>
       <SpecifyFormat>N</SpecifyFormat>
-      <date_time_format/>
+      <date_time_format />
       <add_to_result_filenames>Y</add_to_result_filenames>
       <pad>N</pad>
       <fast_dump>N</fast_dump>
-      <splitevery/>
+      <splitevery />
     </file>
     <fields>
       <field>
         <name>ID_Adr</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -846,11 +846,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>N</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -858,11 +858,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>Nom_Rue</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -870,11 +870,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>Code_Postal</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -882,11 +882,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>NB_KW_Jour</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -895,10 +895,10 @@ var detail = motifs.join(" | ");</jsScript_script>
         <name>nb_occurrences</name>
         <type>Integer</type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -907,10 +907,10 @@ var detail = motifs.join(" | ");</jsScript_script>
         <name>nb_supprimes</name>
         <type>Integer</type>
         <format>#</format>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -918,11 +918,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>statut</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -930,11 +930,11 @@ var detail = motifs.join(" | ");</jsScript_script>
       <field>
         <name>detail</name>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <nullif/>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
         <trim_type>none</trim_type>
         <length>-1</length>
         <precision>-1</precision>
@@ -948,9 +948,9 @@ var detail = motifs.join(" | ");</jsScript_script>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>SortRows</type>
@@ -984,10 +984,10 @@ var detail = motifs.join(" | ");</jsScript_script>
     <directory>${java.io.tmpdir}</directory>
     <sort_prefix>out</sort_prefix>
     <sort_size>1000000</sort_size>
-    <free_memory/>
+    <free_memory />
     <unique_rows>N</unique_rows>
     <compress>N</compress>
-    <compress_variables/>
+    <compress_variables />
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
@@ -996,9 +996,9 @@ var detail = motifs.join(" | ");</jsScript_script>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
   <transform>
     <type>GroupBy</type>
@@ -1021,14 +1021,14 @@ var detail = motifs.join(" | ");</jsScript_script>
     <fields>
       <field>
         <aggregate>nb_cle_adresse</aggregate>
-        <subject/>
+        <subject />
         <type>COUNT_ANY</type>
-        <valuefield/>
-        <orderfield/>
+        <valuefield />
+        <orderfield />
       </field>
     </fields>
     <add_linenr>N</add_linenr>
-    <linenr_fieldname/>
+    <linenr_fieldname />
     <give_back_row>N</give_back_row>
     <distribute>Y</distribute>
     <copies>1</copies>
@@ -1038,8 +1038,8 @@ var detail = motifs.join(" | ");</jsScript_script>
     </GUI>
     <partitioning>
       <method>none</method>
-      <schema_name/>
+      <schema_name />
     </partitioning>
-    <attributes/>
+    <attributes />
   </transform>
 </pipeline>

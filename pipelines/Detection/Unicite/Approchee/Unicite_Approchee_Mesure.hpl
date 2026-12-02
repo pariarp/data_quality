@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pipeline><info><name>Unicite_Approchee_Mesure</name><name_sync_with_filename>Y</name_sync_with_filename><description /><extended_description /><pipeline_version /><pipeline_type>Normal</pipeline_type><parameters /></info><notepads /><order><hop><from>Paires Consommation_Paris</from><to>Preparer Consommation_Paris</to><enabled>Y</enabled></hop><hop><from>Preparer Consommation_Paris</from><to>Colonnes Consommation_Paris</to><enabled>Y</enabled></hop><hop><from>Colonnes Consommation_Paris</from><to>Reunir les paires</to><enabled>Y</enabled></hop><hop><from>Paires Consommation_Evry</from><to>Preparer Consommation_Evry</to><enabled>Y</enabled></hop><hop><from>Preparer Consommation_Evry</from><to>Colonnes Consommation_Evry</to><enabled>Y</enabled></hop><hop><from>Colonnes Consommation_Evry</from><to>Reunir les paires</to><enabled>Y</enabled></hop><hop><from>Paires CSP</from><to>Preparer CSP</to><enabled>Y</enabled></hop><hop><from>Preparer CSP</from><to>Colonnes CSP</to><enabled>Y</enabled></hop><hop><from>Colonnes CSP</from><to>Reunir les paires</to><enabled>Y</enabled></hop><hop><from>Paires IRIS</from><to>Preparer IRIS</to><enabled>Y</enabled></hop><hop><from>Preparer IRIS</from><to>Colonnes IRIS</to><enabled>Y</enabled></hop><hop><from>Colonnes IRIS</from><to>Reunir les paires</to><enabled>Y</enabled></hop><hop><from>Paires Population_Paris_Evry</from><to>Preparer Population_Paris_Evry</to><enabled>Y</enabled></hop><hop><from>Preparer Population_Paris_Evry</from><to>Colonnes Population_Paris_Evry</to><enabled>Y</enabled></hop><hop><from>Colonnes Population_Paris_Evry</from><to>Reunir les paires</to><enabled>Y</enabled></hop><hop><from>Reunir les paires</from><to>Liste des paires par table</to><enabled>Y</enabled></hop><hop><from>Lire Consommation_Paris</from><to>Table Consommation_Paris</to><enabled>Y</enabled></hop><hop><from>Table Consommation_Paris</from><to>Garder table Consommation_Paris</to><enabled>Y</enabled></hop><hop><from>Garder table Consommation_Paris</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Lire Consommation_Evry</from><to>Table Consommation_Evry</to><enabled>Y</enabled></hop><hop><from>Table Consommation_Evry</from><to>Garder table Consommation_Evry</to><enabled>Y</enabled></hop><hop><from>Garder table Consommation_Evry</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Lire CSP</from><to>Table CSP</to><enabled>Y</enabled></hop><hop><from>Table CSP</from><to>Garder table CSP</to><enabled>Y</enabled></hop><hop><from>Garder table CSP</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Lire IRIS</from><to>Table IRIS</to><enabled>Y</enabled></hop><hop><from>Table IRIS</from><to>Garder table IRIS</to><enabled>Y</enabled></hop><hop><from>Garder table IRIS</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Lire Population_Paris</from><to>Table Population_Paris</to><enabled>Y</enabled></hop><hop><from>Table Population_Paris</from><to>Garder table Population_Paris</to><enabled>Y</enabled></hop><hop><from>Garder table Population_Paris</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Lire Population_Evry</from><to>Table Population_Evry</to><enabled>Y</enabled></hop><hop><from>Table Population_Evry</from><to>Garder table Population_Evry</to><enabled>Y</enabled></hop><hop><from>Garder table Population_Evry</from><to>Reunir les lignes</to><enabled>Y</enabled></hop><hop><from>Reunir les lignes</from><to>Compter les lignes</to><enabled>Y</enabled></hop><hop><from>Compter les lignes</from><to>Associer les paires</to><enabled>Y</enabled></hop><hop><from>Liste des paires par table</from><to>Associer les paires</to><enabled>Y</enabled></hop><hop><from>Associer les paires</from><to>Regrouper les doublons</to><enabled>Y</enabled></hop><hop><from>Regrouper les doublons</from><to>Une ligne par mesure</to><enabled>Y</enabled></hop><hop><from>Une ligne par mesure</from><to>Axe et attribut</to><enabled>Y</enabled></hop><hop><from>Axe et attribut</from><to>Colonnes des mesures</to><enabled>Y</enabled></hop><hop><from>Colonnes des mesures</from><to>Ecrire les mesures</to><enabled>Y</enabled></hop></order><transform><name>Reunir les paires</name><type>Dummy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><attributes /><GUI><xloc>720</xloc><yloc>288</yloc></GUI></transform><transform><name>Paires Consommation_Paris</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/paires_doublons/Unicite_Approchee_S1_Consommation.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>tbl_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>tbl_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_bigram</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>sim_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>decision</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>motif</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>96</xloc><yloc>96</yloc></GUI></transform><transform><name>Preparer Consommation_Paris</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var table = "Consommation_Paris";
+function net(v) { return String(v).replace(/[,~]/g, " "); }
+var paire_mp = net(id_a) + "~" + net(id_b);
+var paire_m = decision == "M" ? paire_mp : "-";</jsScript_script></jsScript></jsScripts><fields><field><name>table</name><rename>table</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_m</name><rename>paire_m</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_mp</name><rename>paire_mp</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>96</yloc></GUI></transform><transform><name>Colonnes Consommation_Paris</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_m</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_mp</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>96</yloc></GUI></transform><transform><name>Paires Consommation_Evry</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/paires_doublons/Unicite_Approchee_S2_Consommation.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>tbl_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>tbl_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_bigram</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>sim_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>decision</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>motif</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>96</xloc><yloc>208</yloc></GUI></transform><transform><name>Preparer Consommation_Evry</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var table = "Consommation_Evry";
+function net(v) { return String(v).replace(/[,~]/g, " "); }
+var paire_mp = net(id_a) + "~" + net(id_b);
+var paire_m = decision == "M" ? paire_mp : "-";</jsScript_script></jsScript></jsScripts><fields><field><name>table</name><rename>table</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_m</name><rename>paire_m</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_mp</name><rename>paire_mp</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>208</yloc></GUI></transform><transform><name>Colonnes Consommation_Evry</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_m</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_mp</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>208</yloc></GUI></transform><transform><name>Paires CSP</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/paires_doublons/Unicite_Approchee_S3_CSP.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>tbl_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>tbl_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_bigram</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>sim_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>decision</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>motif</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>96</xloc><yloc>320</yloc></GUI></transform><transform><name>Preparer CSP</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var table = "CSP";
+function net(v) { return String(v).replace(/[,~]/g, " "); }
+var paire_mp = net(id_a) + "~" + net(id_b);
+var paire_m = decision == "M" ? paire_mp : "-";</jsScript_script></jsScript></jsScripts><fields><field><name>table</name><rename>table</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_m</name><rename>paire_m</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_mp</name><rename>paire_mp</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>320</yloc></GUI></transform><transform><name>Colonnes CSP</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_m</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_mp</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>320</yloc></GUI></transform><transform><name>Paires IRIS</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/paires_doublons/Unicite_Approchee_S4_IRIS.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>tbl_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>tbl_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>id_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_bigram</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>sim_edit</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>decision</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>motif</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>96</xloc><yloc>432</yloc></GUI></transform><transform><name>Preparer IRIS</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var table = "IRIS";
+function net(v) { return String(v).replace(/[,~]/g, " "); }
+var paire_mp = net(id_a) + "~" + net(id_b);
+var paire_m = decision == "M" ? paire_mp : "-";</jsScript_script></jsScript></jsScripts><fields><field><name>table</name><rename>table</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_m</name><rename>paire_m</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_mp</name><rename>paire_mp</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>432</yloc></GUI></transform><transform><name>Colonnes IRIS</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_m</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_mp</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>432</yloc></GUI></transform><transform><name>Paires Population_Paris_Evry</name><type>TextFileInput2</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><accept_filenames>N</accept_filenames><passing_through_fields>N</passing_through_fields><accept_field /><accept_transform_name /><separator>;</separator><enclosure>"</enclosure><enclosure_breaks>N</enclosure_breaks><escapechar /><header>Y</header><nr_headerlines>1</nr_headerlines><footer>N</footer><nr_footerlines>1</nr_footerlines><line_wrapped>N</line_wrapped><nr_wraps>1</nr_wraps><layout_paged>N</layout_paged><nr_lines_per_page>80</nr_lines_per_page><nr_lines_doc_header>0</nr_lines_doc_header><noempty>Y</noempty><include>N</include><include_field /><rownum>N</rownum><rownumByFile>N</rownumByFile><rownum_field /><format>mixed</format><encoding>UTF-8</encoding><length>Characters</length><add_to_result_filenames>Y</add_to_result_filenames><file><name>${PROJECT_HOME}/output/paires_doublons/Unicite_Approchee_Population.csv</name><filemask /><exclude_filemask /><file_required>Y</file_required><include_subfolders>N</include_subfolders><type>CSV</type><compression>None</compression></file><filters /><fields><field><name>cle1</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>cle2</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_a</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>valeur_b</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>sim_nom</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>csp</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>dist_bigram</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>decision</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field><field><name>motif</name><type>String</type><format /><currency /><decimal /><group /><nullif /><ifnull /><position>-1</position><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat></field></fields><limit>0</limit><error_ignored>N</error_ignored><skip_bad_files>N</skip_bad_files><file_error_field /><file_error_message_field /><error_line_skipped>N</error_line_skipped><error_count_field /><error_fields_field /><error_text_field /><bad_line_files_destination_directory /><bad_line_files_extension>warning</bad_line_files_extension><error_line_files_destination_directory /><error_line_files_extension>error</error_line_files_extension><line_number_files_destination_directory /><line_number_files_extension>line</line_number_files_extension><date_format_lenient>Y</date_format_lenient><date_format_locale>en_US</date_format_locale><shortFileFieldName /><pathFieldName /><hiddenFieldName /><lastModificationTimeFieldName /><uriNameFieldName /><rootUriNameFieldName /><extensionFieldName /><sizeFieldName /><attributes /><GUI><xloc>96</xloc><yloc>544</yloc></GUI></transform><transform><name>Preparer Population_Paris_Evry</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var table = "Population_Paris_Evry";
+function net(v) { return String(v).replace(/[,~]/g, " "); }
+var paire_mp = net(cle1) + "~" + net(cle2);
+var paire_m = decision == "M" ? paire_mp : "-";</jsScript_script></jsScript></jsScripts><fields><field><name>table</name><rename>table</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_m</name><rename>paire_m</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>paire_mp</name><rename>paire_mp</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>544</yloc></GUI></transform><transform><name>Colonnes Population_Paris_Evry</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_m</name><rename /><length>-2</length><precision>-2</precision></field><field><name>paire_mp</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>544</yloc></GUI></transform><transform><name>Liste des paires par table</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group><field><name>table</name></field></group><fields><field><aggregate>liste_m</aggregate><subject>paire_m</subject><type>CONCAT_COMMA</type><valuefield /></field><field><aggregate>liste_mp</aggregate><subject>paire_mp</subject><type>CONCAT_COMMA</type><valuefield /></field></fields><attributes /><GUI><xloc>912</xloc><yloc>288</yloc></GUI></transform><transform><name>Reunir les lignes</name><type>Dummy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><attributes /><GUI><xloc>720</xloc><yloc>816</yloc></GUI></transform><transform><name>Lire Consommation_Paris</name><type>ExcelInput</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><header>Y</header><noempty>Y</noempty><stoponempty>N</stoponempty><limit>0</limit><spreadsheet_type>ODS</spreadsheet_type><file><name>${PROJECT_HOME}/input/Data.ods</name><filemask /><exclude_filemask /><file_required>N</file_required><include_subfolders>N</include_subfolders></file><fields><field><name>ID_Adr</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>N</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>Nom_Rue</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>Code_Postal</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>NB_KW_Jour</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field></fields><sheets><sheet><name>Consommation_Paris</name><startrow>0</startrow><startcol>0</startcol></sheet></sheets><strict_types>N</strict_types><attributes /><GUI><xloc>96</xloc><yloc>672</yloc></GUI></transform>
+<transform><name>Table Consommation_Paris</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Consommation_Paris</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>672</yloc></GUI></transform><transform><name>Garder table Consommation_Paris</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>672</yloc></GUI></transform><transform><name>Lire Consommation_Evry</name><type>ExcelInput</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><header>Y</header><noempty>Y</noempty><stoponempty>N</stoponempty><limit>0</limit><spreadsheet_type>ODS</spreadsheet_type><file><name>${PROJECT_HOME}/input/Data.ods</name><filemask /><exclude_filemask /><file_required>N</file_required><include_subfolders>N</include_subfolders></file><fields><field><name>ID_Adr</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>N</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>Nom_Rue</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>Code_Postal</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>NB_KW_Jour</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field></fields><sheets><sheet><name>Consommation_Evry</name><startrow>0</startrow><startcol>0</startcol></sheet></sheets><strict_types>N</strict_types><attributes /><GUI><xloc>96</xloc><yloc>784</yloc></GUI></transform>
+<transform><name>Table Consommation_Evry</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Consommation_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>784</yloc></GUI></transform><transform><name>Garder table Consommation_Evry</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>784</yloc></GUI></transform><transform><name>Lire CSP</name><type>ExcelInput</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><header>Y</header><noempty>Y</noempty><stoponempty>N</stoponempty><limit>0</limit><spreadsheet_type>ODS</spreadsheet_type><file><name>${PROJECT_HOME}/input/Data.ods</name><filemask /><exclude_filemask /><file_required>N</file_required><include_subfolders>N</include_subfolders></file><fields><field><name>ID_CSP</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format>#</format><currency /><decimal /><group /></field><field><name>Desc</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>Salair_Moyen</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>Salaire_Min</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>Salaire_Max</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field></fields><sheets><sheet><name>CSP</name><startrow>0</startrow><startcol>0</startcol></sheet></sheets><strict_types>N</strict_types><attributes /><GUI><xloc>96</xloc><yloc>896</yloc></GUI></transform>
+<transform><name>Table CSP</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>CSP</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>896</yloc></GUI></transform><transform><name>Garder table CSP</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>896</yloc></GUI></transform><transform><name>Lire IRIS</name><type>ExcelInput</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><header>Y</header><noempty>Y</noempty><stoponempty>N</stoponempty><limit>0</limit><spreadsheet_type>ODS</spreadsheet_type><file><name>${PROJECT_HOME}/input/Data.ods</name><filemask /><exclude_filemask /><file_required>N</file_required><include_subfolders>N</include_subfolders></file><fields><field><name>ID_Rue</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>ID_Ville</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field><field><name>ID_IRIS</name><type>String</type><length>-1</length><precision>-1</precision><trim_type>none</trim_type><repeat>N</repeat><format /><currency /><decimal /><group /></field></fields><sheets><sheet><name>IRIS</name><startrow>0</startrow><startcol>0</startcol></sheet></sheets><strict_types>N</strict_types><attributes /><GUI><xloc>96</xloc><yloc>1008</yloc></GUI></transform>
+<transform><name>Table IRIS</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>IRIS</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>1008</yloc></GUI></transform><transform><name>Garder table IRIS</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>1008</yloc></GUI></transform><transform>
+    <type>ExcelInput</type>
+    <name>Lire Population_Paris</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders />
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>Population_Paris</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>1120</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform><name>Table Population_Paris</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Paris_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>1120</yloc></GUI></transform><transform><name>Garder table Population_Paris</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>1120</yloc></GUI></transform><transform>
+    <type>ExcelInput</type>
+    <name>Lire Population_Evry</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders />
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>Population_Evry</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>1232</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform><name>Table Population_Evry</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Paris_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>304</xloc><yloc>1232</yloc></GUI></transform><transform><name>Garder table Population_Evry</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>512</xloc><yloc>1232</yloc></GUI></transform><transform><name>Compter les lignes</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group><field><name>table</name></field></group><fields><field><aggregate>nb_total</aggregate><subject>table</subject><type>COUNT_ALL</type><valuefield /></field></fields><attributes /><GUI><xloc>912</xloc><yloc>816</yloc></GUI></transform><transform><name>Associer les paires</name><type>StreamLookup</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><from>Liste des paires par table</from><input_sorted>N</input_sorted><preserve_memory>Y</preserve_memory><sorted_list>N</sorted_list><integer_pair>N</integer_pair><lookup><key><name>table</name><field>table</field></key><value><name>liste_m</name><rename>liste_m</rename><default /><type>String</type></value><value><name>liste_mp</name><rename>liste_mp</rename><default /><type>String</type></value></lookup><attributes /><GUI><xloc>1120</xloc><yloc>816</yloc></GUI></transform><transform><name>Regrouper les doublons</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>// Regroupement des paires (si A~B et B~C, les trois lignes forment une seule entite) :
+// chaque fusion de deux groupes distincts retire une entite
+function redondants(liste) {
+  if (liste == null) return 0;
+  var parent = {}, nb = 0, items = String(liste).split(","), i, p, x, a, b;
+  function racine(k) { while (parent[k] != null) k = parent[k]; return k; }
+  for (i = 0; i &lt; items.length; i++) {
+    p = items[i].replace(/^\s+|\s+$/g, "");
+    if (p == "" || p == "-") continue;
+    x = p.split("~");
+    if (x[0] == x[1]) { nb++; continue; }
+    a = racine("k:" + x[0]); b = racine("k:" + x[1]);
+    if (a != b) { parent[a] = b; nb++; }
+  }
+  return nb;
+}
+var nb_ok_m = Number(nb_total) - redondants(liste_m);
+var nb_ok_mp = Number(nb_total) - redondants(liste_mp);</jsScript_script></jsScript></jsScripts><fields><field><name>nb_ok_m</name><rename>nb_ok_m</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>nb_ok_mp</name><rename>nb_ok_mp</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>1328</xloc><yloc>816</yloc></GUI></transform><transform><name>Une ligne par mesure</name><type>Normaliser</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><typefield>metrique</typefield><fields><field><name>nb_ok_m</name><value>unicite_approchee_stricte</value><norm>nb_ok</norm></field><field><name>nb_ok_mp</name><value>unicite_approchee_large</value><norm>nb_ok</norm></field></fields><attributes /><GUI><xloc>1536</xloc><yloc>816</yloc></GUI></transform><transform><name>Axe et attribut</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>axe</name><nullif>unicite</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>attribut</name><nullif>tuple</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>niveau</name><nullif>table</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>1744</xloc><yloc>816</yloc></GUI></transform><transform><name>Colonnes des mesures</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>axe</name><rename /><length>-2</length><precision>-2</precision></field><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>attribut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>metrique</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_ok</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_total</name><rename /><length>-2</length><precision>-2</precision></field><field><name>niveau</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>1952</xloc><yloc>816</yloc></GUI></transform><transform>
+    <type>TextFileOutput</type>
+    <name>Ecrire les mesures</name>
+    <compression>None</compression>
+    <create_parent_folder>Y</create_parent_folder>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>N</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <encoding>UTF-8</encoding>
+    <endedLine />
+    <fileNameInField>N</fileNameInField>
+    <fileNameField />
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <file>
+      <name>${PROJECT_HOME}/output/mesures/unicite/approchee</name>
+      <do_not_open_new_file_init>Y</do_not_open_new_file_init>
+      <extension>csv</extension>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <date_time_format />
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+      <splitevery />
+    </file>
+    <fields><field><name>axe</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>table</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>attribut</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>metrique</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>nb_ok</name><type>Integer</type><format>#</format><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>nb_total</name><type>Integer</type><format>#</format><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>niveau</name><type>String</type><format /><currency /><decimal /><group /><nullif /><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>2160</xloc>
+      <yloc>816</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform_error_handling /><attributes /></pipeline>

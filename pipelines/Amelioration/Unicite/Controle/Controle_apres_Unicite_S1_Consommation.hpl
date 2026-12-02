@@ -430,7 +430,7 @@
     <schema_definition />
     <ignore_fields>N</ignore_fields>
     <file>
-      <name>${PROJECT_HOME}/output/mesures/unicite_consommation_paris_ameliore</name>
+      <name>${PROJECT_HOME}/output/mesures/unicite/apres/consommation_paris</name>
       <do_not_open_new_file_init>N</do_not_open_new_file_init>
       <extension>csv</extension>
       <append>N</append>
@@ -701,7 +701,7 @@
     <length>Characters</length>
     <add_to_result_filenames>Y</add_to_result_filenames>
     <file>
-      <name>${PROJECT_HOME}/output/amelioration/unicite/consommation_paris_unicite_ameliore.csv</name>
+      <name>${PROJECT_HOME}/output/amelioration/unicite/consommation_paris.csv</name>
       <filemask />
       <exclude_filemask />
       <file_required>Y</file_required>
