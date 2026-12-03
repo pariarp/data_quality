@@ -57,11 +57,11 @@
       </field>
       <field>
         <name>N</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
+        <format>#</format>
         <currency />
         <decimal />
         <group />
@@ -81,11 +81,11 @@
       </field>
       <field>
         <name>Code_Postal</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
+        <format>#</format>
         <currency />
         <decimal />
         <group />
@@ -93,7 +93,7 @@
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>

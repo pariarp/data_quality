@@ -173,7 +173,7 @@ var adr_vide = propre(Adresse) == "" ? 1 : 0;</jsScript_script></jsScript></jsSc
     <fields>
       <field>
         <name>ID_Personne</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>

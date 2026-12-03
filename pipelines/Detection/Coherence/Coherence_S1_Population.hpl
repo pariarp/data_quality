@@ -30,11 +30,11 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
+        <format>#</format>
         <currency />
         <decimal />
         <group />
@@ -197,7 +197,7 @@ var csp_vide = propre(CSP) == "" ? 1 : 0;</jsScript_script></jsScript></jsScript
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>

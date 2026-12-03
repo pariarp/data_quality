@@ -30,7 +30,7 @@
     <fields>
       <field>
         <name>ID_Personne</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>

@@ -187,24 +187,15 @@
     </partitioning>
     <attributes />
   </transform>
-  <transform>
-    <type>Formula</type>
-    <name>Formula 3</name>
-    <formulas>
-      <formula><field_name>conf_salaire</field_name><formula>IF(OR(ISBLANK([Salaire_Min]),ISBLANK([Salair_Moyen]),ISBLANK([Salaire_Max])),0,IF(AND([Salaire_Min]&lt;=[Salair_Moyen],[Salair_Moyen]&lt;=[Salaire_Max]),1,0))</formula><value_type>5</value_type><value_length>-1</value_length><value_precision>-1</value_precision><replace_field /><set_na>N</set_na></formula><formula><field_name>sal_eval</field_name><formula>IF(OR(ISBLANK([Salaire_Min]),ISBLANK([Salair_Moyen]),ISBLANK([Salaire_Max])),0,1)</formula><value_type>5</value_type><value_length>-1</value_length><value_precision>-1</value_precision><replace_field /><set_na>N</set_na></formula></formulas>
-    <distribute>Y</distribute>
-    <copies>1</copies>
-    <GUI>
+  <transform><name>Formula 3</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function num(v) { var s = (v == null) ? "" : String(v).replace(/[\s\u00a0\u202f]/g, "").replace(",", "."); return s === "" ? NaN : Number(s); }
+function vide(v) { return v == null || String(v).replace(/[\s\u00a0\u202f]/g, "") === ""; }
+// Salaire_Min &lt;= Salair_Moyen &lt;= Salaire_Max, evalue seulement si les trois sont renseignes
+var sal_eval = (vide(Salaire_Min) || vide(Salair_Moyen) || vide(Salaire_Max)) ? 0 : 1;
+var conf_salaire = (sal_eval == 1 &amp;&amp; num(Salaire_Min) &lt;= num(Salair_Moyen) &amp;&amp; num(Salair_Moyen) &lt;= num(Salaire_Max)) ? 1 : 0;</jsScript_script></jsScript></jsScripts><fields><field><name>conf_salaire</name><rename>conf_salaire</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>sal_eval</name><rename>sal_eval</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI>
       <xloc>624</xloc>
       <yloc>176</yloc>
     </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name />
-    </partitioning>
-    <attributes />
-  </transform>
-  <transform>
+    </transform><transform>
     <type>ExcelInput</type>
     <name>S3_CSP</name>
     <file>
@@ -235,11 +226,11 @@
     <fields>
       <field>
         <name>ID_CSP</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
+        <format>#</format>
         <currency />
         <decimal />
         <group />

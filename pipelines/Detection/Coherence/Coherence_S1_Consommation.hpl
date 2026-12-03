@@ -57,11 +57,11 @@
       </field>
       <field>
         <name>N</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
-        <format />
+        <format>#</format>
         <currency />
         <decimal />
         <group />
@@ -93,7 +93,7 @@
       </field>
       <field>
         <name>NB_KW_Jour</name>
-        <type>Number</type>
+        <type>String</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
@@ -1177,24 +1177,15 @@
     </partitioning>
     <attributes />
   </transform>
-  <transform>
-    <type>Formula</type>
-    <name>Formula 5</name>
-    <formulas>
-      <formula><field_name>conf_kw</field_name><formula>IF(ISBLANK([NB_KW_Jour]),0,IF([NB_KW_Jour]&gt;0,1,0))</formula><value_type>5</value_type><value_length>-1</value_length><value_precision>-1</value_precision><replace_field /><set_na>N</set_na></formula><formula><field_name>kw_eval</field_name><formula>IF(ISBLANK([NB_KW_Jour]),0,1)</formula><value_type>5</value_type><value_length>-1</value_length><value_precision>-1</value_precision><replace_field /><set_na>N</set_na></formula></formulas>
-    <distribute>N</distribute>
-    <copies>1</copies>
-    <GUI>
+  <transform><name>Formula 5</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function num(v) { var s = (v == null) ? "" : String(v).replace(/[\s\u00a0\u202f]/g, "").replace(",", "."); return s === "" ? NaN : Number(s); }
+function vide(v) { return v == null || String(v).replace(/[\s\u00a0\u202f]/g, "") === ""; }
+// kWh : evalue si renseigne ; conforme si nombre strictement positif
+var kw_eval = vide(NB_KW_Jour) ? 0 : 1;
+var conf_kw = (kw_eval == 1 &amp;&amp; !isNaN(num(NB_KW_Jour)) &amp;&amp; num(NB_KW_Jour) &gt; 0) ? 1 : 0;</jsScript_script></jsScript></jsScripts><fields><field><name>conf_kw</name><rename>conf_kw</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>kw_eval</name><rename>kw_eval</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI>
       <xloc>880</xloc>
       <yloc>1200</yloc>
     </GUI>
-    <partitioning>
-      <method>none</method>
-      <schema_name />
-    </partitioning>
-    <attributes />
-  </transform>
-  <transform>
+    </transform><transform>
     <type>MemoryGroupBy</type>
     <name>Memory group by 4</name>
     <group />
