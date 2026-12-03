@@ -166,6 +166,10 @@ var pre_c = noter("Prénom", Prénom, propre(Prénom));
 if (pre_c == "") verifier("Prénom absent");
 // Adresse attendue : "Paris, &lt;numero&gt; &lt;voie&gt;" ; une seule virgule-espace, pas d'espace en trop
 var adr_c = noter("Adresse", Adresse, propre(Adresse).replace(/\s*,\s*/g, ", "));
+// Reparation de l'adresse (sans inventer de numero ni de rue)
+var adr_r = adr_c.replace(/^[0-9]{5} (?=Paris, )/i, "");            // "75010 Paris, 11 rue X" -&gt; "Paris, 11 rue X"
+if (/^[1-9][0-9]*(bis|ter)? .+$/i.test(adr_r)) adr_r = "Paris, " + adr_r;   // ville manquante
+if (adr_r != adr_c) { noter("Adresse", adr_c, adr_r); adr_c = adr_r; }
 if (adr_c == "") verifier("Adresse absente");
 else if (!/^Paris, [1-9][0-9]*(bis|ter)? .+$/i.test(adr_c)) verifier("Adresse non conforme");
 // Cles de jointure avec Consommation (Adresse -&gt; ID_Adr / Nom_Rue) : numero et rue normalisee

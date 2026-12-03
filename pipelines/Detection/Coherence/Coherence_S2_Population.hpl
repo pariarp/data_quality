@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<pipeline><info><name>Coherence_S2_Population</name><name_sync_with_filename>Y</name_sync_with_filename><description /><extended_description /><pipeline_version /><pipeline_type>Normal</pipeline_type><parameters /></info><notepads /><order><hop><from>S2_Population_Evry</from><to>Code CSP</to><enabled>Y</enabled></hop><hop><from>S3_CSP</from><to>Codes du referentiel</to><enabled>Y</enabled></hop><hop><from>Code CSP</from><to>Code dans le referentiel</to><enabled>Y</enabled></hop><hop><from>Codes du referentiel</from><to>Code dans le referentiel</to><enabled>Y</enabled></hop><hop><from>Code dans le referentiel</from><to>Evaluer le referentiel</to><enabled>Y</enabled></hop><hop><from>Evaluer le referentiel</from><to>Totaux referentiel</to><enabled>Y</enabled></hop><hop><from>Totaux referentiel</from><to>Mesure referentiel</to><enabled>Y</enabled></hop><hop><from>Mesure referentiel</from><to>Colonnes referentiel</to><enabled>Y</enabled></hop><hop><from>Colonnes referentiel</from><to>Ecrire les mesures</to><enabled>Y</enabled></hop></order><transform>
+<pipeline><info><name>Coherence_S2_Population</name><name_sync_with_filename>Y</name_sync_with_filename><description /><extended_description /><pipeline_version /><pipeline_type>Normal</pipeline_type><parameters /></info><notepads /><order><hop><from>S2_Population_Evry</from><to>Code CSP</to><enabled>Y</enabled></hop><hop><from>S3_CSP</from><to>Codes du referentiel</to><enabled>Y</enabled></hop><hop><from>Code CSP</from><to>Code dans le referentiel</to><enabled>Y</enabled></hop><hop><from>Codes du referentiel</from><to>Code dans le referentiel</to><enabled>Y</enabled></hop><hop><from>Code dans le referentiel</from><to>Evaluer le referentiel</to><enabled>Y</enabled></hop><hop><from>Evaluer le referentiel</from><to>Totaux referentiel</to><enabled>Y</enabled></hop><hop><from>Totaux referentiel</from><to>Mesure referentiel</to><enabled>Y</enabled></hop><hop><from>Mesure referentiel</from><to>Colonnes referentiel</to><enabled>Y</enabled></hop><hop><from>Colonnes referentiel</from><to>Ecrire les mesures</to><enabled>Y</enabled></hop><hop><from>S2_Population_Evry</from><to>Cle adresse population</to><enabled>Y</enabled></hop><hop><from>S2_Consommation_Evry</from><to>Cle adresse conso</to><enabled>Y</enabled></hop><hop><from>Cle adresse population</from><to>Adresse dans conso</to><enabled>Y</enabled></hop><hop><from>Cle adresse conso</from><to>Adresse dans conso</to><enabled>Y</enabled></hop><hop><from>Adresse dans conso</from><to>Evaluer adresse</to><enabled>Y</enabled></hop><hop><from>Evaluer adresse</from><to>Totaux adresse</to><enabled>Y</enabled></hop><hop><from>Totaux adresse</from><to>Mesure adresse</to><enabled>Y</enabled></hop><hop><from>Mesure adresse</from><to>Colonnes adresse</to><enabled>Y</enabled></hop><hop><from>Colonnes adresse</from><to>Ecrire les mesures</to><enabled>Y</enabled></hop></order><transform>
     <type>ExcelInput</type>
     <name>S2_Population_Evry</name>
     <file>
@@ -113,7 +113,7 @@
     <sizeFieldName />
     <spreadsheet_type>ODS</spreadsheet_type>
     <password>Encrypted </password>
-    <distribute>Y</distribute>
+    <distribute>N</distribute>
     <copies>1</copies>
     <GUI>
       <xloc>96</xloc>
@@ -196,7 +196,7 @@ var csp_vide = csp_code == "" ? 1 : 0;</jsScript_script></jsScript></jsScripts><
       </field>
       <field>
         <name>Salair_Moyen</name>
-        <type>String</type>
+        <type>Number</type>
         <length>-1</length>
         <precision>-1</precision>
         <trim_type>none</trim_type>
@@ -315,4 +315,129 @@ var ok_ref = (evaluable_ref == 1 &amp;&amp; csp_ref != null &amp;&amp; String(cs
     </partitioning>
     <attributes />
   </transform>
-  <transform><name>Totaux referentiel</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group /><fields><field><aggregate>nb_ok</aggregate><subject>ok_ref</subject><type>SUM</type><valuefield /></field><field><aggregate>nb_total</aggregate><subject>evaluable_ref</subject><type>SUM</type><valuefield /></field></fields><attributes /><GUI><xloc>928</xloc><yloc>96</yloc></GUI></transform><transform><name>Mesure referentiel</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>axe</name><nullif>coherence</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>attribut</name><nullif>CSP</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>metrique</name><nullif>coherence_referentiel</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>niveau</name><nullif>attribut</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>1120</xloc><yloc>96</yloc></GUI></transform><transform><name>Colonnes referentiel</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>axe</name><rename /><length>-2</length><precision>-2</precision></field><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>attribut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>metrique</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_ok</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_total</name><rename /><length>-2</length><precision>-2</precision></field><field><name>niveau</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>1312</xloc><yloc>96</yloc></GUI></transform><transform_error_handling /><attributes /></pipeline>
+  <transform><name>Totaux referentiel</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group /><fields><field><aggregate>nb_ok</aggregate><subject>ok_ref</subject><type>SUM</type><valuefield /></field><field><aggregate>nb_total</aggregate><subject>evaluable_ref</subject><type>SUM</type><valuefield /></field></fields><attributes /><GUI><xloc>928</xloc><yloc>96</yloc></GUI></transform><transform><name>Mesure referentiel</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>axe</name><nullif>coherence</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>attribut</name><nullif>CSP</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>metrique</name><nullif>coherence_referentiel</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>niveau</name><nullif>attribut</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>1120</xloc><yloc>96</yloc></GUI></transform><transform><name>Colonnes referentiel</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>axe</name><rename /><length>-2</length><precision>-2</precision></field><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>attribut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>metrique</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_ok</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_total</name><rename /><length>-2</length><precision>-2</precision></field><field><name>niveau</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>1312</xloc><yloc>96</yloc></GUI></transform><transform_error_handling /><attributes /><transform>
+    <type>ExcelInput</type>
+    <name>S2_Consommation_Evry</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>Consommation_Evry</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields><field>
+        <name>ID_Adr</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field><field>
+        <name>N</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field><field>
+        <name>Nom_Rue</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field><field>
+        <name>Code_Postal</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field><field>
+        <name>NB_KW_Jour</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field></fields><strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>576</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform><transform><name>Cle adresse conso</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function norm(v) { if (v == null) return ""; return String(v).toLowerCase().replace(/[\u00e9\u00e8\u00ea\u00eb]/g, "e").replace(/[\u00e0\u00e2\u00e4]/g, "a").replace(/[\u00ee\u00ef]/g, "i").replace(/[\u00f4\u00f6]/g, "o").replace(/[\u00f9\u00fb\u00fc]/g, "u").replace(/\u00e7/g, "c").replace(/[\s\u00a0]+/g, " ").replace(/^ | $/g, ""); }
+var num = norm(N).replace(/\.0$/, "");
+var cle_conso = num + "|" + norm(Nom_Rue);</jsScript_script></jsScript></jsScripts><fields><field><name>cle_conso</name><rename>cle_conso</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>576</yloc></GUI></transform><transform><name>Cle adresse population</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function norm(v) { if (v == null) return ""; return String(v).toLowerCase().replace(/[\u00e9\u00e8\u00ea\u00eb]/g, "e").replace(/[\u00e0\u00e2\u00e4]/g, "a").replace(/[\u00ee\u00ef]/g, "i").replace(/[\u00f4\u00f6]/g, "o").replace(/[\u00f9\u00fb\u00fc]/g, "u").replace(/\u00e7/g, "c").replace(/[\s\u00a0]+/g, " ").replace(/^ | $/g, ""); }
+var adr = norm(Adresse);
+var m = adr.match(/(?:^|,) ?(\d+) ([^,]+)$/);
+var cle_pop = m ? m[1] + "|" + m[2] : "";
+var adr_vide = adr == "" ? 1 : 0;</jsScript_script></jsScript></jsScripts><fields><field><name>cle_pop</name><rename>cle_pop</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>adr_vide</name><rename>adr_vide</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>304</xloc><yloc>456</yloc></GUI></transform><transform><name>Adresse dans conso</name><type>StreamLookup</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><from>Cle adresse conso</from><input_sorted>N</input_sorted><preserve_memory>Y</preserve_memory><sorted_list>N</sorted_list><integer_pair>N</integer_pair><lookup><key><name>cle_pop</name><field>cle_conso</field></key><value><name>cle_conso</name><rename>adresse_trouvee</rename><default /><type>String</type></value></lookup><attributes /><GUI><xloc>512</xloc><yloc>456</yloc></GUI></transform><transform><name>Evaluer adresse</name><type>ScriptValueMod</type><description /><distribute>N</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>var evaluable_adr = adr_vide == 1 ? 0 : 1;
+var ok_adr = (evaluable_adr == 1 &amp;&amp; adresse_trouvee != null &amp;&amp; String(adresse_trouvee) != "") ? 1 : 0;</jsScript_script></jsScript></jsScripts><fields><field><name>evaluable_adr</name><rename>evaluable_adr</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>ok_adr</name><rename>ok_adr</rename><type>Integer</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel><attributes /><GUI><xloc>720</xloc><yloc>456</yloc></GUI></transform><transform><name>Totaux adresse</name><type>MemoryGroupBy</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><give_back_row>N</give_back_row><group /><fields><field><aggregate>nb_ok</aggregate><subject>ok_adr</subject><type>SUM</type><valuefield /></field><field><aggregate>nb_total</aggregate><subject>evaluable_adr</subject><type>SUM</type><valuefield /></field></fields><attributes /><GUI><xloc>928</xloc><yloc>456</yloc></GUI></transform><transform><name>Mesure adresse</name><type>Constant</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><currency /><decimal /><format /><group /><length>-1</length><name>axe</name><nullif>coherence</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>table</name><nullif>Population_Evry</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>attribut</name><nullif>Adresse</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>metrique</name><nullif>coherence_adresse</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field><field><currency /><decimal /><format /><group /><length>-1</length><name>niveau</name><nullif>attribut</nullif><precision>-1</precision><set_empty_string>N</set_empty_string><type>String</type></field></fields><attributes /><GUI><xloc>1120</xloc><yloc>456</yloc></GUI></transform><transform><name>Colonnes adresse</name><type>SelectValues</type><description /><distribute>Y</distribute><custom_distribution /><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><fields><field><name>axe</name><rename /><length>-2</length><precision>-2</precision></field><field><name>table</name><rename /><length>-2</length><precision>-2</precision></field><field><name>attribut</name><rename /><length>-2</length><precision>-2</precision></field><field><name>metrique</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_ok</name><rename /><length>-2</length><precision>-2</precision></field><field><name>nb_total</name><rename /><length>-2</length><precision>-2</precision></field><field><name>niveau</name><rename /><length>-2</length><precision>-2</precision></field><select_unspecified>N</select_unspecified></fields><attributes /><GUI><xloc>1312</xloc><yloc>456</yloc></GUI></transform></pipeline>
