@@ -163,6 +163,8 @@ var n_c = noter("N", texte(N).replace(/\.0$/, ""), entier(N));
 if (!/^[1-9][0-9]*$/.test(n_c)) verifier("N non conforme");
 var rue_c = noter("Nom_Rue", Nom_Rue, propre(Nom_Rue));
 if (rue_c == "") verifier("Nom_Rue absent");
+// Adresse lisible construite avec le numero et la rue nettoyes, sans supprimer le type de voie
+var adresse_amelioree = (n_c + " " + rue_c).replace(/^ | $/g, "");
 // cle de jointure avec IRIS : majuscules, sans accents, sans type de voie
 var rue_cle = cle(rue_c).toUpperCase().replace(/^(BOULEVARD|BD|PLACE|SQUARE|ALLEE|RUE|AVENUE|AV|IMPASSE|CHEMIN|PASSAGE|QUAI|COURS|ROUTE|VOIE) /, "");
 // Regle : la rue doit correspondre a un IRIS de S4 (liste des ID_Rue de Paris de la table IRIS, a tenir a jour si IRIS change)
@@ -189,7 +191,7 @@ var statut = a_verifier ? "A_VERIFIER" : (journal.length &gt; 0 ? "CORRIGE" : "I
 var detail = journal.join(" | ");
 // 1 = ligne sans anomalie bloquante, 0 = A_VERIFIER (sert aux taux : somme(conforme) / nb de lignes)
 var conforme = a_verifier ? 0 : 1;
-// Champs a garder dans "Colonnes ameliorees" : id_c, n_c, rue_c, rue_cle, rue_iris, cp_c, kw_c, statut, detail, kw_positif, conforme
+// Champs a garder dans "Colonnes ameliorees" : id_c, n_c, rue_c, adresse_amelioree, rue_cle, rue_iris, cp_c, kw_c, statut, detail, kw_positif, conforme
 </jsScript_script>
       </jsScript>
     </jsScripts>
@@ -282,6 +284,14 @@ var conforme = a_verifier ? 0 : 1;
         <precision>0</precision>
         <replace>N</replace>
       </field>
+      <field>
+        <name>adresse_amelioree</name>
+        <rename>adresse_amelioree</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
     </fields>
     <optimizationLevel>9</optimizationLevel>
     <languageVersion>ES6</languageVersion>
@@ -316,6 +326,12 @@ var conforme = a_verifier ? 0 : 1;
       <field>
         <name>rue_c</name>
         <rename>Nom_Rue</rename>
+        <length>-2</length>
+        <precision>-2</precision>
+      </field>
+      <field>
+        <name>adresse_amelioree</name>
+        <rename>Adresse_Amelioree</rename>
         <length>-2</length>
         <precision>-2</precision>
       </field>
@@ -444,6 +460,19 @@ var conforme = a_verifier ? 0 : 1;
       </field>
       <field>
         <name>Nom_Rue</name>
+        <type>String</type>
+        <format />
+        <length>-1</length>
+        <precision>-1</precision>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <roundingType>half_even</roundingType>
+      </field>
+      <field>
+        <name>Adresse_Amelioree</name>
         <type>String</type>
         <format />
         <length>-1</length>
