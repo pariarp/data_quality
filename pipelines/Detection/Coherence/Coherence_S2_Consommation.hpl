@@ -333,7 +333,7 @@
         <in_stream_name>Nom_Rue_norm</in_stream_name>
         <out_stream_name />
         <use_regex>Y</use_regex>
-        <replace_string>\b(rue|boulevard|place|square|allee|avenue)\b</replace_string>
+        <replace_string>^\s*(rue|r\.|boulevard|bd\.?|place|square|all[eé]e|avenue)(?=\s)</replace_string>
         <replace_by_string />
         <set_empty_string>N</set_empty_string>
         <replace_field_by_string />
@@ -501,6 +501,18 @@
     <type>ReplaceString</type>
     <name>Replace in string 2</name>
     <fields>
+      <field>
+        <in_stream_name>ID_Rue_norm</in_stream_name>
+        <out_stream_name />
+        <use_regex>Y</use_regex>
+        <replace_string>^\s*(rue|r\.|boulevard|bd\.?|place|square|all[eé]e|avenue)(?=\s)</replace_string>
+        <replace_by_string />
+        <set_empty_string>N</set_empty_string>
+        <replace_field_by_string />
+        <whole_word>N</whole_word>
+        <case_sensitive>N</case_sensitive>
+        <is_unicode>N</is_unicode>
+      </field>
       <field>
         <in_stream_name>ID_Rue_norm</in_stream_name>
         <out_stream_name />
@@ -708,7 +720,7 @@
         <in_stream_name>rue_cle</in_stream_name>
         <out_stream_name />
         <use_regex>Y</use_regex>
-        <replace_string>\b(rue|boulevard|place|square|allee|avenue)\b</replace_string>
+        <replace_string>^\s*(rue|r\.|boulevard|bd\.?|place|square|all[eé]e|avenue)(?=\s)</replace_string>
         <replace_by_string />
         <set_empty_string>N</set_empty_string>
         <replace_field_by_string />
@@ -1032,6 +1044,18 @@
     <type>ReplaceString</type>
     <name>Replace in string 5</name>
     <fields>
+      <field>
+        <in_stream_name>rue_cle</in_stream_name>
+        <out_stream_name />
+        <use_regex>Y</use_regex>
+        <replace_string>^\s*(rue|r\.|boulevard|bd\.?|place|square|all[eé]e|avenue)(?=\s)</replace_string>
+        <replace_by_string />
+        <set_empty_string>N</set_empty_string>
+        <replace_field_by_string />
+        <whole_word>N</whole_word>
+        <case_sensitive>N</case_sensitive>
+        <is_unicode>N</is_unicode>
+      </field>
       <field>
         <in_stream_name>rue_cle</in_stream_name>
         <out_stream_name />

@@ -1,0 +1,33 @@
+ID_Rue;ID_Ville;ID_IRIS;nb_occurrences;nb_supprimes;statut;detail
+ARTHUR GROUSSIER;Paris;Quartier Arthur Grous 3;1;0;INCHANGE;
+AVENUE DU LAC;Evry-Courcouronnes;Parc aux Lievres;1;0;INCHANGE;
+BEAUBOURG;Paris;Quartier Beaubourg 8;1;0;INCHANGE;
+BELGRAND;Paris;Quartier Belgrand 8;1;0;INCHANGE;
+BELHOMME;Paris;Quartier Belhomme 6;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+BLANCHE;Paris;Quartier Blanche 5;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+BOULEVARD AGUADO;Evry-Courcouronnes;Aguado;1;0;INCHANGE;
+BROCA;Paris;Quartier Broca 1;1;0;INCHANGE;
+CONVENTION;Paris;Quartier Convention 6;1;0;INCHANGE;
+COURCELLES;Paris;Quartier Courcelles 6;1;0;INCHANGE;
+DES CHAMPS ELYSEES;Evry-Courcouronnes;Champs Elysees;1;0;INCHANGE;
+GRENELLE;Paris;Quartier Grenelle 7;1;0;INCHANGE;
+GUTENBERG;Evry-Courcouronnes;Champs Elysees;1;0;INCHANGE;
+JACQUES PREVERT;Evry-Courcouronnes;Pyramides Centre;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+LA BRUYERE;Evry-Courcouronnes;Champtier du Coq;1;0;INCHANGE;
+LEPIC;Paris;Quartier Lepic 2;1;0;INCHANGE;
+MENILMONTANT;Paris;Quartier Menilmontant 1;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+MONTORGUEIL;Paris;Quartier Montorgueil 6;1;0;INCHANGE;
+MOUFFETARD;Paris;Quartier Mouffetard 6;1;0;INCHANGE;
+OBERKAMPF;Paris;Quartier Oberkampf 6;1;0;INCHANGE;
+ORDENER;Paris;Quartier Ordener 4;1;0;INCHANGE;
+PABLO NERUDA;Evry-Courcouronnes;Pyramides Centre;1;0;INCHANGE;
+PARMENTIER;Paris;Quartier Parmentier 3;1;0;INCHANGE;
+PLACE GEORGE WASHINGTON;Evry-Courcouronnes;Parc aux Lievres;1;0;INCHANGE;
+RIVOLI;Paris;Quartier Rivoli 2;1;0;INCHANGE;
+RUE DES PYRAMIDES;Evry-Courcouronnes;Pyramides Centre;1;0;INCHANGE;
+RUE DU CHAMPTIER;Evry-Courcouronnes;Champtier du Coq;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+RUE PABLO PICASSO;Evry-Courcouronnes;Aguado;1;0;INCHANGE;
+RUE VOLTAIRE;Evry-Courcouronnes;Pyramides Centre;1;0;INCHANGE;
+SAINT-DENIS;Paris;Quartier Saint-Denis 2;1;0;INCHANGE;
+TURBIGO;Paris;Quartier Turbigo 3;1;0;INCHANGE;
+VAUGIRARD;Paris;Quartier Vaugirard 3;1;0;INCHANGE;

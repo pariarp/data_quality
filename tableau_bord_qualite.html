@@ -120,6 +120,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
   </section>
   <aside class="panel filters" aria-label="Filtres">
     <h2>Filtres</h2>
+    <label>Jeu de données<select id="fJeu"></select></label>
     <label>Axe<select id="fAxe"></select></label>
     <label>Table<select id="fTable"></select></label>
     <label>Niveau<select id="fNiveau"></select></label>
@@ -182,7 +183,8 @@ function ingest(name,text){
     for(const r of data){
       const ok=num(getF(r,["nb_ok"])),tot=num(getF(r,["nb_total"]));
       let t=num(getF(r,["taux"])); if(isNaN(t)&&tot>0)t=ok/tot;
-      S.hist.push({date:isoKey(getF(r,["date_execution"])),serie:getF(r,["serie"]),axe:getF(r,["axe"]),table:getF(r,["table"]),
+      const jeu=getF(r,["jeu_de_donnees"])||"non_renseigne";
+      S.hist.push({jeu,date:isoKey(getF(r,["date_execution"])),serie:jeu+" | "+getF(r,["serie"]),axe:getF(r,["axe"]),table:getF(r,["table"]),
         attribut:getF(r,["attribut"]),metrique:getF(r,["metrique"]),ok,tot,taux:t,
         niveau:getF(r,["niveau_final"])||getF(r,["niveau"])||"attribut"});
     }
@@ -216,7 +218,7 @@ function latestPerSerie(rows){
 }
 
 /* ---------- Filtres ---------- */
-const F={axe:"",table:"",niveau:"",metrique:""};
+const F={jeu:"",axe:"",table:"",niveau:"",metrique:""};
 function fillSelect(id,key,values){
   const sel=document.getElementById(id), cur=F[key];
   const vs=[...new Set(values.filter(Boolean))].sort();
@@ -224,12 +226,13 @@ function fillSelect(id,key,values){
   if(cur&&!vs.includes(cur)){F[key]="";}
 }
 function filtered(){
-  return S.hist.filter(r=>(!F.axe||r.axe===F.axe)&&(!F.table||r.table===F.table)&&(!F.niveau||r.niveau===F.niveau)&&(!F.metrique||r.metrique===F.metrique));
+  return S.hist.filter(r=>(!F.jeu||r.jeu===F.jeu)&&(!F.axe||r.axe===F.axe)&&(!F.table||r.table===F.table)&&(!F.niveau||r.niveau===F.niveau)&&(!F.metrique||r.metrique===F.metrique));
 }
 let hidden=new Set();
 
 /* ---------- Rendu ---------- */
 function renderAll(){
+  fillSelect("fJeu","jeu",S.hist.map(r=>r.jeu));
   fillSelect("fAxe","axe",S.hist.map(r=>r.axe));
   fillSelect("fTable","table",S.hist.filter(r=>!F.axe||r.axe===F.axe).map(r=>r.table));
   fillSelect("fNiveau","niveau",S.hist.map(r=>r.niveau));
@@ -324,7 +327,7 @@ function renderView(){
   if(!S.hist.length){ v.innerHTML='<div class="empty">Chargez l\'historique pour voir les contrôles.</div>'; return; }
   const sd=seuil();
   if(tab==="A"){
-    const last=latestPerSerie(S.hist), map=new Map(last.map(r=>[r.serie,r])), pairs=[];
+    const last=latestPerSerie(S.hist.filter(r=>!F.jeu||r.jeu===F.jeu)), map=new Map(last.map(r=>[r.serie,r])), pairs=[];
     const norm=k=>k.replace(/_(unicite_)?ameliore/gi,"");
     for(const r of last){ if(/_ameliore/i.test(r.serie)){ const base=[...map.values()].find(x=>x.serie!==r.serie&&norm(r.serie)===norm(x.serie)&&!/_ameliore/i.test(x.serie)); if(base)pairs.push([base,r]); } }
     if(!pairs.length){ v.innerHTML='<div class="empty">Aucune paire avant/après trouvée. Une série améliorée se reconnaît à <code>_ameliore</code> (ou <code>_unicite_ameliore</code>) dans son nom de métrique ou de table, avec la même série non améliorée dans l\'historique.</div>'; return; }
@@ -377,7 +380,7 @@ function demo(){
     const tot=table.startsWith("Consommation")?13:24;
     dates.forEach((d,i)=>{
       const t=Math.min(1,a+(b-a)*(i/(dates.length-1))+(rnd()-.5)*.03), ok=Math.round(t*tot);
-      S.hist.push({date:d,serie:[axe,table,attr||"-",met].join(" | "),axe,table,attribut:attr,metrique:met,ok,tot,taux:ok/tot,niveau:niv});
+      S.hist.push({jeu:"exemple",date:d,serie:[axe,table,attr||"-",met].join(" | "),axe,table,attribut:attr,metrique:met,ok,tot,taux:ok/tot,niveau:niv});
     });
   }
   S.improved.push({name:"Consommation_Evry_ameliore.csv",rows:12,flagged:3,hasCol:true});
@@ -394,7 +397,7 @@ picker.onchange=()=>{loadFiles(picker.files);picker.value="";};
 drop.addEventListener("drop",ev=>loadFiles(ev.dataTransfer.files));
 document.getElementById("btnDemo").onclick=demo;
 document.getElementById("btnClear").onclick=()=>clearAll();
-[["fAxe","axe"],["fTable","table"],["fNiveau","niveau"],["fMetrique","metrique"]].forEach(([id,k])=>document.getElementById(id).addEventListener("change",e=>{F[k]=e.target.value;hidden=new Set();window._init=false;renderAll();}));
+[["fJeu","jeu"],["fAxe","axe"],["fTable","table"],["fNiveau","niveau"],["fMetrique","metrique"]].forEach(([id,k])=>document.getElementById(id).addEventListener("change",e=>{F[k]=e.target.value;hidden=new Set();window._init=false;renderAll();}));
 document.getElementById("fSeuil").addEventListener("input",()=>{renderTiles();renderChart();renderView();});
 document.getElementById("tabC").onclick=()=>{tab="C";renderView();};
 document.getElementById("tabA").onclick=()=>{tab="A";renderView();};

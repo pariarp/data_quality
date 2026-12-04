@@ -172,11 +172,65 @@
       <parallel>N</parallel>
       <attributes_hac />
     </action>
-  </actions>
+  <action>
+      <filename>${PROJECT_HOME}/pipelines/Detection/Coherence/Detection_Valeurs_Suspectes_Consommation.hpl</filename>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>N</clear_rows>
+      <clear_files>N</clear_files>
+      <create_parent_folder>N</create_parent_folder>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <logfile />
+      <logext />
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+      </parameters>
+      <run_configuration>local</run_configuration>
+      <name>Detection_Valeurs_Suspectes_Consommation</name>
+      <type>PIPELINE</type>
+      <attributes />
+      <xloc>656</xloc>
+      <yloc>176</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+    <action>
+      <filename>${PROJECT_HOME}/pipelines/Detection/Coherence/Coherence_Intertable_Echelle.hpl</filename>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>N</clear_rows>
+      <clear_files>N</clear_files>
+      <create_parent_folder>N</create_parent_folder>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <logfile />
+      <logext />
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+      </parameters>
+      <run_configuration>local</run_configuration>
+      <name>Coherence_Intertable_Echelle</name>
+      <type>PIPELINE</type>
+      <attributes />
+      <xloc>656</xloc>
+      <yloc>240</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+</actions>
   <hops>
     <hop>
       <from>Start</from>
-      <to>Coherence_S2_Consommation</to>
+      <to>Coherence_Intertable_Echelle</to>
       <evaluation>Y</evaluation>
       <unconditional>Y</unconditional>
       <enabled>Y</enabled>
@@ -211,12 +265,19 @@
     </hop>
     <hop>
       <from>Coherence_S1_Population</from>
+      <to>Detection_Valeurs_Suspectes_Consommation</to>
+      <evaluation>Y</evaluation>
+      <unconditional>N</unconditional>
+      <enabled>Y</enabled>
+    </hop>
+  <hop>
+      <from>Detection_Valeurs_Suspectes_Consommation</from>
       <to>Success</to>
       <evaluation>Y</evaluation>
       <unconditional>N</unconditional>
       <enabled>Y</enabled>
     </hop>
-  </hops>
+  <hop><from>Coherence_Intertable_Echelle</from><to>Coherence_S2_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
   <notepads />
   <attributes />
 </workflow>

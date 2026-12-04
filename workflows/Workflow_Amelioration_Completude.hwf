@@ -179,9 +179,37 @@
       <parallel>N</parallel>
       <attributes_hac />
     </action>
-  </actions>
+  <action>
+      <filename>${PROJECT_HOME}/pipelines/Amelioration/Completude/Controle_apres_Completude.hpl</filename>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>N</clear_rows>
+      <clear_files>N</clear_files>
+      <create_parent_folder>N</create_parent_folder>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <logfile />
+      <logext />
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <wait_timeout />
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+      </parameters>
+      <run_configuration>local</run_configuration>
+      <name>Controle_apres_Completude</name>
+      <type>PIPELINE</type>
+      <attributes />
+      <xloc>496</xloc>
+      <yloc>352</yloc>
+      <parallel>N</parallel>
+      <attributes_hac />
+    </action>
+    </actions>
   <hops>
-    <hop><from>Start</from><to>Ameliorer_Completude_S1_Consommation</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S1_Consommation</from><to>Ameliorer_Completude_S2_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S2_Consommation</from><to>Ameliorer_Completude_S1_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S1_Population</from><to>Ameliorer_Completude_S2_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S2_Population</from><to>Ameliorer_Completude_S3_CSP</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S3_CSP</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
+    <hop><from>Start</from><to>Ameliorer_Completude_S1_Consommation</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S1_Consommation</from><to>Ameliorer_Completude_S2_Consommation</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S2_Consommation</from><to>Ameliorer_Completude_S1_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S1_Population</from><to>Ameliorer_Completude_S2_Population</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S2_Population</from><to>Ameliorer_Completude_S3_CSP</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Ameliorer_Completude_S3_CSP</from><to>Controle_apres_Completude</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Controle_apres_Completude</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
   <notepads />
   <attributes />
 </workflow>

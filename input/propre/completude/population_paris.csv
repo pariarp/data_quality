@@ -1,0 +1,1938 @@
+ID_Personne;Nom;Prénom;Adresse;CSP;statut;detail
+1;Noel;Olivier;Paris, 9 rue Beaubourg;employé ;INCHANGE;
+2;Dumas;Inès;Paris, 116 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+3;Boyer;Yanis;Paris;Cadre;INCHANGE;
+4;DUVAL;Adam;Paris, 58 rue Ordener;Agriculteur;INCHANGE;
+5;Gaillard;Chloé;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+6;Leclercq;Yanis;Paris, 19 rue Grenelle bis;EMPLOYE;INCHANGE;
+7;Lucae;Antoine;Paris, 382 rue Inconnue;EMPLOYE;INCHANGE;
+8;Duval;Eva;43 rue V4Ugirard;EMPLOYE;INCHANGE;
+9;Joly;Ahmed;Paris, 849 rue Inconnue;Etudiant;INCHANGE;
+10;Meyer;Sarah;Paris, 488 rue Inconnue;?;INCHANGE;
+11;Henry;Enzo;Paris, 12 rue Montorgueil;ouvrier.;INCHANGE;
+12;Gautier;Inès;Paris, 148 rue Ordener;?;INCHANGE;
+13;Philippe;Emma;Paris, 141 rue Menilmontant;cadre;INCHANGE;
+14;Benoit;Jules;Paris, 116 rue Ordener;Agriculteur;INCHANGE;
+15;Fontaine;Rayan;PARIS, 12 RUE BEAUBOURG;ouvrier.;INCHANGE;
+16;Philippe;Romain;Paris, 352 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+17;Noel;Julie;PARIS, 29 RUE BLANCHE;Retraité;INCHANGE;
+18;Lambert;;Paris,78 rue Blanche;EMPLOYE;INCHANGE;
+19;Colin;Nathan;75010 Paris, 86 rue Ordener;Commerçant / Artisan;INCHANGE;
+20;Marchand;Hugo;Paris, 16 rue Belhomme bis;Professions intermédiaires;INCHANGE;
+21;Muller;Nathan;Paris, 29 rue Broca;employé ;INCHANGE;
+22;Gaillard;;Paris, 93 rue Belgrand;Ouvrier;INCHANGE;
+23;vincent;Rose;Paris, 329 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+24;Brun;Nathalie;Paris, 73 rue Lepic;cadres et professions intellectuelles supérieures;INCHANGE;
+25;Robert;Nathan;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+26;Giraru;Louise;Paris, 415 rue Inconnue;ouvrier.;INCHANGE;
+27;Andre;Romain;Paris, 42 rue Convention;cadre;INCHANGE;
+28;Meyer;Thomas;Paris, 140 rue Turbigo;Artisan / Commerçant;INCHANGE;
+29;Lambert;Manon;Paris, 96 rue Belhomme bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+30;Jean;Manon;Paris, 67 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+31;Durand;Olivier;Paris, 807 rue Inconnue;ouvrier.;INCHANGE;
+32;Chevalier;Nassim;PARIS, 112 RUE COURCELLES;Commerçant / Artisan;INCHANGE;
+33;Schmitt;Aicha;;Cadre;A_VERIFIER;Adresse absente, non reconstituable
+34;Roger;Samir;Paris, 122 rue Rivoli;Etudiant;INCHANGE;
+35;Barbier;;Paris, 51 rue Turbigo;?;INCHANGE;
+36;Giraud;Axel;Paris, 30 rue Parmentier;Cadre;INCHANGE;
+37;Perez;Nassim;Paris, 431 rue Inconnue;Artisan / Commerçant;INCHANGE;
+38;Perrin;;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+39;Simon;Maya;Paris, 111 rue Turbigo;Commerçant / Artisan;INCHANGE;
+40;Andro;Antoine;Paris, 78 rue Blanche;cadres et professions intellectuelles supérieures;INCHANGE;
+41;Roche;Sarah;Paris, 2 rue Arthur Groussier;Ouvrier;INCHANGE;
+42;Robert ;Inès;75010 Paris, 118 rue Rivoli;Commerçant / Artisan;INCHANGE;
+43;Gerard;Amélie;Paris, 35 rue Beaubourg;Professions intermédiaires;INCHANGE;
+44;Denis;Enzo;Paris;Employé;INCHANGE;
+45;Bourgeois;;Paris, 17 rue Rivoli;cadre;INCHANGE;
+46;Rey;Arthur;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+47;Robert;Camille;Paris, 819 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+48;Richard;Alice;Paris, 8 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+49;Durand;Lucas;Paris, 20 rue Mouffetard;Employé;INCHANGE;
+50;Boyer;Claire;Paris, 100 rue Belhomme bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+51;Roussel;Julien;Paris, 945 rue Inconnue;Cadre;INCHANGE;
+52;Roussel;Lola;Paris, 41 rue Montorgueil bis;Professions intermédiaires;INCHANGE;
+53;Durand;Claire;;Employé;A_VERIFIER;Adresse absente, non reconstituable
+54;David;;Paris, 80 rue Convention;Artisan / Commerçant;INCHANGE;
+55;Legrand;Ahmed;Paris;Employé;INCHANGE;
+56;Perez;Lola;Paris, 127 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+57;Muller;Thomas;Paris, 94 rue Menilmontant;Commerçant / Artisan;INCHANGE;
+58;Nicolas;Thomas;Paris, 44 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+59;Richard;Aicha;Paris, 823 rue Inconnue;Commerçant / Artisan;INCHANGE;
+60;Roussel;;Paris, 995 rue Inconnue;employé ;INCHANGE;
+61;Gauthier;Nadia;Paris, 110 rue Bl4Nche;Employé;INCHANGE;
+62;Garcia;Idir;Paris, 2 rue Belgrand;Cadre;INCHANGE;
+63;Perei;Adam;Paris, 889 rue Inconnue;Etudiant;INCHANGE;
+64;Meyer;;69 rue Belhomme;Cadre;INCHANGE;
+65;Dupuie;Ahmed;Paris, 577 rue Inconnue;Retraité;INCHANGE;
+66;Morel;Maya;115 rue Arthur Groussier;Cadre;INCHANGE;
+67;Philippe;Gabriel;Paris, 149 rue Montorgueil;Employé;INCHANGE;
+68;Brun;Nadia;Paris, 69 rue Mouffetard;Retraité;INCHANGE;
+69;Guerin;Karim;Paris, 29 rue Blanche;Retraité;INCHANGE;
+70;Aubert;Clara;Paris, 530 rue Inconnue;EMPLOYE;INCHANGE;
+71;Martin;Sophie;Paris, 326 rue Inconnue;Prof. interm.;INCHANGE;
+72;Morin;Thomas;Paris;employé ;INCHANGE;
+73;Perez;Laura;Paris, 68 rue Convention;Cadre;INCHANGE;
+74;Moreau;Chloé;Paris, 126 rue Broca;Artisan / Commerçant;INCHANGE;
+75;Rolland;Olivier;Paris, 34 rue Montorgueil;Retraité;INCHANGE;
+76;Faure;Sébastien;Paris, 678 rue Inconnue;Professions intermédiaires;INCHANGE;
+77;Moreau;Axel;Paris, 5 rue Lepic;cadres et professions intellectuelles supérieures;INCHANGE;
+78;Renard;Louis;Paris, 98 rue Saint-Denis;Etudiant;INCHANGE;
+79;Moreau;Julie;Paris, 80 rue Convention;Employé;INCHANGE;
+80;Lemoine;Lina;Paris, 79 rue Courcelles bis;Employé;INCHANGE;
+81;rey;Julien;Paris, 77 rue Menilmontant bis;ouvrier.;INCHANGE;
+82;dubois;Lena;Paris,16 rue Ordener;Agriculteur;INCHANGE;
+83;Aubert;Louis;Paris, 62 rue Vaugirard;Retraité;INCHANGE;
+84;BERNARD;Pierre;Paris, 37 rue Belgrand;Agriculteur;INCHANGE;
+85;Hubert;Maya;Paris, 16 rue Vaugirard;?;INCHANGE;
+86;Clement;Rayan;Paris, 16 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+87;Gaillard;Rayan;33 rue Beaubourg;Professions intermédiaires;INCHANGE;
+88;Lemoine;Lena;Paris, 15 rue Courcelles;employé ;INCHANGE;
+89;Colin;Inaya;Paris, 59 rue Ordener;Professions intermédiaires;INCHANGE;
+90;Perrin;Yanis;Paris, 567 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+91;Arnaud;Idir;Paris, 820 rue Inconnue;Ouvrier;INCHANGE;
+92;Lopea;;Paris, 38 rue Rivoli;Prof. interm.;INCHANGE;
+93;Durand ;Olivier;75010 Paris, 134 rue Mouffetard;Prof. interm.;INCHANGE;
+94;Lopez;Bilal;Paris, 582 rue Inconnue;Artisan / Commerçant;INCHANGE;
+95;Fernandez;Louis;Paris, 486 rue Inconnue;Retraité;INCHANGE;
+96;Nicolas;Thomas;Paris, 613 rue Inconnue;Cadre;INCHANGE;
+97;Francois;Camille;Paris,41 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+98;Lambert;Karim;Paris, 135 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+99;Picard;Zoé;Paris, 29 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100;Blanc;Louise;Paris, 52 rue Saint-Denis;Professions intermédiaires;INCHANGE;
+101;MARIE;Enzo;Paris, 128 rue Menilmontant;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+102;Robin;Enzo;;employé ;A_VERIFIER;Adresse absente, non reconstituable
+103;Dubois;Gabriel;Paris, 105 rue Parmentier;employé ;INCHANGE;
+104;Chevalier;Alice;Paris, 128 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+105;Lefevre;Sarah;;Employé;A_VERIFIER;Adresse absente, non reconstituable
+106;Giraud;;PARIS, 7 RUE ORDENER;Ouvrier;INCHANGE;
+107;Henre;Nathalie;Paris, 68 rue Convention;ouvrier.;INCHANGE;
+108;Girard;Pierre;Paris, 468 rue Inconnue;Employé;INCHANGE;
+109;Brun;Inaya;Paris, 43 rue Arthur Groussier bis;Professions intermédiaires;INCHANGE;
+110;Rolland;Léa;;cadres et professions intellectuelles supérieures;A_VERIFIER;Adresse absente, non reconstituable
+111;PEREZ;Lucas;133 rue Mouffetard;Ouvrier;INCHANGE;
+112;Gautier;Sofia;58 rue Montorgueil;Etudiant;INCHANGE;
+113;Sanchez;Lena;Paris, 85 rue Belhomme bis;cadres et professions intellectuelles supérieures;INCHANGE;
+114;Fontaine;Jade;Paris, 144 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+115;perrin;Arthur;Paris,60 rue Saint-Denis;Etudiant;INCHANGE;
+116;Roux;Nathalie;Paris,142 rue Belgrand;Commerçant / Artisan;INCHANGE;
+117;Gautier;Antoine;Paris, 75 rue Mouffetard bis;Prof. interm.;INCHANGE;
+118;Olivier;Rose;Paris, 68 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+119;Mercier;Zoé;98 rue Arthur Groussier;Etudiant;INCHANGE;
+120;Gautier;Marion;Paris, 8 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+121;Leroux;Marc;Paris, 302 rue Inconnue;employé ;INCHANGE;
+122;Roy;Sophie;Paris, 113 rue Mouffetard;Retraité;INCHANGE;
+123;Masson;Lena;Paris, 14 rue Grenelle;Retraité;INCHANGE;
+124;Dupuis;Thomas;Paris, 6 rue Rivoli bis;Prof. interm.;INCHANGE;
+125;Simon;Nassim;Paris, 530 rue Inconnue;cadre;INCHANGE;
+126;Richard;Léa;Paris, 35 rue Vaugirard;EMPLOYE;INCHANGE;
+127;Aubert;Sophie;Paris, 451 rue Inconnue;employé ;INCHANGE;
+128;Denis;Théo;Paris, 2 rue Montorgueil;Agriculteur;INCHANGE;
+129;Noel;Rose;Paris, 82 rue Saint-Denis;Cadre;INCHANGE;
+130;Garnier;Rayan;Paris, 84 rue Blanche;Prof. interm.;INCHANGE;
+131;Duval;Inaya;Paris, 85 rue Convention;Etudiant;INCHANGE;
+132;Faure;Jules;Paris, 118 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+133;Robere;Aicha;Paris, 87 rue Montorgueil;Ouvrier;INCHANGE;
+134;Roux;Idir;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+135;Dupono;Antoine;Paris, 17 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+136;Dubois;Rayan;Paris, 97 rue Belhomme bis;Etudiant;INCHANGE;
+137;Simon;Pierre;Paris, 69 rue Mouffetard;Employé;INCHANGE;
+138;Dupuis;Samir;Paris, 73 rue Turbigo;Retraité;INCHANGE;
+139;DENIS;Paul;109 rue Arthur Groussier;employé ;INCHANGE;
+140;CLEMENT;;Paris, 12 rue Belhomme;ouvrier.;INCHANGE;
+141;Roche;Lena;Paris, 713 rue Inconnue;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+142;Fernandez;Marc;Paris, 143 rue Menilmontant;Retraité;INCHANGE;
+143;BRUNET;Théo;PARIS, 122 RUE GRENELLE;employé ;INCHANGE;
+144;Guerio;Julien;2 rue Arthur Groussier;Employé;INCHANGE;
+145;RICHARD;Manon;Paris, 91 rue Oberkampf;Etudiant;INCHANGE;
+146;Caron;Rose;Paris, 139 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+147;Andre;Mehdi;75010 Paris, 94 rue Ordener;Artisan / Commerçant;INCHANGE;
+148;Francois ;Manon;Paris, 52 rue Oberkampf;cadre;INCHANGE;
+149;Martinez;;75010 Paris, 56 rue Parmentier;Ouvrier;INCHANGE;
+150;Barbier;Rayan;PARIS, 137 RUE MOUFFETARD;cadres et professions intellectuelles supérieures;INCHANGE;
+151;Girard;Arthur;Paris, 114 rue P4Rmentier;Employé;INCHANGE;
+152;Benoit;Léa;Paris, 127 rue Blanche;?;INCHANGE;
+153;Duval;Julien;Paris, 93 rue Mouffet4Rd;Ouvrier;INCHANGE;
+154;Faure;Anna;PARIS, 64 RUE TURBIGO;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+155;Gerard ;Théo;Paris, 118 rue Parmentier;Agriculteur;INCHANGE;
+156;Nicolas;Yasmine;Paris, 947 rue Inconnue;Professions intermédiaires;INCHANGE;
+157;Gaillard;Chloé;Paris, 913 rue Inconnue;EMPLOYE;INCHANGE;
+158;Vidal;Nadia;2 rue Vaugirard;Etudiant;INCHANGE;
+159;Arnaud;Ahmed;Paris, 458 rue Inconnue;Retraité;INCHANGE;
+160;Mercier;Yanis;Paris, 915 rue Inconnue;Etudiant;INCHANGE;
+161;Vidal;Laura;Paris,117 rue Arthur Groussier;Artisan / Commerçant;INCHANGE;
+162;Martin;Julie;Paris;Artisan / Commerçant;INCHANGE;
+163;Martin;Lena;Paris, 110 rue Vaugirard;employé ;INCHANGE;
+164;Marchand;Zoé;Paris, 117 rue Belhomme;Prof. interm.;INCHANGE;
+165;Girard;Léa;Paris,100 rue Belgrand;?;INCHANGE;
+166;Morin;Sarah;Paris, 47 rue Convention;cadres et professions intellectuelles supérieures;INCHANGE;
+167;MARTIN;;Paris, 580 rue Inconnue;Artisan / Commerçant;INCHANGE;
+168;Blana;Manon;Paris, 111 rue Ordener;Commerçant / Artisan;INCHANGE;
+169;Masson;Bilal;75010 Paris, 147 rue Belhomme;Ouvrier;INCHANGE;
+170;Gaillard;Rose;PARIS, 129 RUE BROCA;Etudiant;INCHANGE;
+171;Roger;Romain;Paris, 41 rue Montorgueil;Cadre;INCHANGE;
+172;Bourgeois;Axel;Paris, 840 rue Inconnue;Ouvrier;INCHANGE;
+173;Pierre;Samir;Paris, 37 rue Courcelles;Ouvrier;INCHANGE;
+174;Meyer;Jules;Paris, 128 rue Beaubourg;Employé;INCHANGE;
+175;legrand;Ahmed;Paris, 87 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+176;Michee;Nathalie;PARIS, 136 RUE GRENELLE;Artisan / Commerçant;INCHANGE;
+177;Bourgeois ;Isabelle;Paris, 680 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+178;Hubert ;Olivier;Paris, 83 rue Convention;cadre;INCHANGE;
+179;Lucas;Enzo;Paris, 15 rue Courcelles;Agriculteur;INCHANGE;
+180;Dumont;;Paris, 36 rue Courcelles;Retraité;INCHANGE;
+181;Blanc;Antoine;Paris, 113 rue Arthur Groussier;Cadre;INCHANGE;
+182;Philippe;Nathalie;Paris, 37 rue Rivoli bis;?;INCHANGE;
+183;Francois;Sophie;Paris;Ouvrier;INCHANGE;
+184;Michel;Marc;Paris, 127 rue Ordener;ouvrier.;INCHANGE;
+185;Vincent;Karim;Paris, 61 rue Arthur Groussier;EMPLOYE;INCHANGE;
+186;Petit;Sarah;Paris, 14 rue Menilmontant;Retraité;INCHANGE;
+187;Schmitt;Chloé;Paris, 973 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+188;PERRIN;Mehdi;Paris, 17 rue Lepic;Commerçant / Artisan;INCHANGE;
+189;Fournier;Marc;Paris, 34 rue Montorgueil;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+190;Roussel;;Paris, 117 rue Courcelles;Ouvrier;INCHANGE;
+191;Fabre;Laura;;Prof. interm.;A_VERIFIER;Adresse absente, non reconstituable
+192;Olivier;;PARIS, 92 RUE ORDENER;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+193;Lucas;Yanis;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+194;Mathieu;Idir;Paris, 125 rue Turbigo;employé ;INCHANGE;
+195;Lopez;Nassim;Paris, 309 rue Inconnue;Agriculteur;INCHANGE;
+196;martinez;Antoine;;Retraité;A_VERIFIER;Adresse absente, non reconstituable
+197;Huberi;Marc;Paris, 117 rue Ordener;Artisan / Commerçant;INCHANGE;
+198;Vincent ;Nathalie;Paris, 780 rue Inconnue;ouvrier.;INCHANGE;
+199;Lefebvre;Lina;Paris, 135 rue Beaubourg;employé ;INCHANGE;
+200;Rey;Théo;PARIS, 112 RUE MENILMONTANT;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+201;Lefebvre;Amélie;;Prof. interm.;A_VERIFIER;Adresse absente, non reconstituable
+202;Girard;Paul;Paris, 74 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+203;Clemena;Nassim;Paris, 107 rue Beaubourg;EMPLOYE;INCHANGE;
+204;Vincent;Laura;Paris, 104 rue Rivoli;Prof. interm.;INCHANGE;
+205;Bonnet;;Paris, 67 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+206;Moreau;Lucas;Paris, 6 rue Turbigo;Retraité;INCHANGE;
+207;Picard;Amélie;Paris, 39 rue Arthur Groussier;Employé;INCHANGE;
+208;Garcia;;Paris, 96 rue Belgr4Nd;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+209;Fernandez ;Clara;Paris, 689 rue Inconnue;Employé;INCHANGE;
+210;Olivier;Alice;Paris, 115 rue Parmentier;Prof. interm.;INCHANGE;
+211;Joly;Axel;61 rue Blanche;EMPLOYE;INCHANGE;
+212;Dubois;Karim;PARIS, 128 RUE BEAUBOURG;?;INCHANGE;
+213;Gauthier;Marion;Paris, 122 rue Ordener;Artisan / Commerçant;INCHANGE;
+214;Leroy ;Gabriel;Paris, 25 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+215;Hubert;Romain;Paris, 31 rue Ordener;ouvrier.;INCHANGE;
+216;Colin;Hugo;1 rue Rivoli;Employé;INCHANGE;
+217;Roussel;;Paris, 123 rue Saint-Denis;Retraité;INCHANGE;
+218;Meunier;Camille;Paris,30 rue Lepic;ouvrier.;INCHANGE;
+219;Pierre;Amélie;Paris, 36 rue Vaugirard;?;INCHANGE;
+220;Rolland;Axel;Paris, 720 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+221;Vidal;;Paris, 480 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+222;Hubert;Louise;Paris, 805 rue Inconnue;Professions intermédiaires;INCHANGE;
+223;Nguyen;Gabriel;Paris, 98 rue Broca;Retraité;INCHANGE;
+224;Benoit;Yasmine;Paris, 60 rue Grenelle;ouvrier.;INCHANGE;
+225;Mathieu;Louis;Paris, 79 rue Ordener;?;INCHANGE;
+226;Picard;Gabriel;75010 Paris, 119 rue Broca;Prof. interm.;INCHANGE;
+227;PETIT;Louis;Paris;Prof. interm.;INCHANGE;
+228;Dumay;Idir;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+229;Noel;;Paris, 51 rue Turbigo;Retraité;INCHANGE;
+230;Gaillard;Enzo;Paris, 27 rue Arthur Groussier;cadre;INCHANGE;
+231;Giraud;Sophie;Paris, 26 rue Montorgueil;?;INCHANGE;
+232;Gauthier;Julie;Paris, 988 rue Inconnue;Agriculteur;INCHANGE;
+233;Caron;Idir;Paris, 81 rue Belhomme;employé ;INCHANGE;
+234;Gerard;Ahmed;;cadres et professions intellectuelles supérieures;A_VERIFIER;Adresse absente, non reconstituable
+235;Durand;Karim;Paris, 610 rue Inconnue;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+236;Fernandez;Antoine;Paris, 681 rue Inconnue;ouvrier.;INCHANGE;
+237;Brun;Mehdi;PARIS, 96 RUE LEPIC;Agriculteur;INCHANGE;
+238;Morin;Nadia;Paris, 71 rue Lepic;Prof. interm.;INCHANGE;
+239;PERRIN;Marc;Paris, 305 rue Inconnue;Artisan / Commerçant;INCHANGE;
+240;Vincent;Ahmed;Paris, 29 rue Arthur Groussier;Agriculteur;INCHANGE;
+241;Caron;Alice;Paris, 150 rue Mouffetard;Etudiant;INCHANGE;
+242;Clement;;PARIS, 121 RUE GRENELLE;Etudiant;INCHANGE;
+243;Dumas;Hugo;Paris, 58 rue Turbigo bis;Etudiant;INCHANGE;
+244;Dumone;Mehdi;Paris, 148 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+245;Garcia;Hugo;Paris, 128 rue Montorgueil bis;Artisan / Commerçant;INCHANGE;
+246;Lefevre;Isabelle;Paris, 113 rue Oberkampf;ouvrier.;INCHANGE;
+247;Garnier;Zoé;PARIS, 111 RUE GRENELLE;Retraité;INCHANGE;
+248;Gauthier;Théo;Paris, 22 rue Belgrand;cadres et professions intellectuelles supérieures;INCHANGE;
+249;Jean;Lucas;Paris, 399 rue Inconnue;Artisan / Commerçant;INCHANGE;
+250;Lefebvre;Idir;Paris, 10 rue Turbigo;Commerçant / Artisan;INCHANGE;
+251;Lefevre;Hugo;Paris, 505 rue Inconnue;Employé;INCHANGE;
+252;Marchand;Lucas;Paris, 116 rue Mouffetard;employé ;INCHANGE;
+253;Robin;Olivier;75010 Paris, 18 rue Courcelles;Agriculteur;INCHANGE;
+254;Fournier;Lena;Paris, 74 rue Menilmontant;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+255;Martinez;Gabriel;Paris, 106 rue Grenelle;Professions intermédiaires;INCHANGE;
+256;Gauthier;Inès;Paris;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+257;JEAN;Adam;75010 Paris, 95 rue Lepic;?;INCHANGE;
+258;Fontaine;Sofia;Paris, 65 rue Belgrand;Employé;INCHANGE;
+259;lefebvre;Léa;Paris, 38 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+260;Bourgeois;Paul;Paris, 60 rue Grenelle;Agriculteur;INCHANGE;
+261;Morel;;14 rue Saint-Denis;EMPLOYE;INCHANGE;
+262;Joly;Chloé;;ouvrier.;A_VERIFIER;Adresse absente, non reconstituable
+263;Arnaud;Axel;Paris, 68 rue Ordener;Professions intermédiaires;INCHANGE;
+264;Garnier;Mehdi;Paris, 62 rue Ordener;ouvrier.;INCHANGE;
+265;Jole;Nassim;Paris, 65 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+266;Marie;Nathalie;Paris, 135 rue Parmentier;Ouvrier;INCHANGE;
+267;Giraud;Lola;Paris, 129 rue Belhomme;Agriculteur;INCHANGE;
+268;Martin;Maya;Paris, 60 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+269;Chevalier;Mehdi;Paris, 541 rue Inconnue;Professions intermédiaires;INCHANGE;
+270;Fernandei;Lola;Paris, 354 rue Inconnue;Artisan / Commerçant;INCHANGE;
+271;Mercier;Paul;Paris, 61 rue Grenelle;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+272;Gaillard ;Louis;Paris, 131 rue Saint-Denis;employé ;INCHANGE;
+273;Lopez;Enzo;Paris, 22 rue Belgrand;Cadre;INCHANGE;
+274;Muller;;Paris, 118 rue Lepic bis;Professions intermédiaires;INCHANGE;
+275;Bourgeois;Manon;Paris, 2 rue Belgrand;Ouvrier;INCHANGE;
+276;Rolland;Eva;;Ouvrier;A_VERIFIER;Adresse absente, non reconstituable
+277;Dufour;;Paris;Etudiant;INCHANGE;
+278;Martinez;;Paris, 363 rue Inconnue;Employé;INCHANGE;
+279;Rolland;Rose;Paris, 38 rue Oberkampf;Agriculteur;INCHANGE;
+280;Perrin;Nathalie;Paris, 602 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+281;Garcia;Bilal;Paris, 964 rue Inconnue;Cadre;INCHANGE;
+282;Sanchez;Olivier;Paris, 129 rue Saint-Denis;EMPLOYE;INCHANGE;
+283;Meunier;Nadia;Paris, 65 rue Montorgueil;cadres et professions intellectuelles supérieures;INCHANGE;
+284;PEREZ;Lena;Paris, 15 rue Turbigo;employé ;INCHANGE;
+285;Francois;Julien;Paris, 144 rue Ordener;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+286;Mercier;Léa;Paris, 489 rue Inconnue;ouvrier.;INCHANGE;
+287;DUMAS;Alice;Paris, 69 rue Lepic;Cadre;INCHANGE;
+288;Roy;Julie;Paris;employé ;INCHANGE;
+289;Bernard;Arthur;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+290;masson;Clara;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+291;Fontaine ;Emma;Paris, 18 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+292;Muller;Marc;PARIS, 62 RUE SAINT-DENIS;Agriculteur;INCHANGE;
+293;Schmitt;Laura;Paris, 123 rue Saint-Denis;Etudiant;INCHANGE;
+294;Dumas;Lina;;Commerçant / Artisan;A_VERIFIER;Adresse absente, non reconstituable
+295;Andre;Gabriel;Paris, 328 rue Inconnue;Cadre;INCHANGE;
+296;Leclerc;Yanis;Paris, 580 rue Inconnue;Professions intermédiaires;INCHANGE;
+297;Hubert;Nadia;Paris, 4 rue Belhomme;Professions intermédiaires;INCHANGE;
+298;Fontaine;Lina;Paris, 958 rue Inconnue;Commerçant / Artisan;INCHANGE;
+299;Meunier;Romain;Paris;Cadre;INCHANGE;
+300;Lefevre;;Paris, 131 rue Convention;Employé;INCHANGE;
+301;Roussel;Olivier;Paris, 108 rue Rivoli;Professions intermédiaires;INCHANGE;
+302;Lemaire;Louise;PARIS, 82 RUE BELGRAND;Prof. interm.;INCHANGE;
+303;Renaud;Marc;Paris, 568 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+304;Colin ;Théo;Paris, 91 rue Lepic;Employé;INCHANGE;
+305;renaud;Pierre;Paris,27 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+306;Garnier;Axel;Paris, 773 rue Inconnue;EMPLOYE;INCHANGE;
+307;Schmitt;;Paris, 92 rue Mouffetard;cadre;INCHANGE;
+308;Philippe;Louise;Paris, 80 rue Arthur Groussier;Retraité;INCHANGE;
+309;Lemaire;;Paris, 94 rue Ordener;Professions intermédiaires;INCHANGE;
+310;Roussel;Inès;75010 Paris, 114 rue Rivoli;Commerçant / Artisan;INCHANGE;
+311;ROUSSEL;Sarah;52 rue Ordener;Employé;INCHANGE;
+312;Morin;Nathan;Paris, 116 rue Menilmontant;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+313;Bonnet;Paul;Paris, 569 rue Inconnue;Employé;INCHANGE;
+314;Aubert;Hugo;Paris;Retraité;INCHANGE;
+315;Robin;;Paris, 2 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+316;Petit;Lena;Paris, 22 rue Beaubourg;employé ;INCHANGE;
+317;Pierre;;Paris, 139 rue Grenelle;Commerçant / Artisan;INCHANGE;
+318;Durand;Rayan;Paris, 107 rue Montorgueil;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+319;Olivier;Alice;Paris, 132 rue Parmentier;Commerçant / Artisan;INCHANGE;
+320;Martin;Pierre;Paris, 67 rue Belhomme;cadre;INCHANGE;
+321;Roche;Nadia;Paris, 47 rue Convention;Cadre;INCHANGE;
+322;Blanc;Yasmine;Paris, 858 rue Inconnue;Etudiant;INCHANGE;
+323;blanchard;Nadia;Paris, 139 rue Broca bis;?;INCHANGE;
+324;DUMAS;Thomas;Paris, 70 rue Oberkampf;employé ;INCHANGE;
+325;Blanc;Antoine;;Cadre;A_VERIFIER;Adresse absente, non reconstituable
+326;Olivier;Isabelle;75010 Paris, 108 rue Parmentier;Retraité;INCHANGE;
+327;Martinez;Nathalie;Paris, 80 rue Saint-Denis;?;INCHANGE;
+328;Girard;Manon;Paris, 123 rue Lepic;Ouvrier;INCHANGE;
+329;Renard;Sébastien;Paris, 25 rue Oberkampf;Professions intermédiaires;INCHANGE;
+330;Olivier;Jules;Paris, 448 rue Inconnue;Commerçant / Artisan;INCHANGE;
+331;Rey;Karim;Paris, 60 rue Belhomme;Employé;INCHANGE;
+332;Lemoine;Jules;Paris, 47 rue Menilmontant;Artisan / Commerçant;INCHANGE;
+333;Renard;Aicha;Paris, 140 rue Belhomme;Cadre;INCHANGE;
+334;Philippe;;;Ouvrier;A_VERIFIER;Adresse absente, non reconstituable
+335;simon;;Paris, 142 rue Ordener;Ouvrier;INCHANGE;
+336;Girard;Camille;Paris, 120 rue Lepic;Employé;INCHANGE;
+337;Legrand;;Paris, 914 rue Inconnue;Agriculteur;INCHANGE;
+338;Robert;Sarah;1 rue Belgrand;Prof. interm.;INCHANGE;
+339;Dubois;Romain;Paris,68 rue Grenelle;employé ;INCHANGE;
+340;Renaud;Isabelle;Paris, 96 rue Belhomme;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+341;Perez;Arthur;Paris, 505 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+342;Picard;Gabriel;Paris, 15 rue Arthur Groussier;EMPLOYE;INCHANGE;
+343;Marie;Eva;Paris, 709 rue Inconnue;Agriculteur;INCHANGE;
+344;Martin;Eva;Paris, 338 rue Inconnue;Professions intermédiaires;INCHANGE;
+345;Arnaud;Mehdi;Paris;cadre;INCHANGE;
+346;Fontaine;Pierre;Paris, 16 rue Belhomme;Cadre;INCHANGE;
+347;Chevalier;Lola;Paris;Artisan / Commerçant;INCHANGE;
+348;Lucas;;54 rue Parmentier;Cadre;INCHANGE;
+349;Laurent;Karim;Paris, 69 rue Convention;?;INCHANGE;
+350;Nicolas;Thomas;Paris,108 rue Parmentier;Professions intermédiaires;INCHANGE;
+351;Guerin;Karim;Paris, 96 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+352;Petit;Karim;Paris, 150 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+353;Duval;Clara;Paris, 116 rue Menilmontant;Artisan / Commerçant;INCHANGE;
+354;Garcia;Eva;Paris, 914 rue Inconnue;cadre;INCHANGE;
+355;Guerin;Lena;Paris, 59 rue Lepic;Retraité;INCHANGE;
+356;Robert;Ahmed;Paris, 433 rue Inconnue;Employé;INCHANGE;
+357;Philippe;Maya;Paris, 593 rue Inconnue;Cadre;INCHANGE;
+358;Bernard;Alice;Paris, 51 rue Saint-Denis;Employé;INCHANGE;
+359;Roussel;Marc;Paris, 95 rue Lepic;Etudiant;INCHANGE;
+360;duval;Rayan;Paris, 115 rue Arthur Groussier;employé ;INCHANGE;
+361;Renari;Eva;Paris, 40 rue Arthur Groussier;Cadre;INCHANGE;
+362;Garnier;Karim;75010 Paris, 134 rue Mouffetard;Cadre;INCHANGE;
+363;Dumont;Louis;Paris;Retraité;INCHANGE;
+364;Boyer;Inès;Paris, 32 rue Broca;Ouvrier;INCHANGE;
+365;Perez;Sébastien;75010 Paris, 48 rue Oberkampf;Employé;INCHANGE;
+366;Brunet;Anna;Paris, 119 rue Broca bis;Etudiant;INCHANGE;
+367;Brun;Marc;Paris, 79 rue Beaubourg;ouvrier.;INCHANGE;
+368;Francois;Marion;Paris, 407 rue Inconnue;EMPLOYE;INCHANGE;
+369;Marie;;Paris, 493 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+370;Pierre;Paul;Paris, 21 rue Arthur Groussier;Artisan / Commerçant;INCHANGE;
+371;Martinez;Manon;Paris, 584 rue Inconnue;?;INCHANGE;
+372;Garcia;Lucas;Paris, 529 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+373;Picard;Camille;Paris, 13 rue Blanche;Commerçant / Artisan;INCHANGE;
+374;Philippe;;Paris, 43 rue Arthur Groussier;Prof. interm.;INCHANGE;
+375;Renard;Lina;PARIS, 131 RUE SAINT-DENIS;Ouvrier;INCHANGE;
+376;Martinez;Gabriel;75010 Paris, 109 rue Turbigo;Etudiant;INCHANGE;
+377;Leroy;Rose;Paris, 17 rue Mouffetard;Commerçant / Artisan;INCHANGE;
+378;Duval;Yasmine;Paris, 103 rue Menilmontant bis;Professions intermédiaires;INCHANGE;
+379;Lacroix;Jules;Paris, 821 rue Inconnue;Commerçant / Artisan;INCHANGE;
+380;Renaud;Manon;Paris, 401 rue Inconnue;?;INCHANGE;
+381;Barbier;Manon;Paris, 4 rue Oberk4Mpf;ouvrier.;INCHANGE;
+382;Dupont;Paul;Paris, 601 rue Inconnue;Artisan / Commerçant;INCHANGE;
+383;Meyer;Paul;Paris, 623 rue Inconnue;Prof. interm.;INCHANGE;
+384;Caron;Antoine;Paris, 136 rue Lepic;Retraité;INCHANGE;
+385;Rolland;Isabelle;31 rue Ordener;employé ;INCHANGE;
+386;Masson;Eva;Paris, 939 rue Inconnue;Cadre;INCHANGE;
+387;Morel;Paul;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+388;Giraud;Lina;Paris, 124 rue Oberkampf;EMPLOYE;INCHANGE;
+389;Nguyen;Rayan;Paris, 808 rue Inconnue;Retraité;INCHANGE;
+390;Marie;Anna;Paris, 546 rue Inconnue;Artisan / Commerçant;INCHANGE;
+391;jean;Inès;Paris;Employé;INCHANGE;
+392;Garcia;Yanis;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+393;Nguyen;Chloé;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+394;Martinez;Théo;75010 Paris, 121 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+395;Guerin;Emma;Paris, 815 rue Inconnue;Professions intermédiaires;INCHANGE;
+396;Schmitt;Aicha;75010 Paris, 16 rue Rivoli;Prof. interm.;INCHANGE;
+397;Brunet;Sarah;Paris, 148 rue Convention;Artisan / Commerçant;INCHANGE;
+398;Perrin;Nathan;Paris, 141 rue Saint-Denis;Ouvrier;INCHANGE;
+399;PHILIPPE;;Paris, 138 rue Courcelles;Agriculteur;INCHANGE;
+400;Garnier;Axel;Paris, 918 rue Inconnue;Cadre;INCHANGE;
+401;Dubois;Inaya;Paris, 739 rue Inconnue;Employé;INCHANGE;
+402;Picard;Jade;Paris, 127 rue Broca;?;INCHANGE;
+403;Lacroix;Léa;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+404;Renard;Hugo;51 rue Montorgueil;Cadre;INCHANGE;
+405;Martinez ;Lola;Paris, 345 rue Inconnue;?;INCHANGE;
+406;Blanc;;Paris, 96 rue Menilmontant;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+407;Richard;Rayan;Paris, 132 rue Montorgueil;Ouvrier;INCHANGE;
+408;Girard;Amélie;Paris, 627 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+409;Richard;Sarah;Paris, 80 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+410;andre;Claire;Paris, 60 rue Blanche;employé ;INCHANGE;
+411;Colin;Bilal;Paris, 567 rue Inconnue;Commerçant / Artisan;INCHANGE;
+412;Clement;Camille;Paris, 98 rue Beaubourg;cadres et professions intellectuelles supérieures;INCHANGE;
+413;Chevalier;Pierre;Paris, 53 rue Courcelles;Ouvrier;INCHANGE;
+414;Legrand;Thomas;Paris,60 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+415;Clement;Amélie;Paris, 97 rue Grenelle;Retraité;INCHANGE;
+416;Oliviea;Alice;29 rue Arthur Groussier;Retraité;INCHANGE;
+417;lemaire;Julie;Paris, 45 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+418;Renard;Karim;Paris, 101 rue Blanche;Retraité;INCHANGE;
+419;Robert;Lena;Paris,56 rue Saint-Denis;Etudiant;INCHANGE;
+420;Arnaud;Gabriel;Paris;Artisan / Commerçant;INCHANGE;
+421;Dumas;Louise;Paris, 946 rue Inconnue;EMPLOYE;INCHANGE;
+422;Leroy;Adam;Paris;Cadre;INCHANGE;
+423;lopez;Sophie;Paris, 711 rue Inconnue;cadre;INCHANGE;
+424;Andre ;Pierre;98 rue Beaubourg;Ouvrier;INCHANGE;
+425;Lefebvre;Nathan;Paris, 92 rue Mouffetard;Retraité;INCHANGE;
+426;FONTAINE;Marion;Paris, 132 rue Ordener bis;Artisan / Commerçant;INCHANGE;
+427;Vincent;Sébastien;Paris, 119 rue Ordener;Employé;INCHANGE;
+428;Masson;;Paris, 108 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+429;Renaud;Laura;PARIS, 73 RUE BELGRAND;ouvrier.;INCHANGE;
+430;Guerin;Sébastien;Paris, 584 rue Inconnue;employé ;INCHANGE;
+431;Lambert;;Paris, 22 rue Turbigo;Professions intermédiaires;INCHANGE;
+432;Leclercq;Léa;Paris, 36 rue Broca;Employé;INCHANGE;
+433;Picard;Idir;Paris, 74 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+434;Lemairu;;Paris,61 rue Rivoli;Prof. interm.;INCHANGE;
+435;Mercier;Marc;Paris, 104 rue Belgrand;Prof. interm.;INCHANGE;
+436;pierre;Gabriel;Paris;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+437;Guerin;Inaya;Paris, 636 rue Inconnue;employé ;INCHANGE;
+438;Colin;;Paris, 114 rue Courcelles;ouvrier.;INCHANGE;
+439;Chevalier;Yanis;Paris, 89 rue Menilmontant;Ouvrier;INCHANGE;
+440;Garcia;Nathalie;Paris, 85 rue Oberkampf;Retraité;INCHANGE;
+441;Hubert;;Paris;EMPLOYE;INCHANGE;
+442;Mathieu;;Paris, 317 rue Inconnue;Ouvrier;INCHANGE;
+443;Blanc;;Paris, 40 rue Convention;Artisan / Commerçant;INCHANGE;
+444;Giraud;Sofia;Paris, 117 rue Belgrand;employé ;INCHANGE;
+445;Morin;Enzo;Paris, 117 rue Arthur Groussier;Agriculteur;INCHANGE;
+446;Bourgeois;;Paris, 14 rue Beaubourg;Professions intermédiaires;INCHANGE;
+447;Gauthier;Laura;Paris, 114 rue Menilmontant;EMPLOYE;INCHANGE;
+448;Chevalier;Pierre;Paris, 605 rue Inconnue;Prof. interm.;INCHANGE;
+449;Martin;Clara;Paris,134 rue Beaubourg;cadre;INCHANGE;
+450;Perrin ;Louise;Paris, 12 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+451;Vidal ;Camille;Paris, 47 rue Convention;?;INCHANGE;
+452;dufour;Julien;Paris, 71 rue Montorgueil bis;Ouvrier;INCHANGE;
+453;Rey;Nathalie;Paris, 817 rue Inconnue;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+454;Dufour;Bilal;75010 Paris, 68 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+455;Noel;Pierre;Paris, 17 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+456;Morin;Louis;Paris, 73 rue Mouffetard;ouvrier.;INCHANGE;
+457;Meunier;;5 rue Courcelles;ouvrier.;INCHANGE;
+458;Perrin;Julie;Paris, 998 rue Inconnue;Employé;INCHANGE;
+459;Gerard;Lena;Paris, 118 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+460;Garcia;Julien;Paris,48 rue Lepic;cadres et professions intellectuelles supérieures;INCHANGE;
+461;Leclercq;Lucas;Paris, 643 rue Inconnue;Cadre;INCHANGE;
+462;Roger ;Lina;PARIS, 42 RUE BEAUBOURG;cadres et professions intellectuelles supérieures;INCHANGE;
+463;RENARD;Marion;Paris, 603 rue Inconnue;Artisan / Commerçant;INCHANGE;
+464;gauthier;Jade;Paris, 1 rue Belhomme;cadres et professions intellectuelles supérieures;INCHANGE;
+465;Lefevre;Rose;Paris, 684 rue Inconnue;Artisan / Commerçant;INCHANGE;
+466;Lucas;Maya;Paris, 9 rue Arthur Groussier;employé ;INCHANGE;
+467;MARIE;Samir;Paris, 384 rue Inconnue;Employé;INCHANGE;
+468;Fontaine;Nadia;Paris;Etudiant;INCHANGE;
+469;Hubert;Théo;Paris, 2 rue Belgrand bis;Artisan / Commerçant;INCHANGE;
+470;Rey;Julie;Paris, 135 rue Beaubourg;Agriculteur;INCHANGE;
+471;Lopez;Rose;Paris, 68 rue Vaugirard;Artisan / Commerçant;INCHANGE;
+472;Mercier;Isabelle;Paris, 745 rue Inconnue;Agriculteur;INCHANGE;
+473;Lefevre;Rayan;75010 Paris, 42 rue Blanche;Cadre;INCHANGE;
+474;Dufour;Nathalie;Paris, 103 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+475;Lefevre;Marc;PARIS, 35 RUE GRENELLE;Etudiant;INCHANGE;
+476;barbier;Lola;Paris, 501 rue Inconnue;Agriculteur;INCHANGE;
+477;Dupont;Axel;115 rue Grenelle;Professions intermédiaires;INCHANGE;
+478;Lefevre;Inès;Paris, 41 rue Menilmontant;Commerçant / Artisan;INCHANGE;
+479;Robin;Rose;Paris, 864 rue Inconnue;employé ;INCHANGE;
+480;Barbier;Mehdi;Paris, 550 rue Inconnue;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+481;Dufour;Louise;;cadre;A_VERIFIER;Adresse absente, non reconstituable
+482;Dupuis;Claire;PARIS, 45 RUE CONVENTION;Commerçant / Artisan;INCHANGE;
+483;Hubert;Inaya;Paris, 312 rue Inconnue;Artisan / Commerçant;INCHANGE;
+484;Lucas;Olivier;Paris, 956 rue Inconnue;EMPLOYE;INCHANGE;
+485;rousseau;Enzo;Paris, 54 rue Parmentier bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+486;Vincent;Marion;PARIS, 118 RUE TURBIGO;Ouvrier;INCHANGE;
+487;Blanchard;Marion;Paris, 664 rue Inconnue;Retraité;INCHANGE;
+488;Blanc;Jade;Paris, 4 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+489;Dupont;Samir;Paris, 988 rue Inconnue;Employé;INCHANGE;
+490;Lambert;Eva;Paris, 493 rue Inconnue;employé ;INCHANGE;
+491;Rey;;37 rue Belhomme;Professions intermédiaires;INCHANGE;
+492;Gerard;;Paris;Etudiant;INCHANGE;
+493;FERNANDEZ;Idir;Paris, 5 rue Arthur Groussier;Ouvrier;INCHANGE;
+494;Francois ;Clara;Paris, 1 rue Belhomme;Cadre;INCHANGE;
+495;Pierre;Inaya;Paris, 49 rue Mouffetard;Ouvrier;INCHANGE;
+496;Gaillard;Lina;Paris, 85 rue Convention;Professions intermédiaires;INCHANGE;
+497;Dupont;Idir;Paris, 21 rue Turbigo;Agriculteur;INCHANGE;
+498;Duval;Adam;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+499;Mercier;Karim;Paris, 838 rue Inconnue;Agriculteur;INCHANGE;
+500;Dupont;Axel;Paris, 721 rue Inconnue;employé ;INCHANGE;
+501;Roux;Inès;PARIS, 71 RUE BROCA;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+502;Noel;Emma;Paris, 601 rue Inconnue;Prof. interm.;INCHANGE;
+503;Nicolas;;Paris, 12 rue Beaubourg;cadre;INCHANGE;
+504;Bourgeois;Théo;Paris, 17 rue Vaugirard;EMPLOYE;INCHANGE;
+505;Chevalier ;Sébastien;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+506;Petit;Julie;Paris, 553 rue Inconnue;cadre;INCHANGE;
+507;Henry;Romain;PARIS, 84 RUE MOUFFETARD;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+508;Caron;;Paris, 74 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+509;Andre;Adam;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+510;Perrin;Isabelle;Paris, 45 rue Convention;Commerçant / Artisan;INCHANGE;
+511;Picard;;Paris, 22 rue Belgrand;Etudiant;INCHANGE;
+512;Blanchard;Rose;Paris, 651 rue Inconnue;Retraité;INCHANGE;
+513;Clement;Lina;Paris, 673 rue Inconnue;Prof. interm.;INCHANGE;
+514;Denis;Marion;Paris, 713 rue Inconnue;Professions intermédiaires;INCHANGE;
+515;Petit;Idir;Paris, 27 rue Turbigo;employé ;INCHANGE;
+516;Renaud;Julien;Paris, 761 rue Inconnue;employé ;INCHANGE;
+517;Bertrand;Enzo;Paris, 480 rue Inconnue;Professions intermédiaires;INCHANGE;
+518;Durand;Lola;60 rue Lepic;Commerçant / Artisan;INCHANGE;
+519;Bernard;Paul;Paris, 55 rue Vaugirard;ouvrier.;INCHANGE;
+520;Aubert;;Paris, 460 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+521;Roy;Louis;Paris, 145 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+522;Mathieu;Julien;Paris, 27 rue Oberk4Mpf;Ouvrier;INCHANGE;
+523;simon;Enzo;Paris, 529 rue Inconnue;cadre;INCHANGE;
+524;Guerin;Maya;Paris, 496 rue Inconnue;Commerçant / Artisan;INCHANGE;
+525;Rey;Inès;Paris, 89 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+526;Meyer ;;Paris, 28 rue Blanche;Agriculteur;INCHANGE;
+527;Lemoine;;Paris, 141 rue Convention;Ouvrier;INCHANGE;
+528;Olivier;;Paris, 651 rue Inconnue;employé ;INCHANGE;
+529;lefevre;Nathalie;Paris, 145 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+530;DURAND;Romain;Paris, 52 rue Arthur Groussier;Cadre;INCHANGE;
+531;Leclerc;Zoé;Paris, 150 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+532;Gaillard;Pierre;;Prof. interm.;A_VERIFIER;Adresse absente, non reconstituable
+533;Garcia;Amélie;41 rue Montorgueil;Ouvrier;INCHANGE;
+534;Thomas;Nathan;Paris, 61 rue Rivoli;Etudiant;INCHANGE;
+535;Bertrand;;;?;A_VERIFIER;Adresse absente, non reconstituable
+536;Blanchard;Marc;Paris, 35 rue Montorgueil;Employé;INCHANGE;
+537;Martinez;Louis;135 rue Montorgueil;Etudiant;INCHANGE;
+538;Dumas;Yasmine;;Ouvrier;A_VERIFIER;Adresse absente, non reconstituable
+539;Marie;Sofia;Paris, 80 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+540;LEMOINE;Jade;Paris, 660 rue Inconnue;Ouvrier;INCHANGE;
+541;Nicolas;Lucas;Paris, 68 rue Grenelle;Cadre;INCHANGE;
+542;Dumont;Hugo;Paris, 701 rue Inconnue;Ouvrier;INCHANGE;
+543;Roche;Amélie;Paris, 109 rue Lepic;Ouvrier;INCHANGE;
+544;Lemaire;Idir;Paris,51 rue Turbigo;Agriculteur;INCHANGE;
+545;Henry;Jules;135 rue Montorgueil;employé ;INCHANGE;
+546;Gauthier;Yasmine;PARIS, 81 RUE MOUFFETARD;ouvrier.;INCHANGE;
+547;Leroy;Hugo;Paris, 46 rue Lepic;Artisan / Commerçant;INCHANGE;
+548;Simon;;PARIS, 54 RUE PARMENTIER;?;INCHANGE;
+549;Hubert;;;cadre;A_VERIFIER;Adresse absente, non reconstituable
+550;Fontaine;Arthur;Paris, 80 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+551;pierre;Isabelle;Paris, 28 rue Rivoli;?;INCHANGE;
+552;Lacroix;Théo;Paris, 39 rue Arthur Groussier;Prof. interm.;INCHANGE;
+553;Dumas;Yasmine;Paris, 25 rue Lepic;Etudiant;INCHANGE;
+554;Blanchard;;75010 Paris, 50 rue Courcelles;Retraité;INCHANGE;
+555;Bonney;Louise;Paris;Retraité;INCHANGE;
+556;Lefevre ;Lola;Paris;Ouvrier;INCHANGE;
+557;Perrin;Chloé;Paris, 26 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+558;Caron ;Yasmine;Paris, 55 rue Saint-Denis;Professions intermédiaires;INCHANGE;
+559;Leroux;Louis;109 rue Montorgueil;Professions intermédiaires;INCHANGE;
+560;Fontaine;Adam;118 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+561;Lucas;Louis;Paris,14 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+562;Leclercq;Axel;Paris, 134 rue Mouffetard;employé ;INCHANGE;
+563;Boyer;Nassim;75010 Paris, 147 rue Turbigo;ouvrier.;INCHANGE;
+564;Lucas;Léa;Paris, 77 rue Menilmontant;?;INCHANGE;
+565;Dufour;;Paris, 45 rue Convention;cadre;INCHANGE;
+566;bertrand;Adam;Paris, 118 rue Rivoli;Prof. interm.;INCHANGE;
+567;Caron;Julie;Paris, 60 rue Blanche;Professions intermédiaires;INCHANGE;
+568;Girard;Antoine;75010 Paris, 32 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+569;Rolland;;Paris;Professions intermédiaires;INCHANGE;
+570;GAILLARD;Inaya;Paris, 41 rue Parmentier;cadre;INCHANGE;
+571;Leroy;Lena;Paris, 3 rue Lepic;Employé;INCHANGE;
+572;Noel;;Paris, 469 rue Inconnue;Etudiant;INCHANGE;
+573;Fabre;Théo;Paris, 497 rue Inconnue;Prof. interm.;INCHANGE;
+574;Martinez;Axel;Paris, 96 rue Menilmontant bis;Agriculteur;INCHANGE;
+575;Dupuis;Enzo;Paris, 49 rue Blanche;Artisan / Commerçant;INCHANGE;
+576;Philippe;Alice;Paris, 112 rue Montorgueil;Professions intermédiaires;INCHANGE;
+577;Francois;Sarah;Paris, 111 rue Oberkampf;Prof. interm.;INCHANGE;
+578;Mercier;Sarah;Paris, 88 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+579;Francois;Thomas;Paris, 15 rue Oberkampf;Retraité;INCHANGE;
+580;BLANCHARD;Olivier;Paris, 113 rue Belhomme;Prof. interm.;INCHANGE;
+581;Olivier;;PARIS, 97 RUE BELHOMME;?;INCHANGE;
+582;Renard;Karim;Paris, 87 rue Menilmontant;Retraité;INCHANGE;
+583;lemoine;Lena;Paris, 27 rue Vaugirard;Cadre;INCHANGE;
+584;Lopez;Nathan;Paris, 522 rue Inconnue;EMPLOYE;INCHANGE;
+585;Andre;Alice;Paris, 79 rue Courcelles;ouvrier.;INCHANGE;
+586;Benoit;Romain;Paris, 76 rue Montorgueil bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+587;Philippe;Mehdi;Paris,15 rue Parmentier;Prof. interm.;INCHANGE;
+588;leroy;Adam;Paris, 98 rue Arthur Groussier;cadres et professions intellectuelles supérieures;INCHANGE;
+589;Gautier;Adam;Paris, 129 rue Rivoli;Ouvrier;INCHANGE;
+590;Meyer;;Paris, 65 rue Beaubourg;Agriculteur;INCHANGE;
+591;Roger;Sarah;Paris, 147 rue Belhomme;?;INCHANGE;
+592;Hubert;Lola;Paris, 136 rue Convention;Professions intermédiaires;INCHANGE;
+593;Henry;Alice;Paris, 5 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+594;blanc;Idir;Paris, 117 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+595;MOREAU;Lena;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+596;Lacroix;Camille;Paris, 952 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+597;Aubert;Idir;Paris, 98 rue Lepic;Prof. interm.;INCHANGE;
+598;Giraro;Marion;PARIS, 91 RUE OBERKAMPF;?;INCHANGE;
+599;Nguyen;Adam;Paris, 22 rue Grenelle;cadres et professions intellectuelles supérieures;INCHANGE;
+600;Brunet;Ahmed;PARIS, 83 RUE COURCELLES;cadre;INCHANGE;
+601;Aubert;Camille;Paris, 116 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+602;bonnet;Maya;Paris, 434 rue Inconnue;Prof. interm.;INCHANGE;
+603;Durand;Pierre;Paris, 699 rue Inconnue;Prof. interm.;INCHANGE;
+604;Henry;Sébastien;Paris, 106 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+605;Martinez;Julien;Paris, 85 rue Rivoli;Commerçant / Artisan;INCHANGE;
+606;Dumont;Isabelle;Paris, 121 rue Rivoli bis;Prof. interm.;INCHANGE;
+607;Mathieu;Marion;52 rue Parmentier;Agriculteur;INCHANGE;
+608;Fournier;;Paris,144 rue Beaubourg;?;INCHANGE;
+609;Bonnet;;Paris, 150 rue Vaugirard bis;ouvrier.;INCHANGE;
+610;Thomas;;Paris, 36 rue Rivoli;Agriculteur;INCHANGE;
+611;Barbier;;Paris, 150 rue Menilmontant;EMPLOYE;INCHANGE;
+612;LECLERC;Laura;Paris, 31 rue Oberkampf;Professions intermédiaires;INCHANGE;
+613;NICOLAS;;Paris, 70 rue Oberkampf;employé ;INCHANGE;
+614;Brun;;Paris, 13 rue Ordener bis;EMPLOYE;INCHANGE;
+615;Legrand;Inès;9 rue Beaubourg;cadres et professions intellectuelles supérieures;INCHANGE;
+616;Nguyen;Mehdi;Paris, 129 rue Rivoli;Ouvrier;INCHANGE;
+617;Blanc;Marion;Paris, 147 rue Convention;Employé;INCHANGE;
+618;Clement;Emma;75010 Paris, 112 rue Menilmontant;Etudiant;INCHANGE;
+619;Lambert;;Paris, 888 rue Inconnue;employé ;INCHANGE;
+620;marie;Théo;Paris, 150 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+621;David;Nathan;PARIS, 73 RUE RIVOLI;cadres et professions intellectuelles supérieures;INCHANGE;
+622;Rolland;Lola;Paris, 78 rue Blanche;Agriculteur;INCHANGE;
+623;Masson;;Paris, 91 rue Rivoli;Professions intermédiaires;INCHANGE;
+624;Dupont;;Paris, 942 rue Inconnue;Ouvrier;INCHANGE;
+625;Meyer;Sofia;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+626;Robin;Samir;Paris, 595 rue Inconnue;Commerçant / Artisan;INCHANGE;
+627;Roche;Axel;Paris, 101 rue Saint-Denis;employé ;INCHANGE;
+628;Mercier;Eva;47 rue Rivoli;employé ;INCHANGE;
+629;Martin;Marion;Paris,135 rue Menilmontant;Ouvrier;INCHANGE;
+630;RENARD;Louise;Paris, 13 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+631;Lefevre;Antoine;Paris, 10 rue Courcelles;Employé;INCHANGE;
+632;Martin;Yanis;Paris, 45 rue Mouffetard;Retraité;INCHANGE;
+633;Francois;Yasmine;Paris, 93 rue Beaubourg;Etudiant;INCHANGE;
+634;Muller;;Paris, 31 rue Ordener;Ouvrier;INCHANGE;
+635;Caron;Zoé;Paris,42 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+636;Giraud;;Paris, 143 rue Ordener;Professions intermédiaires;INCHANGE;
+637;Colin;Louise;Paris, 17 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+638;Nicolas;Lucas;Paris, 104 rue Blanche;Etudiant;INCHANGE;
+639;Bertrand;;Paris, 978 rue Inconnue;cadre;INCHANGE;
+640;Durand ;Nathan;Paris, 82 rue Broca;Agriculteur;INCHANGE;
+641;Masson;Sébastien;Paris,118 rue Rivoli;Retraité;INCHANGE;
+642;David;Maya;PARIS, 144 RUE CONVENTION;Commerçant / Artisan;INCHANGE;
+643;Gautier;;Paris, 92 rue Ordener;Etudiant;INCHANGE;
+644;dupuis;Enzo;;Retraité;A_VERIFIER;Adresse absente, non reconstituable
+645;Thomas;Lena;Paris, 431 rue Inconnue;Cadre;INCHANGE;
+646;Martinez;Rayan;;Cadre;A_VERIFIER;Adresse absente, non reconstituable
+647;Lacroia;Théo;Paris, 143 rue Ordener;Retraité;INCHANGE;
+648;Lopez;Inaya;75010 Paris, 60 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+649;Morel;Axel;Paris, 788 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+650;Simou;Manon;Paris, 20 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+651;Chevalier;Jade;Paris, 893 rue Inconnue;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+652;Martin;Nathan;Paris, 599 rue Inconnue;Etudiant;INCHANGE;
+653;Dufour;Rose;Paris, 61 rue Rivoli;Agriculteur;INCHANGE;
+654;Pierre;Yanis;Paris, 105 rue Courcelles;Etudiant;INCHANGE;
+655;Pierre;Nathan;Paris, 142 rue Arthur Groussier;EMPLOYE;INCHANGE;
+656;Meunier;Marion;Paris, 96 rue Belhomme;employé ;INCHANGE;
+657;Roger;Nadia;Paris, 535 rue Inconnue;cadre;INCHANGE;
+658;Hubert;Laura;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+659;Meyer;Olivier;Paris, 93 rue Mouffet4Rd;Agriculteur;INCHANGE;
+660;Morel;Maya;Paris, 102 rue Broca;Ouvrier;INCHANGE;
+661;Dubois;Gabriel;Paris, 82 rue Belgrand;Prof. interm.;INCHANGE;
+662;Picard;Antoine;Paris, 942 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+663;Rey;Pierre;Paris,73 rue Lepic;Agriculteur;INCHANGE;
+664;aubert;Nadia;Paris, 54 rue Vaugirard;cadres et professions intellectuelles supérieures;INCHANGE;
+665;Duval;Thomas;36 rue Saint-Denis;Artisan / Commerçant;INCHANGE;
+666;Caron;Inès;Paris, 692 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+667;Nicolas;Lola;Paris, 52 rue Arthur Groussier;Professions intermédiaires;INCHANGE;
+668;Roussel;Clara;Paris, 104 rue Ordener;ouvrier.;INCHANGE;
+669;Gauthier;Hugo;Paris,125 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+670;Faure;Mehdi;Paris, 137 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+671;Brunet;;Paris, 109 rue Arthur Groussier bis;Commerçant / Artisan;INCHANGE;
+672;Robin;Nassim;PARIS, 73 RUE SAINT-DENIS;Etudiant;INCHANGE;
+673;Richard ;Alice;Paris;EMPLOYE;INCHANGE;
+674;Renaud;Maya;Paris, 95 rue Menilmontant;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+675;VINCENT;Mehdi;Paris, 108 rue Mouffetard;Commerçant / Artisan;INCHANGE;
+676;Rey;Lucas;75010 Paris, 82 rue Belgrand;Agriculteur;INCHANGE;
+677;Andre;Louis;Paris, 144 rue Mouffetard bis;Agriculteur;INCHANGE;
+678;Mercier;Jules;Paris, 94 rue Ordener;ouvrier.;INCHANGE;
+679;Mercier ;Rose;Paris, 15 rue Parmentier;Professions intermédiaires;INCHANGE;
+680;Dumont;Julien;Paris, 69 rue Lepic bis;Agriculteur;INCHANGE;
+681;Nicolas;Inaya;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+682;Roche;Antoine;Paris, 676 rue Inconnue;employé ;INCHANGE;
+683;Sanchez;Zoé;Paris, 884 rue Inconnue;Artisan / Commerçant;INCHANGE;
+684;Olivier;Arthur;Paris, 563 rue Inconnue;Professions intermédiaires;INCHANGE;
+685;Lopez;Antoine;Paris, 534 rue Inconnue;Ouvrier;INCHANGE;
+686;Hubert;Nathalie;Paris, 74 rue Grenelle bis;Etudiant;INCHANGE;
+687;Renard;Emma;60 rue Beaubourg;employé ;INCHANGE;
+688;Bernard;Sofia;Paris, 9 rue Arthur Groussier;Professions intermédiaires;INCHANGE;
+689;Roussel;Hugo;136 rue Grenelle;Commerçant / Artisan;INCHANGE;
+690;Duval;Antoine;Paris, 95 rue Rivoli;Employé;INCHANGE;
+691;GIRARD;Mehdi;Paris, 860 rue Inconnue;Artisan / Commerçant;INCHANGE;
+692;Hubert;Lucas;Paris, 26 rue Blanche;Ouvrier;INCHANGE;
+693;Pierre;Sébastien;Paris;ouvrier.;INCHANGE;
+694;Meunier;Marc;Paris, 33 rue Oberkampf;Prof. interm.;INCHANGE;
+695;Fernandez;Alice;Paris, 901 rue Inconnue;Retraité;INCHANGE;
+696;Gerard;Eva;Paris, 129 rue Mouffetard;Employé;INCHANGE;
+697;Faure ;;Paris,117 rue Lepic;Ouvrier;INCHANGE;
+698;JEAN;Aicha;;cadres et professions intellectuelles supérieures;A_VERIFIER;Adresse absente, non reconstituable
+699;Lefebvre;Hugo;Paris, 73 rue Blanche;Prof. interm.;INCHANGE;
+700;Meyer;Laura;;ouvrier.;A_VERIFIER;Adresse absente, non reconstituable
+701;Leclerc;Léa;Paris, 124 rue Vaugirard;Artisan / Commerçant;INCHANGE;
+702;Dubois;Ahmed;Paris, 394 rue Inconnue;Artisan / Commerçant;INCHANGE;
+703;Martin;;Paris, 132 rue Mouffetard;Ouvrier;INCHANGE;
+704;Perez;Laura;Paris, 985 rue Inconnue;EMPLOYE;INCHANGE;
+705;Denis;Jules;Paris, 48 rue Vaugirard;Employé;INCHANGE;
+706;Oliviea;Julie;Paris, 931 rue Inconnue;employé ;INCHANGE;
+707;Moreau;Julien;Paris, 55 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+708;Bonnet;Sébastien;Paris, 27 rue Oberk4Mpf;Professions intermédiaires;INCHANGE;
+709;Morel;Julie;Paris, 447 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+710;Lucas;Idir;Paris;Artisan / Commerçant;INCHANGE;
+711;Gautieo;Pierre;Paris, 85 rue Rivoli;Ouvrier;INCHANGE;
+712;Meunier;Clara;Paris, 1 rue Belgrand;employé ;INCHANGE;
+713;Lemoina;;Paris, 44 rue Vaugirard;Etudiant;INCHANGE;
+714;Blanc;Nathalie;Paris, 121 rue Broca;Etudiant;INCHANGE;
+715;Bourgeois;Bilal;Paris, 43 rue Ordener bis;EMPLOYE;INCHANGE;
+716;Marchand;Nassim;Paris, 109 rue Lepic;employé ;INCHANGE;
+717;Lerouo;;Paris, 34 rue Montorgueil;Prof. interm.;INCHANGE;
+718;duval;Jade;Paris,73 rue Saint-Denis;Cadre;INCHANGE;
+719;legrand;Sophie;Paris, 94 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+720;Moreau;Clara;Paris, 50 rue Courcelles;cadres et professions intellectuelles supérieures;INCHANGE;
+721;Brun;Thomas;Paris,143 rue Ordener;employé ;INCHANGE;
+722;Martinez;Julien;Paris, 980 rue Inconnue;Agriculteur;INCHANGE;
+723;Thomas;Julien;Paris, 34 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+724;Roux;;PARIS, 74 RUE MENILMONTANT;cadres et professions intellectuelles supérieures;INCHANGE;
+725;Girard;Nathalie;Paris, 594 rue Inconnue;Etudiant;INCHANGE;
+726;Joly;Alice;Paris, 117 rue Lepic;employé ;INCHANGE;
+727;Colin;Pierre;Paris, 148 rue Convention bis;Professions intermédiaires;INCHANGE;
+728;Bonnet;;Paris, 462 rue Inconnue;employé ;INCHANGE;
+729;Clement;Yasmine;Paris, 485 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+730;Martin;Lucas;Paris, 150 rue Arthur Groussier;Etudiant;INCHANGE;
+731;Rolland;Alice;Paris, 116 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+732;Noel;Sarah;Paris, 120 rue Arthur Groussier;Retraité;INCHANGE;
+733;Guerin;Inès;Paris, 92 rue Arthur Groussier;?;INCHANGE;
+734;picard;Axel;Paris, 75 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+735;Garcia;Axel;Paris, 32 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+736;Boyer;;Paris, 82 rue Mouffetard;cadre;INCHANGE;
+737;Lucas;Isabelle;Paris, 19 rue Grenelle;employé ;INCHANGE;
+738;Garnier;Anna;Paris, 34 rue Grenelle bis;EMPLOYE;INCHANGE;
+739;Blanchard;Axel;PARIS, 17 RUE TURBIGO;Ouvrier;INCHANGE;
+740;Gaillard;Camille;Paris, 112 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+741;PERRIN;Rayan;75010 Paris, 50 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+742;Vincent;Idir;Paris, 141 rue Convention;employé ;INCHANGE;
+743;Lacroix;Rose;Paris, 27 rue Arthur Groussier;EMPLOYE;INCHANGE;
+744;Hubert;Gabriel;Paris, 96 rue Beaubourg bis;Etudiant;INCHANGE;
+745;simon;Inès;Paris, 35 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+746;Henry;Jules;Paris, 24 rue Belgrand;cadres et professions intellectuelles supérieures;INCHANGE;
+747;David;Clara;Paris, 74 rue Mouffetard;Ouvrier;INCHANGE;
+748;Perez;Emma;Paris, 106 rue Oberk4Mpf;employé ;INCHANGE;
+749;Dumont;Karim;Paris, 112 rue Montorgueil;Etudiant;INCHANGE;
+750;Benoit;Emma;Paris, 31 rue Ordener;Retraité;INCHANGE;
+751;Gauthier;;Paris;Ouvrier;INCHANGE;
+752;Rolland ;Anna;62 rue Saint-Denis;Ouvrier;INCHANGE;
+753;Dumas;Claire;Paris, 73 rue Vaugirard;cadre;INCHANGE;
+754;Perez;;Paris, 19 rue Mouffetard;ouvrier.;INCHANGE;
+755;Vidal ;Enzo;75010 Paris, 40 rue Oberkampf;?;INCHANGE;
+756;Lefebvre ;Camille;101 rue Convention;Retraité;INCHANGE;
+757;Masson;Sarah;Paris, 12 rue Belhomme bis;EMPLOYE;INCHANGE;
+758;Roy;Lola;Paris, 932 rue Inconnue;Prof. interm.;INCHANGE;
+759;DENIS;Sébastien;Paris, 110 rue Menilmontant;Retraité;INCHANGE;
+760;Olivier;;Paris, 19 rue Mouffetard;Etudiant;INCHANGE;
+761;Barbiee;Isabelle;Paris, 839 rue Inconnue;EMPLOYE;INCHANGE;
+762;Guerin;Lena;PARIS, 128 RUE MENILMONTANT;cadres et professions intellectuelles supérieures;INCHANGE;
+763;HENRY;Yanis;75010 Paris, 133 rue Montorgueil;employé ;INCHANGE;
+764;Morin;Eva;Paris, 122 rue Saint-Denis;Retraité;INCHANGE;
+765;Perez;Mehdi;Paris, 318 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+766;Masson;Jade;Paris, 126 rue Grenelle;cadre;INCHANGE;
+767;Roy;Aicha;Paris, 70 rue Montorgueil;?;INCHANGE;
+768;Dufour;Olivier;Paris, 142 rue Ordener;Etudiant;INCHANGE;
+769;Masson;Clara;65 rue Courcelles;Professions intermédiaires;INCHANGE;
+770;Dumas;Théo;Paris, 34 rue Blanche;cadres et professions intellectuelles supérieures;INCHANGE;
+771;Lemoine;Léa;Paris, 351 rue Inconnue;Professions intermédiaires;INCHANGE;
+772;Giraud;Pierre;75010 Paris, 15 rue Mouffetard;cadres et professions intellectuelles supérieures;INCHANGE;
+773;Gauthier;Paul;Paris, 95 rue Lepic;Retraité;INCHANGE;
+774;Gautier;Sarah;Paris, 64 rue Turbigo;EMPLOYE;INCHANGE;
+775;Simon ;Yanis;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+776;Fournier;Gabriel;Paris, 645 rue Inconnue;Professions intermédiaires;INCHANGE;
+777;Bernard;Marc;Paris, 135 rue Oberkampf;Etudiant;INCHANGE;
+778;Nguyen;Inaya;Paris, 745 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+779;Rolland;Samir;Paris, 138 rue Courcelles;Ouvrier;INCHANGE;
+780;Rousseau;Isabelle;Paris, 987 rue Inconnue;employé ;INCHANGE;
+781;Henry;Antoine;9 rue Lepic;Artisan / Commerçant;INCHANGE;
+782;Vincent;Hugo;Paris, 949 rue Inconnue;Employé;INCHANGE;
+783;Fernandez;;Paris, 100 rue Belgrand;Commerçant / Artisan;INCHANGE;
+784;Lucas;Isabelle;60 rue Saint-Denis;Ouvrier;INCHANGE;
+785;Vincent;Marc;PARIS, 82 RUE CONVENTION;Agriculteur;INCHANGE;
+786;Picard;Yanis;Paris, 125 rue Turbigo;employé ;INCHANGE;
+787;Leclercq;Sofia;Paris, 76 rue Convention;cadre;INCHANGE;
+788;Arnaud ;Yasmine;Paris;Cadre;INCHANGE;
+789;Garnier;Chloé;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+790;Perrin;Yasmine;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+791;Masson;Jade;Paris, 2 rue Rivoli;?;INCHANGE;
+792;Robio;Louis;Paris, 46 rue Ordener;Employé;INCHANGE;
+793;Geraro;Jules;Paris, 590 rue Inconnue;Employé;INCHANGE;
+794;Leclercq;;Paris, 110 rue Lepic bis;Employé;INCHANGE;
+795;Gauthier;Chloé;75010 Paris, 102 rue Ordener;cadres et professions intellectuelles supérieures;INCHANGE;
+796;PICARD;Marion;;?;A_VERIFIER;Adresse absente, non reconstituable
+797;Masson;Yanis;Paris, 104 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+798;Lucas;Isabelle;Paris, 131 rue Courcelles bis;Agriculteur;INCHANGE;
+799;Dufour;Eva;PARIS, 121 RUE BROCA;?;INCHANGE;
+800;Lambert;Karim;Paris, 346 rue Inconnue;Etudiant;INCHANGE;
+801;Dumont;Karim;Paris, 38 rue Turbigo;Commerçant / Artisan;INCHANGE;
+802;Simon;Olivier;Paris, 52 rue Ordener;Etudiant;INCHANGE;
+803;Roe;Mehdi;Paris, 17 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+804;giraud;Rayan;Paris, 117 rue Belhomme;Professions intermédiaires;INCHANGE;
+805;Leclerc;Sofia;Paris, 102 rue Parmentier;employé ;INCHANGE;
+806;Lefebvre;Sarah;Paris, 117 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+807;Dufour;Olivier;Paris, 4 rue Belhomme;Cadre;INCHANGE;
+808;Roy;Alice;Paris, 49 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+809;Philippe;Pierre;Paris, 12 rue Arthur Groussier;Agriculteur;INCHANGE;
+810;Meyey;Inaya;Paris, 78 rue Broca bis;EMPLOYE;INCHANGE;
+811;Martinez;Laura;Paris, 34 rue Montorgueil;Agriculteur;INCHANGE;
+812;Michel;;Paris, 86 rue Montorgueil;Agriculteur;INCHANGE;
+813;Faure;Axel;Paris, 955 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+814;Lemoine;Romain;Paris, 31 rue Broca;employé ;INCHANGE;
+815;Leclercq;Lina;Paris, 650 rue Inconnue;Professions intermédiaires;INCHANGE;
+816;Perei;Zoé;75010 Paris, 136 rue Convention;Employé;INCHANGE;
+817;martinez;Gabriel;Paris, 33 rue Ordener;Employé;INCHANGE;
+818;Bernard;Eva;Paris,35 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+819;Lacroix;Sarah;Paris, 146 rue Convention;?;INCHANGE;
+820;Morel;Anna;Paris, 346 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+821;Petit;Zoé;Paris, 144 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+822;Durand;Emma;75010 Paris, 118 rue Courcelles;Professions intermédiaires;INCHANGE;
+823;Denis;Antoine;Paris, 7 rue Ordener;Etudiant;INCHANGE;
+824;Gerard;Emma;Paris, 963 rue Inconnue;Retraité;INCHANGE;
+825;ARNAUD;;Paris,144 rue Ordener;cadre;INCHANGE;
+826;Boyer;Emma;Paris, 19 rue Mouffetard bis;cadres et professions intellectuelles supérieures;INCHANGE;
+827;Lemoine;Antoine;Paris, 70 rue Broca;Retraité;INCHANGE;
+828;Martinez;Olivier;75010 Paris, 59 rue Belhomme;Prof. interm.;INCHANGE;
+829;Leroy;Samir;PARIS, 70 RUE TURBIGO;Cadre;INCHANGE;
+830;LEROUX;Sofia;Paris, 13 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+831;Dubois;Jade;Paris, 135 rue Vaugirard;Ouvrier;INCHANGE;
+832;Vidau;Sophie;Paris, 69 rue Menilmontant;Commerçant / Artisan;INCHANGE;
+833;Bourgeois;Louis;Paris, 79 rue Mouffetard;Employé;INCHANGE;
+834;Renaud;Sofia;Paris, 87 rue Montorgueil;cadre;INCHANGE;
+835;David;Lola;Paris, 91 rue Oberkampf;cadre;INCHANGE;
+836;Lefebvre;;Paris,19 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+837;Lambert;Aicha;Paris, 841 rue Inconnue;?;INCHANGE;
+838;Duval;Chloé;Paris, 148 rue Convention;employé ;INCHANGE;
+839;Richard;Eva;Paris,59 rue Lepic;Professions intermédiaires;INCHANGE;
+840;Rey;Yanis;Paris, 79 rue Ordener bis;employé ;INCHANGE;
+841;Renaui;Manon;75010 Paris, 33 rue Menilmontant;Ouvrier;INCHANGE;
+842;Petit;Antoine;Paris, 109 rue Vaugirard;Employé;INCHANGE;
+843;Roger;;Paris, 85 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+844;ROLLAND;Nadia;68 rue Menilmontant;Cadre;INCHANGE;
+845;dumas;Rose;Paris, 25 rue Montorgueil bis;EMPLOYE;INCHANGE;
+846;richard;Axel;Paris, 91 rue Broca;Prof. interm.;INCHANGE;
+847;Fabre;Marion;Paris, 4 rue Saint-Denis;ouvrier.;INCHANGE;
+848;Noel;Samir;Paris,148 rue Vaugirard;Artisan / Commerçant;INCHANGE;
+849;Dumont;Romain;Paris, 74 rue Turbigo;Retraité;INCHANGE;
+850;Bonnet;Lena;Paris,146 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+851;Aubert;Arthur;Paris, 711 rue Inconnue;ouvrier.;INCHANGE;
+852;Nguyen;Rose;Paris, 128 rue Menilmontant;Ouvrier;INCHANGE;
+853;BRUN;Manon;Paris, 371 rue Inconnue;Employé;INCHANGE;
+854;Dupont;Aicha;37 rue Turbigo;Commerçant / Artisan;INCHANGE;
+855;Schmitt;Rayan;Paris,107 rue Beaubourg;Prof. interm.;INCHANGE;
+856;Roger;Rose;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+857;leroux;Nadia;Paris, 46 rue Ordener;Agriculteur;INCHANGE;
+858;Dumont;Marc;Paris, 942 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+859;sanchez;Camille;Paris;Agriculteur;INCHANGE;
+860;Faure;;Paris, 385 rue Inconnue;Employé;INCHANGE;
+861;Blanc;Lina;Paris, 62 rue Oberkampf;Commerçant / Artisan;INCHANGE;
+862;Muller;Lucas;Paris, 64 rue Parmentier;Etudiant;INCHANGE;
+863;Leclerci;Manon;Paris, 149 rue Courcelles;Ouvrier;INCHANGE;
+864;VIDAL;Nassim;;Employé;A_VERIFIER;Adresse absente, non reconstituable
+865;Faure;Sofia;16 rue Mouffetard;cadre;INCHANGE;
+866;Lemoine;Nathan;75010 Paris, 50 rue Broca;Professions intermédiaires;INCHANGE;
+867;LEROY;Jules;Paris, 38 rue Rivoli;Professions intermédiaires;INCHANGE;
+868;Masson;Idir;Paris, 97 rue Turbigo;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+869;Meyer;Jules;Paris,109 rue Mouffetard;Agriculteur;INCHANGE;
+870;Bernard;Alice;Paris, 138 rue Ordener;Agriculteur;INCHANGE;
+871;Nicolas;Isabelle;Paris, 91 rue Broc4;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+872;robert;Sébastien;PARIS, 83 RUE COURCELLES;Cadre;INCHANGE;
+873;Muller;Inès;Paris, 73 rue Mouffetard;Etudiant;INCHANGE;
+874;Schmitt;Clara;Paris, 120 rue Mouffetard;Prof. interm.;INCHANGE;
+875;Leclerc ;Karim;Paris,45 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+876;Rey;Louise;Paris, 90 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+877;Lopez;;Paris, 45 rue Rivoli;Etudiant;INCHANGE;
+878;LECLERCQ;Lina;Paris, 10 rue Convention;Commerçant / Artisan;INCHANGE;
+879;Lemoine;Jules;Paris, 1 rue Belgrand;cadre;INCHANGE;
+880;Gerard;Lola;Paris, 321 rue Inconnue;ouvrier.;INCHANGE;
+881;Dumont;Théo;PARIS, 109 RUE VAUGIRARD;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+882;muller;Eva;Paris, 706 rue Inconnue;Cadre;INCHANGE;
+883;Roy;Laura;Paris,87 rue Saint-Denis;cadres et professions intellectuelles supérieures;INCHANGE;
+884;Nicolas;Karim;Paris, 42 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+885;Morin;Zoé;Paris, 109 rue Arthur Groussier;cadre;INCHANGE;
+886;Rolland;;Paris, 82 rue Belgrand;Commerçant / Artisan;INCHANGE;
+887;Girard ;Théo;Paris, 427 rue Inconnue;?;INCHANGE;
+888;Blanc;Jules;Paris, 72 rue Beaubourg;Ouvrier;INCHANGE;
+889;Perez;Pierre;Paris, 955 rue Inconnue;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+890;Fontaine;;Paris, 69 rue Courcelles;cadre;INCHANGE;
+891;Denis;Théo;Paris, 23 rue Rivoli;Etudiant;INCHANGE;
+892;Philippe;Gabriel;Paris,76 rue Turbigo;cadres et professions intellectuelles supérieures;INCHANGE;
+893;Andre;;75010 Paris, 72 rue Blanche;Prof. interm.;INCHANGE;
+894;Lemaire;Lola;Paris, 78 rue Mouffetard;EMPLOYE;INCHANGE;
+895;durand;Romain;Paris, 117 rue Grenelle;employé ;INCHANGE;
+896;Fabre;Yanis;Paris, 66 rue Arthur Groussier;Employé;INCHANGE;
+897;Arnaud;Yasmine;Paris, 873 rue Inconnue;ouvrier.;INCHANGE;
+898;Picard;Nathan;Paris;Employé;INCHANGE;
+899;Picard;Aicha;Paris, 5 rue Arthur Groussier bis;Ouvrier;INCHANGE;
+900;Davie;Lena;Paris, 75 rue Ordener;employé ;INCHANGE;
+901;Leclerc;Antoine;Paris, 47 rue Belhomme;Employé;INCHANGE;
+902;OLIVIER;Nassim;Paris, 109 rue Turbigo;ouvrier.;INCHANGE;
+903;Rousseau;Sarah;Paris, 144 rue Montorgueil bis;cadre;INCHANGE;
+904;Nguyen ;Nathalie;PARIS, 38 RUE COURCELLES;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+905;Roberu;;Paris, 130 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+906;fournier;Manon;Paris, 6 rue Mouffetard;Artisan / Commerçant;INCHANGE;
+907;Martin;Arthur;Paris,147 rue Belhomme;Etudiant;INCHANGE;
+908;Garcia;Marion;PARIS, 60 RUE SAINT-DENIS;Artisan / Commerçant;INCHANGE;
+909;Philippe;Marc;Paris, 319 rue Inconnue;Cadre;INCHANGE;
+910;Lemaire;Gabriel;Paris, 127 rue Blanche;cadres et professions intellectuelles supérieures;INCHANGE;
+911;Noel;Marc;75010 Paris, 78 rue Courcelles;Commerçant / Artisan;INCHANGE;
+912;Perrin;Idir;Paris, 50 rue Rivoli;Employé;INCHANGE;
+913;Marchand;Amélie;Paris;Ouvrier;INCHANGE;
+914;Aubert;Samir;Paris, 968 rue Inconnue;Employé;INCHANGE;
+915;Lefevre;Louise;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+916;Rolland;;Paris, 130 rue Courcelles;cadre;INCHANGE;
+917;Guerin;Samir;Paris, 393 rue Inconnue;Employé;INCHANGE;
+918;Girard;Maya;PARIS, 46 RUE LEPIC;Agriculteur;INCHANGE;
+919;Renauo;Idir;Paris, 325 rue Inconnue;Ouvrier;INCHANGE;
+920;Brunet;Amélie;112 rue Montorgueil;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+921;Renaud;Nathan;Paris, 8 rue Lepic;Commerçant / Artisan;INCHANGE;
+922;Bonnet;Hugo;;Retraité;A_VERIFIER;Adresse absente, non reconstituable
+923;Lambert;Lola;Paris, 89 rue Turbigo;EMPLOYE;INCHANGE;
+924;Mathieu;Camille;Paris, 420 rue Inconnue;Etudiant;INCHANGE;
+925;Duval;Marc;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+926;Barbier;Paul;6 rue Saint-Denis;employé ;INCHANGE;
+927;Brun;Sébastien;75010 Paris, 92 rue Lepic;Etudiant;INCHANGE;
+928;Renaud;Thomas;Paris, 113 rue Blanche;Etudiant;INCHANGE;
+929;Perrin;;Paris, 133 rue Montorgueil;ouvrier.;INCHANGE;
+930;Boyer;Sébastien;Paris, 67 rue Menilmontant bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+931;NICOLAS;Karim;Paris, 75 rue Belgrand;Commerçant / Artisan;INCHANGE;
+932;Dumont;Lola;Paris, 915 rue Inconnue;Ouvrier;INCHANGE;
+933;Schmitt;Sophie;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+934;Girard ;Lola;Paris, 143 rue Ordener;Commerçant / Artisan;INCHANGE;
+935;Duval;Antoine;Paris;Employé;INCHANGE;
+936;Giraud;Inès;Paris, 22 rue Turbigo;Cadre;INCHANGE;
+937;Dupuis;Lucas;Paris, 17 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+938;Laurent;Aicha;Paris, 80 rue Ordener;Etudiant;INCHANGE;
+939;Bertrand;Alice;Paris, 30 rue Menilmontant;employé ;INCHANGE;
+940;Simon;Camille;Paris, 131 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+941;Robin;Laura;Paris, 811 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+942;Dupont;Gabriel;Paris, 57 rue Saint-Denis;Etudiant;INCHANGE;
+943;Garnier;Théo;Paris,88 rue Lepic;Commerçant / Artisan;INCHANGE;
+944;Sanchez;;75010 Paris, 146 rue Montorgueil;cadres et professions intellectuelles supérieures;INCHANGE;
+945;Perrin;Isabelle;Paris,46 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+946;Dufour;Inès;81 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+947;Philippe;;Paris, 372 rue Inconnue;Artisan / Commerçant;INCHANGE;
+948;Rey;Camille;Paris, 99 rue Rivoli bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+949;Robert;;Paris, 969 rue Inconnue;Artisan / Commerçant;INCHANGE;
+950;Arnaud;Julie;Paris, 87 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+951;Leclercq;Paul;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+952;Chevalier;Nathalie;Paris, 30 rue Parmentier;ouvrier.;INCHANGE;
+953;Bernard;Clara;Paris, 133 rue Menilmontant;Artisan / Commerçant;INCHANGE;
+954;Gerard;Camille;Paris, 34 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+955;Thomas;Yanis;137 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+956;Vidal;Clara;Paris, 136 rue Convention bis;Agriculteur;INCHANGE;
+957;Blanc;Sofia;Paris, 88 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+958;Blanc;Antoine;Paris, 150 rue Turbigo;cadres et professions intellectuelles supérieures;INCHANGE;
+959;Robin;Samir;11 rue Turbigo;Agriculteur;INCHANGE;
+960;Lefebvre;Laura;Paris,118 rue Oberkampf;Employé;INCHANGE;
+961;Bonnet ;Inaya;PARIS, 74 RUE MENILMONTANT;Cadre;INCHANGE;
+962;Dupont;Lena;Paris, 11 rue Courcelles;?;INCHANGE;
+963;Aubert;Hugo;Paris, 97 rue Grenelle bis;Prof. interm.;INCHANGE;
+964;Rey;Yasmine;Paris, 8 rue Lepic;cadres et professions intellectuelles supérieures;INCHANGE;
+965;Fabre;;Paris, 2 rue Montorgueil;Ouvrier;INCHANGE;
+966;schmitt;;Paris, 305 rue Inconnue;ouvrier.;INCHANGE;
+967;Martin;Rose;Paris, 129 rue Ordener;cadre;INCHANGE;
+968;Dufour;Ahmed;Paris;Prof. interm.;INCHANGE;
+969;Moreau ;Sarah;Paris, 112 rue Vaugirard;Professions intermédiaires;INCHANGE;
+970;Blanchard;Chloé;Paris, 640 rue Inconnue;Employé;INCHANGE;
+971;Leclerc;Thomas;Paris, 52 rue Ordener;employé ;INCHANGE;
+972;Fabre;Adam;Paris, 93 rue Convention;Employé;INCHANGE;
+973;Thomas;Lola;38 rue Grenelle;Prof. interm.;INCHANGE;
+974;Thomas;;Paris, 95 rue Lepic;Ouvrier;INCHANGE;
+975;DUMONT;Manon;Paris, 7 rue Oberkampf;Prof. interm.;INCHANGE;
+976;Simon;Aicha;Paris, 90 rue Beaubourg bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+977;Picard;Pierre;Paris, 71 rue Belgrand;Ouvrier;INCHANGE;
+978;Masson;Isabelle;Paris, 68 rue Ordener;Prof. interm.;INCHANGE;
+979;Leclerc;Alice;Paris, 58 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+980;Aubert;Marc;Paris, 146 rue Lepic;Artisan / Commerçant;INCHANGE;
+981;Perrin;Inès;Paris, 73 rue Blanche;EMPLOYE;INCHANGE;
+982;Legrand;;Paris, 73 rue Vaugirard;cadres et professions intellectuelles supérieures;INCHANGE;
+983;Lefevre;Karim;Paris, 447 rue Inconnue;Employé;INCHANGE;
+984;Masson;Arthur;Paris, 68 rue Lepic;Agriculteur;INCHANGE;
+985;GIRAUD;Aicha;;Agriculteur;A_VERIFIER;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle | Adresse absente, non reconstituable
+986;Legrand;Anna;Paris, 936 rue Inconnue;Professions intermédiaires;INCHANGE;
+987;Leroy;Sébastien;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+988;Philippe;Aicha;Paris, 119 rue Broca;Retraité;INCHANGE;
+989;Chevalier;Maya;Paris, 145 rue Parmentier;Artisan / Commerçant;INCHANGE;
+990;Marchand;Rayan;Paris, 7 rue Mouffetard bis;Cadre;INCHANGE;
+991;Clement;Rayan;75010 Paris, 87 rue Montorgueil;Cadre;INCHANGE;
+992;Olivier;Sophie;Paris, 35 rue Vaugirard;Professions intermédiaires;INCHANGE;
+993;Bourgeois;Sarah;75010 Paris, 36 rue Mouffetard;EMPLOYE;INCHANGE;
+994;Dumont;Antoine;Paris, 478 rue Inconnue;cadre;INCHANGE;
+995;Vincent;;Paris, 52 rue Arthur Groussier;Professions intermédiaires;INCHANGE;
+996;Roy;Inès;Paris, 79 rue Beaubourg;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+997;Morin;Jade;Paris, 146 rue Turbigo;employé ;INCHANGE;
+998;Moreau;Arthur;Paris,129 rue Parmentier;cadres et professions intellectuelles supérieures;INCHANGE;
+999;Bourgeois;Louis;PARIS, 149 RUE BE4UBOURG;Etudiant;INCHANGE;
+1000;Picard;Julien;Paris, 68 rue Grenelle;employé ;INCHANGE;
+1001;Thomas;Thomas;Paris, 108 rue Mouffetard;Artisan / Commerçant;INCHANGE;
+1002;Perrin;Manon;Paris, 17 rue Turbigo;cadres et professions intellectuelles supérieures;INCHANGE;
+1003;martin;Lola;Paris, 102 rue Arthur Groussier;Cadre;INCHANGE;
+1004;Thomas;Maya;Paris, 67 rue Menilmontant;?;INCHANGE;
+1005;Roger ;Léa;Paris, 18 rue Courcelles;Ouvrier;INCHANGE;
+1006;Martin;Axel;142 rue Turbigo;?;INCHANGE;
+1007;Benoit;Louis;Paris, 108 rue Mouffetard;Agriculteur;INCHANGE;
+1008;Renard;Romain;Paris, 691 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1009;Lemaire;Rayan;Paris, 368 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1010;Duval;Aicha;Paris, 9 rue Parmentier;cadre;INCHANGE;
+1011;Garcia;Théo;Paris, 7 rue Grenelle;Etudiant;INCHANGE;
+1012;Gauthier;Emma;PARIS, 38 RUE RIVOLI;Ouvrier;INCHANGE;
+1013;martinez;Eva;Paris, 19 rue Turbigo;Commerçant / Artisan;INCHANGE;
+1014;Guerin;;Paris, 36 rue Parmentier;Professions intermédiaires;INCHANGE;
+1015;Morin ;;Paris, 808 rue Inconnue;Etudiant;INCHANGE;
+1016;Caron ;Eva;Paris, 815 rue Inconnue;Etudiant;INCHANGE;
+1017;CARON;Jules;57 rue Menilmontant;cadre;INCHANGE;
+1018;Morel;Anna;Paris, 880 rue Inconnue;ouvrier.;INCHANGE;
+1019;Garcia;Enzo;75010 Paris, 74 rue Menilmontant;Agriculteur;INCHANGE;
+1020;Marie;Lucas;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+1021;Girard;Lina;Paris, 29 rue Rivoli;Prof. interm.;INCHANGE;
+1022;Sanchez;Léa;75010 Paris, 60 rue Grenelle;cadres et professions intellectuelles supérieures;INCHANGE;
+1023;Brunet;Nadia;Paris, 55 rue Saint-Denis bis;Professions intermédiaires;INCHANGE;
+1024;Roo;Aicha;Paris, 306 rue Inconnue;Cadre;INCHANGE;
+1025;hubert;Bilal;Paris;ouvrier.;INCHANGE;
+1026;Pierre;Sophie;Paris, 964 rue Inconnue;Etudiant;INCHANGE;
+1027;Meyer;Emma;Paris, 147 rue Beaubourg;?;INCHANGE;
+1028;leroux;Théo;;Employé;A_VERIFIER;Adresse absente, non reconstituable
+1029;Perrin;Hugo;46 rue Montorgueil;Ouvrier;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 6 traduit en libelle
+1030;Dumau;Bilal;Paris, 8 rue Lepic;Prof. interm.;INCHANGE;
+1031;Fabre;Hugo;Paris, 81 rue V4Ugirard bis;Etudiant;INCHANGE;
+1032;Rey;Laura;Paris, 100 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1033;Thomas;Mehdi;Paris, 820 rue Inconnue;Cadre;INCHANGE;
+1034;Marie;Lucas;Paris, 32 rue P4Rmentier;employé ;INCHANGE;
+1035;Morel;Théo;PARIS, 114 RUE RIVOLI;?;INCHANGE;
+1036;Lacroix;Nadia;Paris,35 rue Rivoli;ouvrier.;INCHANGE;
+1037;Olivier;Thomas;Paris, 469 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1038;Roussel;;Paris, 132 rue Parmentier;Cadre;INCHANGE;
+1039;Masson;Enzo;Paris, 54 rue Arthur Groussier bis;Professions intermédiaires;INCHANGE;
+1040;Lambert;Claire;29 rue Blanche;Employé;INCHANGE;
+1041;Noel ;Romain;Paris, 49 rue Belhomme;Retraité;INCHANGE;
+1042;Gauthier;Julie;Paris, 61 rue Grenelle bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1043;Morel;Marion;Paris, 20 rue Rivoli;Prof. interm.;INCHANGE;
+1044;Rolland;Thomas;75010 Paris, 92 rue Parmentier;cadre;INCHANGE;
+1045;David;Jules;Paris, 15 rue Broca bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1046;Bonnet;Gabriel;Paris,65 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1047;Olivier;Jade;Paris, 141 rue Saint-Denis;cadre;INCHANGE;
+1048;Dupont;;Paris, 600 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1049;Bonnet;Ahmed;Paris, 61 rue Beaubourg;Cadre;INCHANGE;
+1050;ROGER;Karim;;employé ;A_VERIFIER;Adresse absente, non reconstituable
+1051;Martinez;Sophie;Paris,106 rue Oberk4Mpf;Retraité;INCHANGE;
+1052;roche;Jules;Paris, 69 rue Parmentier;Prof. interm.;INCHANGE;
+1053;Lopez;Lola;Paris, 59 rue Courcelles;Agriculteur;INCHANGE;
+1054;Dufour;Léa;Paris, 73 rue Rivoli bis;Commerçant / Artisan;INCHANGE;
+1055;Benoit;Yanis;Paris, 131 rue Courcelles;Retraité;INCHANGE;
+1056;Meyer;Emma;Paris, 97 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1057;Lacroix;Alice;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+1058;Joly;Emma;PARIS, 11 RUE BELGRAND;Artisan / Commerçant;INCHANGE;
+1059;Roussel;Sophie;75010 Paris, 105 rue Saint-Denis;Etudiant;INCHANGE;
+1060;ROLLAND;;Paris,8 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1061;Francoie;Alice;75010 Paris, 87 rue Arthur Groussier;ouvrier.;INCHANGE;
+1062;Muller;Inès;Paris, 73 rue Saint-Denis;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1063;Rey;;Paris, 497 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1064;Nicolas;Louis;PARIS, 54 RUE BEAUBOURG;Etudiant;INCHANGE;
+1065;Thomas;Lena;Paris, 6 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1066;Faure;Gabriel;Paris, 17 rue Turbigo;Cadre;INCHANGE;
+1067;Girard;Yasmine;Paris, 123 rue Parmentier;Cadre;INCHANGE;
+1068;Girard;Inès;Paris, 83 rue Mouffetard;Artisan / Commerçant;INCHANGE;
+1069;Pierre;Marc;Paris, 459 rue Inconnue;Etudiant;INCHANGE;
+1070;Brunet;Inaya;Paris, 109 rue Belgrand;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+1071;Picaro;Maya;Paris, 48 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1072;Morel;Inaya;Paris, 32 rue Arthur Groussier;Ouvrier;INCHANGE;
+1073;Roger;;Paris, 39 rue Menilmontant;Ouvrier;INCHANGE;
+1074;lopez;Karim;Paris, 846 rue Inconnue;Prof. interm.;INCHANGE;
+1075;Dumas;Gabriel;Paris, 96 rue Belgr4Nd bis;cadre;INCHANGE;
+1076;Dupuis;Sarah;Paris, 112 rue Mouffetard;Employé;INCHANGE;
+1077;Bourgeois;Gabriel;Paris, 143 rue Belhomme;Retraité;INCHANGE;
+1078;Guerin;Olivier;PARIS, 103 RUE GRENELLE;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1079;Gauthier;Julie;Paris, 834 rue Inconnue;EMPLOYE;INCHANGE;
+1080;Mathieu;Sarah;Paris, 121 rue Mouffetard;Professions intermédiaires;INCHANGE;
+1081;Caron;Bilal;;Ouvrier;A_VERIFIER;Adresse absente, non reconstituable
+1082;Simon;Isabelle;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+1083;Blanchard;Enzo;Paris, 118 rue Grenelle;Cadre;INCHANGE;
+1084;Noel;Arthur;75010 Paris, 92 rue Lepic;Ouvrier;INCHANGE;
+1085;Blanc;Marc;Paris, 135 rue Menilmontant;Etudiant;INCHANGE;
+1086;Roche;Nadia;75010 Paris, 24 rue Belhomme;Retraité;INCHANGE;
+1087;Moreau;Nathalie;Paris, 131 rue Montorgueil;Professions intermédiaires;INCHANGE;
+1088;Blanc;Samir;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1089;Leroy;Louise;Paris, 131 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1090;Lucas;Clara;Paris, 100 rue Arthur Groussier;Retraité;INCHANGE;
+1091;Francois;Aicha;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+1092;Robin;Lina;Paris, 794 rue Inconnue;Ouvrier;INCHANGE;
+1093;Durand;Jules;Paris, 47 rue Saint-Denis;Retraité;INCHANGE;
+1094;Mercier;Claire;Paris, 77 rue Saint-Denis;cadre;INCHANGE;
+1095;Bertrand;Sophie;Paris, 102 rue Parmentier;cadres et professions intellectuelles supérieures;INCHANGE;
+1096;Benoit;Marion;Paris, 15 rue 4Rthur Groussier;ouvrier.;INCHANGE;
+1097;Durand;Paul;Paris, 34 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1098;Caron;Samir;Paris,32 rue Lepic;employé ;INCHANGE;
+1099;Gaillard;Yanis;Paris, 75 rue Mouffetard;Ouvrier;INCHANGE;
+1100;Philippe;Yanis;75010 Paris, 98 rue Mouffetard;Ouvrier;INCHANGE;
+1101;sanchez;Anna;Paris, 20 rue Menilmontant;Professions intermédiaires;INCHANGE;
+1102;Brun;Laura;Paris, 118 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1103;Fournier ;Pierre;Paris, 693 rue Inconnue;Etudiant;INCHANGE;
+1104;Aubert;Sarah;Paris, 134 rue Rivoli;Etudiant;INCHANGE;
+1105;Richard;Lina;Paris, 998 rue Inconnue;Retraité;INCHANGE;
+1106;Giraud;Lola;Paris, 62 rue Saint-Denis;cadres et professions intellectuelles supérieures;INCHANGE;
+1107;DUMAS;;Paris;Cadre;INCHANGE;
+1108;Dupuis;Anna;PARIS, 127 RUE BLANCHE;Commerçant / Artisan;INCHANGE;
+1109;Francois;Idir;75010 Paris, 48 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1110;David;Arthur;Paris, 93 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1111;Lambert;Clara;Paris, 119 rue Be4Ubourg;Cadre;INCHANGE;
+1112;Nguyen;Gabriel;PARIS, 75 RUE OBERKAMPF;Retraité;INCHANGE;
+1113;Faure;Lena;Paris, 94 rue Courcelles;Prof. interm.;INCHANGE;
+1114;David;Amélie;Paris, 80 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1115;Masson;Alice;Paris, 30 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1116;Durand;;Paris, 121 rue Grenelle;Artisan / Commerçant;INCHANGE;
+1117;Garcia;;Paris, 886 rue Inconnue;Employé;INCHANGE;
+1118;Petit;Anna;Paris, 131 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1119;Perrin;Louis;Paris, 645 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1120;Richard;Karim;;cadre;A_VERIFIER;Adresse absente, non reconstituable
+1121;Lefebvre;Emma;Paris, 133 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1122;Schmitt;Sarah;75010 Paris, 132 rue Arthur Groussier;Prof. interm.;INCHANGE;
+1123;Muller;Samir;75010 Paris, 75 rue Ordener;Etudiant;INCHANGE;
+1124;Roussel;Alice;PARIS, 139 RUE GRENELLE;EMPLOYE;INCHANGE;
+1125;Sanchez;Yanis;Paris, 922 rue Inconnue;?;INCHANGE;
+1126;Durand;Sofia;Paris, 58 rue P4Rmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1127;Dupont;Sofia;Paris, 8 rue Menilmontant;Agriculteur;INCHANGE;
+1128;robert;Sophie;Paris, 20 rue Convention;Cadre;INCHANGE;
+1129;Roux ;Yanis;Paris, 79 rue Mouffetard bis;Cadre;INCHANGE;
+1130;roche;;;employé ;A_VERIFIER;Adresse absente, non reconstituable
+1131;blanchard;Louise;75010 Paris, 79 rue Ordener;employé ;INCHANGE;
+1132;Rey;Sarah;75010 Paris, 88 rue Blanche;Ouvrier;INCHANGE;
+1133;Bernard;Maya;Paris, 350 rue Inconnue;?;INCHANGE;
+1134;Blanchard;;Paris, 149 rue Ordener;Ouvrier;INCHANGE;
+1135;Guerin;Nathan;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+1136;Barbier;Ahmed;75010 Paris, 13 rue Vaugirard;Cadre;INCHANGE;
+1137;Schmitt;Sofia;Paris, 1 rue Beaubourg bis;Prof. interm.;INCHANGE;
+1138;Fernandez;Emma;Paris, 32 rue P4Rmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1139;Bruu;Nadia;Paris, 55 rue Vaugirard;Commerçant / Artisan;INCHANGE;
+1140;Picard;Samir;Paris, 805 rue Inconnue;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+1141;Meunier;Camille;Paris, 117 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1142;David;Sophie;Paris, 711 rue Inconnue;Prof. interm.;INCHANGE;
+1143;Leroux;Claire;Paris;ouvrier.;INCHANGE;
+1144;Bernard;Romain;Paris, 104 rue Belgrand;Artisan / Commerçant;INCHANGE;
+1145;Lefevre;Paul;Paris, 19 rue Grenelle;Agriculteur;INCHANGE;
+1146;Petit;;Paris, 798 rue Inconnue;ouvrier.;INCHANGE;
+1147;Dupont;Louis;Paris, 897 rue Inconnue;Etudiant;INCHANGE;
+1148;Martinez;Rose;Paris, 136 rue Blanche;Artisan / Commerçant;INCHANGE;
+1149;Chevalier;Manon;30 rue Menilmontant;cadres et professions intellectuelles supérieures;INCHANGE;
+1150;Petit;Yanis;75010 Paris, 123 rue Lepic;Ouvrier;INCHANGE;
+1151;Mercier;Romain;Paris, 846 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1152;Dubois;Anna;Paris, 73 rue Rivoli;Etudiant;INCHANGE;
+1153;moreau;Samir;36 rue Lepic;cadre;INCHANGE;
+1154;leroux;Aicha;Paris, 613 rue Inconnue;?;INCHANGE;
+1155;Aubert;;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1156;Nguyen ;Chloé;Paris, 477 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1157;Petit;Samir;Paris, 488 rue Inconnue;Cadre;INCHANGE;
+1158;Michel;Axel;Paris, 754 rue Inconnue;Cadre;INCHANGE;
+1159;Duval;Isabelle;Paris, 148 rue Convention bis;Professions intermédiaires;INCHANGE;
+1160;Brunet;Rayan;Paris, 776 rue Inconnue;Etudiant;INCHANGE;
+1161;Perez;;Paris, 122 rue Ordener;Agriculteur;INCHANGE;
+1162;Schmitt;Marion;Paris, 29 rue Grenelle;Commerçant / Artisan;INCHANGE;
+1163;Renard ;Lucas;Paris, 62 rue Courcelles;Cadre;INCHANGE;
+1164;Joly;Jade;Paris;Prof. interm.;INCHANGE;
+1165;VINCENT;Sophie;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1166;LAMBERT;Pierre;Paris, 39 rue Courcelles;Prof. interm.;INCHANGE;
+1167;Roche;;Paris, 658 rue Inconnue;Commerçant / Artisan;INCHANGE;
+1168;GIRARD;Hugo;Paris, 40 rue Oberkampf;ouvrier.;INCHANGE;
+1169;Leroy;Louise;Paris, 150 rue Montorgueil;Professions intermédiaires;INCHANGE;
+1170;Leroux;Emma;75010 Paris, 67 rue Blanche;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1171;marie;Léa;Paris, 803 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1172;Meyer;Jade;Paris, 109 rue Vaugirard;Artisan / Commerçant;INCHANGE;
+1173;Gerard;Paul;Paris, 119 rue Broca;Agriculteur;INCHANGE;
+1174;Benoit ;Alice;Paris;ouvrier.;INCHANGE;
+1175;Lambert;Ahmed;Paris, 140 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1176;Sanchez;Aicha;Paris, 104 rue Rivoli bis;Employé;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 5 traduit en libelle
+1177;Boyer;Léa;Paris, 39 rue Courcelles;cadres et professions intellectuelles supérieures;INCHANGE;
+1178;Robert;Claire;Paris, 62 rue Courcelles;?;INCHANGE;
+1179;Dupuis;;Paris, 36 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1180;Roche;Karim;PARIS, 128 RUE VAUGIRARD;Agriculteur;INCHANGE;
+1181;Caron;Lola;75010 Paris, 14 rue Oberkampf;cadre;INCHANGE;
+1182;Garcia;Sébastien;Paris, 667 rue Inconnue;Retraité;INCHANGE;
+1183;Giraud;Yasmine;75010 Paris, 141 rue Beaubourg;Artisan / Commerçant;INCHANGE;
+1184;Renard;Enzo;Paris, 555 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1185;Leroy;Louise;Paris, 61 rue Beaubourg;Employé;INCHANGE;
+1186;Masson;Antoine;Paris;Ouvrier;INCHANGE;
+1187;Noel;Zoé;Paris, 117 rue Menilmontant;cadre;INCHANGE;
+1188;Dumont;Mehdi;Paris, 37 rue Belhomme;Agriculteur;INCHANGE;
+1189;Hubert;Yanis;Paris, 102 rue Arthur Groussier;?;INCHANGE;
+1190;Richard;Louis;Paris, 981 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1191;Boyer;Isabelle;Paris, 84 rue Blanche;employé ;INCHANGE;
+1192;Fontaine;Jules;Paris, 38 rue Turbigo bis;Prof. interm.;INCHANGE;
+1193;Richard;Gabriel;PARIS, 144 RUE MOUFFETARD;ouvrier.;INCHANGE;
+1194;Michel;Manon;90 rue Beaubourg;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+1195;Muller;Sofia;Paris, 116 rue Beaubourg;Employé;INCHANGE;
+1196;Giraud;Julie;Paris, 113 rue Blanche;Professions intermédiaires;INCHANGE;
+1197;Roussel;Adam;Paris,60 rue Montorgueil;Commerçant / Artisan;INCHANGE;
+1198;Rogea;Paul;PARIS, 107 RUE GRENELLE;cadre;INCHANGE;
+1199;denis;;Paris, 50 rue Saint-Denis bis;?;INCHANGE;
+1200;pierre;Yasmine;Paris, 117 rue Belhomme;Etudiant;INCHANGE;
+1201;Dumont;Isabelle;Paris, 120 rue Lepic;Employé;INCHANGE;
+1202;David;Idir;PARIS, 79 RUE COURCELLES;Agriculteur;INCHANGE;
+1203;Lemaire;Louise;Paris, 75 rue Ordener;Artisan / Commerçant;INCHANGE;
+1204;Fabre;Chloé;Paris,21 rue Broca;Cadre;INCHANGE;
+1205;Gerard;Gabriel;Paris, 11 rue Montorgueil;Professions intermédiaires;INCHANGE;
+1206;Thomas;Jules;Paris, 557 rue Inconnue;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+1207;Fernandez;Nadia;Paris, 87 rue Menilmontant;EMPLOYE;INCHANGE;
+1208;Gaillard;Zoé;Paris, 129 rue Saint-Denis bis;Cadre;INCHANGE;
+1209;Chevalier;Manon;Paris, 84 rue Belgrand;ouvrier.;INCHANGE;
+1210;Leroy;Gabriel;Paris;Commerçant / Artisan;INCHANGE;
+1211;Garnier;Lola;Paris, 142 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1212;Durand;Marion;86 rue Vaugirard;Ouvrier;INCHANGE;
+1213;Duval;Lena;Paris, 102 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1214;Garnier;Marc;Paris, 70 rue Oberkampf;cadre;INCHANGE;
+1215;Fabre;Inès;PARIS, 25 RUE BEAUBOURG;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1216;Noel;Olivier;29 rue Broca;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1217;Duval;Aicha;Paris, 143 rue Menilmontant;?;INCHANGE;
+1218;Faure;Alice;Paris, 34 rue Blanche;Prof. interm.;INCHANGE;
+1219;Barbier;Gabriel;Paris,80 rue Arthur Groussier;Agriculteur;INCHANGE;
+1220;Benoit;Zoé;Paris, 328 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1221;Bourgeois;Lucas;Paris;Employé;INCHANGE;
+1222;Leroux;Romain;Paris, 13 rue Bl4Nche;Agriculteur;INCHANGE;
+1223;Meyer;Inès;Paris, 142 rue Beaubourg;Professions intermédiaires;INCHANGE;
+1224;fontaine;Clara;Paris, 145 rue Ordener;Cadre;INCHANGE;
+1225;Duponu;Lucas;Paris, 122 rue Rivoli bis;Agriculteur;INCHANGE;
+1226;Marie;Karim;Paris, 64 rue Turbigo;Professions intermédiaires;INCHANGE;
+1227;Bernard;Romain;Paris, 689 rue Inconnue;Etudiant;INCHANGE;
+1228;Gauthier;;Paris, 94 rue Courcelles;employé ;INCHANGE;
+1229;dumont;Jules;Paris,36 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1230;Arnaud;;75010 Paris, 112 rue Lepic;Commerçant / Artisan;INCHANGE;
+1231;Roussel;Inaya;Paris, 8 rue Arthur Groussier bis;Etudiant;INCHANGE;
+1232;Dupont;Julie;Paris, 28 rue Turbigo;Cadre;INCHANGE;
+1233;Gaillard;;Paris, 88 rue Rivoli;cadres et professions intellectuelles supérieures;INCHANGE;
+1234;Leclercq;Louis;Paris, 87 rue Arthur Groussier bis;Retraité;INCHANGE;
+1235;Dumas;Chloé;Paris, 5 rue Arthur Groussier;Employé;INCHANGE;
+1236;Roussel;Zoé;Paris, 434 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1237;Masson;Louise;Paris, 129 rue Parmentier;?;INCHANGE;
+1238;Francois;Olivier;PARIS, 17 RUE CONVENTION;Artisan / Commerçant;INCHANGE;
+1239;Philippe;Marion;Paris, 837 rue Inconnue;Ouvrier;INCHANGE;
+1240;Bernard;Jade;Paris, 134 rue Grenelle;Prof. interm.;INCHANGE;
+1241;Laureni;Chloé;PARIS, 119 RUE BROCA;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1242;Durand;Rose;PARIS, 92 RUE ORDENER;Etudiant;INCHANGE;
+1243;Leroux;Axel;Paris, 82 rue Beaubourg;Prof. interm.;INCHANGE;
+1244;Lacroix;;Paris, 665 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1245;Barbier;Karim;Paris,113 rue Arthur Groussier;Prof. interm.;INCHANGE;
+1246;Roussel;Pierre;Paris, 13 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1247;Picard;Sarah;Paris, 679 rue Inconnue;Etudiant;INCHANGE;
+1248;Perez;Camille;Paris, 718 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1249;Henry;Paul;Paris, 43 rue Parmentier;Retraité;INCHANGE;
+1250;Meyei;Yanis;Paris, 81 rue Belgrand bis;cadre;INCHANGE;
+1251;Garcia;Alice;Paris;Ouvrier;INCHANGE;
+1252;durand;Chloé;Paris, 322 rue Inconnue;Etudiant;INCHANGE;
+1253;Fournier;Adam;Paris, 82 rue Belhomme;Professions intermédiaires;INCHANGE;
+1254;Dupuis;Sofia;PARIS, 97 RUE BELHOMME;Professions intermédiaires;INCHANGE;
+1255;Roche;;Paris, 37 rue Arthur Groussier;Cadre;INCHANGE;
+1256;Dupuis;;Paris, 38 rue Courcelles;Etudiant;INCHANGE;
+1257;Duval;Gabriel;Paris, 469 rue Inconnue;Retraité;INCHANGE;
+1258;DUVAL;Pierre;Paris,70 rue Montorgueil;cadre;INCHANGE;
+1259;Meunier;Jules;PARIS, 96 RUE BELHOMME;Ouvrier;INCHANGE;
+1260;Barbier;Antoine;Paris, 34 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1261;Marchand;Thomas;Paris, 121 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1262;Faure;Lena;PARIS, 112 RUE LEPIC;cadres et professions intellectuelles supérieures;INCHANGE;
+1263;Rolland;Maya;Paris, 8 rue Broca;EMPLOYE;INCHANGE;
+1264;Bonnet;Clara;Paris, 60 rue Saint-Denis;Retraité;INCHANGE;
+1265;Vincent;Arthur;Paris, 89 rue Menilmontant;employé ;INCHANGE;
+1266;Noel;Ahmed;PARIS, 32 RUE COURCELLES;employé ;INCHANGE;
+1267;meyer;Zoé;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1268;Lambera;;PARIS, 116 RUE BELHOMME;Artisan / Commerçant;INCHANGE;
+1269;Robert;Nadia;Paris, 126 rue Saint-Denis;employé ;INCHANGE;
+1270;Dupuis;Camille;Paris,134 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1271;Renard;Axel;Paris, 475 rue Inconnue;Cadre;INCHANGE;
+1272;Bernard;Romain;Paris, 56 rue Grenelle;Cadre;INCHANGE;
+1273;Perrin;Lola;132 rue Menilmontant;Etudiant;INCHANGE;
+1274;Picard;;Paris, 53 rue Ordener;Cadre;INCHANGE;
+1275;Renard;Zoé;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+1276;fernandez;Nathalie;Paris, 105 rue Oberkampf;employé ;INCHANGE;
+1277;Gauthier;Alice;Paris, 101 rue Belgrand;Ouvrier;INCHANGE;
+1278;Dumas;Louise;Paris, 394 rue Inconnue;cadre;INCHANGE;
+1279;Lopez;Adam;Paris, 127 rue Belgrand;Retraité;INCHANGE;
+1280;Rey;;Paris,41 rue Menilmontant;Employé;INCHANGE;
+1281;Roy;Mehdi;Paris;EMPLOYE;INCHANGE;
+1282;Barbier;Sébastien;Paris;Professions intermédiaires;INCHANGE;
+1283;Picard;Sofia;75010 Paris, 67 rue Menilmontant;Agriculteur;INCHANGE;
+1284;Meunier;;75010 Paris, 52 rue Parmentier;EMPLOYE;INCHANGE;
+1285;Olivier;Mehdi;28 rue Turbigo;Agriculteur;INCHANGE;
+1286;CLEMENT;Inaya;Paris, 34 rue Convention bis;Ouvrier;INCHANGE;
+1287;Dufoue;Thomas;75010 Paris, 53 rue Beaubourg;EMPLOYE;INCHANGE;
+1288;Robert;;Paris, 64 rue Belhomme;Professions intermédiaires;INCHANGE;
+1289;Garcia;Laura;Paris, 75 rue Rivoli bis;cadres et professions intellectuelles supérieures;INCHANGE;
+1290;Renaud;Pierre;Paris, 132 rue Oberkampf;cadre;INCHANGE;
+1291;Joly;Rayan;Paris, 356 rue Inconnue;Prof. interm.;INCHANGE;
+1292;Lucas;;;Cadre;A_VERIFIER;Adresse absente, non reconstituable
+1293;Leroy;Camille;60 rue Lepic;?;INCHANGE;
+1294;Rolland ;Lina;Paris, 87 rue Broca;Professions intermédiaires;INCHANGE;
+1295;Robin;Romain;Paris, 119 rue Mouffetard;Cadre;INCHANGE;
+1296;Richard;Marion;Paris, 37 rue Rivoli;Retraité;INCHANGE;
+1297;Guerin;Arthur;Paris,80 rue Broca;employé ;INCHANGE;
+1298;Garnier;Yasmine;Paris, 47 rue Saint-Denis bis;cadre;INCHANGE;
+1299;Olivier;Gabriel;Paris, 81 rue V4Ugirard;cadre;INCHANGE;
+1300;Meyer;Samir;PARIS, 144 RUE MENILMONTANT;Retraité;INCHANGE;
+1301;Gerari;Antoine;Paris, 7 rue Ordener;Cadre;INCHANGE;
+1302;Thomas;Marion;35 rue Montorgueil;cadre;INCHANGE;
+1303;Simon;Louis;Paris, 141 rue Beaubourg bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1304;Muller;Lena;Paris, 70 rue Blanche;employé ;INCHANGE;
+1305;Guerin;Jules;Paris,125 rue Turbigo;Professions intermédiaires;INCHANGE;
+1306;Gautier;Yasmine;Paris, 450 rue Inconnue;Employé;INCHANGE;
+1307;Lacroix;Marc;Paris, 19 rue Vaugirard;Retraité;INCHANGE;
+1308;Marchand;Maya;Paris, 60 rue Saint-Denis;Etudiant;INCHANGE;
+1309;Lefebvre;Marion;Paris, 75 rue Beaubourg;Retraité;INCHANGE;
+1310;Fournier;Hugo;Paris, 35 rue Menilmontant;?;INCHANGE;
+1311;Faure ;Aicha;Paris, 44 rue Montorgueil;Etudiant;INCHANGE;
+1312;Francois;Sophie;Paris, 51 rue Turbigo;Ouvrier;INCHANGE;
+1313;Bernard;Théo;Paris, 126 rue Grenelle;cadres et professions intellectuelles supérieures;INCHANGE;
+1314;Rey;Karim;Paris, 724 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1315;lefebvre;Bilal;118 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1316;COLIN;Sophie;138 rue Turbigo;?;INCHANGE;
+1317;Boyer;Emma;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1318;Hubert;Claire;Paris, 980 rue Inconnue;Retraité;INCHANGE;
+1319;Laurent;Pierre;Paris, 60 rue Lepic bis;Etudiant;INCHANGE;
+1320;Durand;Hugo;Paris, 135 rue Courcelles bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1321;Leroux;Mehdi;Paris, 68 rue Oberkampf;employé ;INCHANGE;
+1322;muller;Enzo;Paris, 781 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1323;Francois;Marion;Paris, 58 rue Ordener;Etudiant;INCHANGE;
+1324;Michel;Nathan;Paris, 579 rue Inconnue;Ouvrier;INCHANGE;
+1325;Dufour;Rayan;Paris, 52 rue Parmentier;?;INCHANGE;
+1326;Simon;Manon;Paris, 108 rue Lepic;Cadre;INCHANGE;
+1327;Roger;Yanis;Paris, 76 rue Grenelle bis;Retraité;INCHANGE;
+1328;Garnieu;Inès;Paris, 38 rue Oberkampf;cadre;INCHANGE;
+1329;Mathieu;Bilal;Paris, 647 rue Inconnue;cadre;INCHANGE;
+1330;Mercier;Chloé;Paris, 70 rue Oberkampf;EMPLOYE;INCHANGE;
+1331;Marii;Thomas;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1332;Renard;Karim;Paris, 833 rue Inconnue;Employé;INCHANGE;
+1333;Mercier;;Paris, 7 rue Broca;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1334;Simon;Lena;Paris, 147 rue Broca;Cadre;INCHANGE;
+1335;GERARD;Pierre;116 rue Ordener;ouvrier.;INCHANGE;
+1336;Bernard;Sébastien;Paris, 63 rue Vaugirard;cadres et professions intellectuelles supérieures;INCHANGE;
+1337;Robert;Nadia;Paris, 28 rue Mouffetard;Ouvrier;INCHANGE;
+1338;Vidao;Julien;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1339;Dupont;Lucas;Paris, 73 rue Blanche;employé ;INCHANGE;
+1340;Simon;Nadia;75010 Paris, 25 rue Turbigo;cadre;INCHANGE;
+1341;Andre;Emma;Paris, 673 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1342;Leroy;Pierre;Paris, 73 rue Montorgueil;Prof. interm.;INCHANGE;
+1343;Renard;Rose;Paris;Prof. interm.;INCHANGE;
+1344;Giraud;Arthur;Paris, 92 rue Parmentier;Artisan / Commerçant;INCHANGE;
+1345;Garcio;Chloé;Paris, 66 rue Turbigo;?;INCHANGE;
+1346;Bonnet;Alice;Paris, 59 rue Lepic bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1347;Dubois;Gabriel;Paris, 39 rue Courcelles bis;Artisan / Commerçant;INCHANGE;
+1348;Gaillard;Isabelle;Paris, 303 rue Inconnue;Etudiant;INCHANGE;
+1349;Gauthier ;Inès;Paris, 541 rue Inconnue;Professions intermédiaires;INCHANGE;
+1350;Guerin;Manon;Paris, 830 rue Inconnue;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+1351;Gauthier;Olivier;Paris, 135 rue Oberkampf;Professions intermédiaires;INCHANGE;
+1352;Pierre;Nadia;Paris, 91 rue Oberkampf;Commerçant / Artisan;INCHANGE;
+1353;Moreau;Yanis;Paris, 84 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1354;Olivier;Samir;Paris, 452 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1355;Marchand;Axel;Paris, 589 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1356;Richard;;Paris, 144 rue Ordener;Commerçant / Artisan;INCHANGE;
+1357;Boyer;Enzo;Paris, 110 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1358;Nguyen;Louis;Paris;ouvrier.;INCHANGE;
+1359;Meyer;Alice;Paris, 762 rue Inconnue;Retraité;INCHANGE;
+1360;Clement;Sophie;Paris, 132 rue Belhomme;Employé;INCHANGE;
+1361;Colin;Zoé;;?;A_VERIFIER;Adresse absente, non reconstituable
+1362;Brunet;Olivier;Paris, 84 rue Beaubourg bis;employé ;INCHANGE;
+1363;Rousseau;Rayan;Paris, 90 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1364;Colin;Clara;Paris, 22 rue Belgrand;cadres et professions intellectuelles supérieures;INCHANGE;
+1365;Fernandez;Ahmed;Paris, 126 rue Grenelle;Agriculteur;INCHANGE;
+1366;BLANCHARD;Ahmed;Paris, 71 rue Saint-Denis;Commerçant / Artisan;INCHANGE;
+1367;Rolland;Marion;PARIS, 66 RUE PARMENTIER;EMPLOYE;INCHANGE;
+1368;Marie;Claire;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1369;Arnaud;Lina;75010 Paris, 73 rue Broca;Artisan / Commerçant;INCHANGE;
+1370;Marchand;Adam;Paris, 457 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1371;Leroux;Marc;75010 Paris, 66 rue Menilmontant;Ouvrier;INCHANGE;
+1372;Blanc ;Alice;Paris, 966 rue Inconnue;Professions intermédiaires;INCHANGE;
+1373;Philippe;;Paris, 458 rue Inconnue;EMPLOYE;INCHANGE;
+1374;Roche;Lola;Paris, 563 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1375;Meunier ;Inaya;Paris, 14 rue Grenelle;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1376;Picari;Nadia;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+1377;Renaud;Isabelle;75010 Paris, 12 rue Ordener;Artisan / Commerçant;INCHANGE;
+1378;Nicolas;Alice;Paris, 362 rue Inconnue;Employé;INCHANGE;
+1379;Martinez;Bilal;Paris, 472 rue Inconnue;Professions intermédiaires;INCHANGE;
+1380;Moreau;Sofia;Paris, 136 rue Convention;ouvrier.;INCHANGE;
+1381;Marchand;Eva;Paris, 1 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1382;Bernard;;Paris, 92 rue Mouffetard;ouvrier.;INCHANGE;
+1383;Muller;Jade;Paris, 122 rue Blanche;?;INCHANGE;
+1384;Gauthier;Olivier;132 rue Menilmontant;Cadre;INCHANGE;
+1385;Giraui;Rayan;75010 Paris, 109 rue Belgrand;ouvrier.;INCHANGE;
+1386;Marchand;Aicha;Paris, 656 rue Inconnue;Agriculteur;INCHANGE;
+1387;Leclercq;Mehdi;Paris,135 rue Courcelles;Agriculteur;INCHANGE;
+1388;Bonnet;Rose;Paris, 114 rue Rivoli;cadre;INCHANGE;
+1389;Petit;Clara;Paris, 90 rue Arthur Groussier;Agriculteur;INCHANGE;
+1390;Brun;;Paris, 62 rue Oberkampf;Prof. interm.;INCHANGE;
+1391;Roussel ;Arthur;Paris, 692 rue Inconnue;Prof. interm.;INCHANGE;
+1392;Renard;Sébastien;Paris;cadre;INCHANGE;
+1393;Vincent;Pierre;Paris, 125 rue Lepic;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+1394;Picard;Zoé;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+1395;olivier;Nathalie;;Prof. interm.;A_VERIFIER;Adresse absente, non reconstituable
+1396;Andre;Enzo;PARIS, 11 RUE LEPIC;?;INCHANGE;
+1397;Gerard;;Paris, 119 rue 4Rthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1398;Renard;Louise;75010 Paris, 135 rue Montorgueil;Cadre;INCHANGE;
+1399;PEREZ;;PARIS, 140 RUE BELHOMME;Professions intermédiaires;INCHANGE;
+1400;Andre;Chloé;Paris, 794 rue Inconnue;EMPLOYE;INCHANGE;
+1401;Petia;Idir;Paris, 92 rue Saint-Denis;Commerçant / Artisan;INCHANGE;
+1402;Morel ;Théo;Paris;Retraité;INCHANGE;
+1403;Martinez;Rayan;Paris, 72 rue Beaubourg;ouvrier.;INCHANGE;
+1404;Thomas ;Inès;Paris, 94 rue Broca;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1405;Nguyen;Rose;Paris, 99 rue Lepic;Ouvrier;INCHANGE;
+1406;Lemoine;Sofia;Paris, 52 rue Oberkampf;Retraité;INCHANGE;
+1407;Morin;Jade;75010 Paris, 145 rue Courcelles;Agriculteur;INCHANGE;
+1408;Roussel;Mehdi;PARIS, 111 RUE TURBIGO;Commerçant / Artisan;INCHANGE;
+1409;Arnaud;Clara;Paris, 35 rue Rivoli;Artisan / Commerçant;INCHANGE;
+1410;Aubert;Gabriel;Paris, 634 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1411;Lerouo;Sarah;75010 Paris, 116 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1412;Dumont;Adam;Paris, 73 rue Mouffetard;Artisan / Commerçant;INCHANGE;
+1413;Dufour;Yasmine;Paris, 112 rue Lepic;Artisan / Commerçant;INCHANGE;
+1414;David;Julien;Paris, 936 rue Inconnue;Ouvrier;INCHANGE;
+1415;Morin;Maya;Paris, 30 rue Lepic;Professions intermédiaires;INCHANGE;
+1416;vincent;Olivier;Paris, 103 rue Belgrand;Cadre;INCHANGE;
+1417;Boyer;Lola;Paris, 19 rue Belgrand;employé ;INCHANGE;
+1418;Pierre;Emma;;cadres et professions intellectuelles supérieures;A_VERIFIER;Adresse absente, non reconstituable
+1419;Henry;Léa;Paris, 2 rue Beaubourg;?;INCHANGE;
+1420;Martinez;Ahmed;Paris, 67 rue Blanche;Ouvrier;INCHANGE;
+1421;Moreau;Zoé;6 rue Arthur Groussier;?;INCHANGE;
+1422;Lopez;;Paris, 620 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1423;Fabre;Camille;75010 Paris, 1 rue Beaubourg;ouvrier.;INCHANGE;
+1424;Meuniea;Amélie;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1425;Lefebvre;Nassim;Paris, 120 rue Mouffetard;?;INCHANGE;
+1426;Brunet;Clara;Paris, 119 rue Be4Ubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1427;Roger;Gabriel;Paris, 20 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1428;Muller;Marc;Paris;Ouvrier;INCHANGE;
+1429;Legranu;Clara;Paris, 5 rue Arthur Groussier;Commerçant / Artisan;INCHANGE;
+1430;Mathieu;Sofia;Paris, 119 rue Convention;Retraité;INCHANGE;
+1431;Boyer ;Marc;75010 Paris, 102 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1432;Legrand;Hugo;Paris, 14 rue Belgrand;Etudiant;INCHANGE;
+1433;DUBOIS;Jules;Paris, 947 rue Inconnue;Agriculteur;INCHANGE;
+1434;Brun;;Paris, 41 rue Montorgueil;Retraité;INCHANGE;
+1435;Leroux;Julie;Paris, 133 rue Mouffetard;Agriculteur;INCHANGE;
+1436;Brunet;Yasmine;PARIS, 34 RUE COURCELLES;?;INCHANGE;
+1437;Gautier;Emma;Paris, 936 rue Inconnue;Cadre;INCHANGE;
+1438;Gautier;Sébastien;75010 Paris, 14 rue Blanche;Retraité;INCHANGE;
+1439;Olivier;Marc;Paris, 118 rue Lepic;Agriculteur;INCHANGE;
+1440;Fontaine;Hugo;Paris, 113 rue Courcelles;Ouvrier;INCHANGE;
+1441;Gauthier;;Paris,69 rue Parmentier;EMPLOYE;INCHANGE;
+1442;Hubert;Lena;17 rue Montorgueil;Artisan / Commerçant;INCHANGE;
+1443;MULLER;Samir;Paris, 122 rue Oberkampf;EMPLOYE;INCHANGE;
+1444;Lemaire;;Paris, 2 rue Belgrand;EMPLOYE;INCHANGE;
+1445;Fournier;Thomas;Paris, 94 rue Menilmontant;Cadre;INCHANGE;
+1446;Leclercq;Bilal;Paris, 12 rue Broca;Prof. interm.;INCHANGE;
+1447;Noel;Gabriel;Paris, 73 rue Montorgueil;employé ;INCHANGE;
+1448;Simon;Jade;Paris, 105 rue Saint-Denis;Agriculteur;INCHANGE;
+1449;Fabre;Marc;Paris, 34 rue Saint-Denis;Etudiant;INCHANGE;
+1450;Laurent;Laura;Paris, 67 rue Oberkampf;Cadre;INCHANGE;
+1451;Bertrand;Léa;Paris, 7 rue Rivoli bis;Employé;INCHANGE;
+1452;Richard;Clara;Paris, 110 rue Bl4Nche bis;cadre;INCHANGE;
+1453;Roussel;Inès;Paris;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1454;Mariu;Lucas;Paris, 147 rue Belgrand;Cadre;INCHANGE;
+1455;Benoit;Paul;Paris, 407 rue Inconnue;Cadre;INCHANGE;
+1456;Meuniee;Rose;Paris, 117 rue Courcelles;employé ;INCHANGE;
+1457;Robert;Lucas;Paris, 148 rue Beaubourg;Agriculteur;INCHANGE;
+1458;Hubert;Louise;PARIS, 81 RUE OBERKAMPF;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1459;Legrand;;17 rue Vaugirard;Employé;INCHANGE;
+1460;Brunet;Chloé;Paris, 35 rue Vaugirard;Commerçant / Artisan;INCHANGE;
+1461;Garnier;Alice;Paris, 986 rue Inconnue;Prof. interm.;INCHANGE;
+1462;Mercier;Nathalie;Paris, 365 rue Inconnue;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1463;Petit;;Paris, 122 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1464;Laurent;Bilal;Paris, 735 rue Inconnue;Prof. interm.;INCHANGE;
+1465;Fabri;Lina;Paris, 91 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1466;Michel;Lucas;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+1467;Leroy;Zoé;3 rue Convention;?;INCHANGE;
+1468;Perrin;Camille;Paris, 112 rue Turbigo;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+1469;Leclerc;Eva;Paris, 108 rue Convention;cadres et professions intellectuelles supérieures;INCHANGE;
+1470;Rousseau;Inaya;Paris, 354 rue Inconnue;Employé;INCHANGE;
+1471;Gerard;Eva;Paris, 611 rue Inconnue;Artisan / Commerçant;INCHANGE;
+1472;Morin;Mehdi;Paris, 66 rue Oberkampf;Employé;INCHANGE;
+1473;Noel;Lena;118 rue Lepic;ouvrier.;INCHANGE;
+1474;Dubois;Lola;Paris, 74 rue Blanche;Retraité;INCHANGE;
+1475;Marie;Lena;;Ouvrier;A_VERIFIER;Adresse absente, non reconstituable
+1476;Girard;Isabelle;Paris, 83 rue Saint-Denis;Agriculteur;INCHANGE;
+1477;Caron;Yasmine;Paris, 147 rue Oberkampf;employé ;INCHANGE;
+1478;Barbier ;Rose;77 rue Oberkampf;employé ;INCHANGE;
+1479;Robero;Karim;Paris, 22 rue Belgrand;Agriculteur;INCHANGE;
+1480;Picard;Samir;Paris, 907 rue Inconnue;Ouvrier;INCHANGE;
+1481;Picard;Inès;Paris;ouvrier.;INCHANGE;
+1482;MARTIN;Amélie;Paris, 554 rue Inconnue;Employé;INCHANGE;
+1483;Renard;Aicha;142 rue Turbigo;EMPLOYE;INCHANGE;
+1484;Gerard;Yasmine;PARIS, 75 RUE BELGRAND;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1485;Fernandez;Alice;PARIS, 62 RUE PARMENTIER;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1486;MARTIN;;Paris, 7 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1487;Rey;Camille;Paris, 144 rue Grenelle;employé ;INCHANGE;
+1488;Pierre;Aicha;Paris, 135 rue Blanche;ouvrier.;INCHANGE;
+1489;Dufour;Amélie;Paris, 79 rue Courcelles;cadre;INCHANGE;
+1490;Leclercq ;Aicha;Paris, 122 rue Oberkampf;Artisan / Commerçant;INCHANGE;
+1491;Leclerc;Nassim;Paris, 9 rue Arthur Groussier;Commerçant / Artisan;INCHANGE;
+1492;Gerard ;Clara;Paris, 132 rue Arthur Groussier;?;INCHANGE;
+1493;lefevre;Lena;Paris, 31 rue Beaubourg;Retraité;INCHANGE;
+1494;Masson;Camille;Paris, 48 rue Beaubourg;Agriculteur;INCHANGE;
+1495;Perez ;Maya;115 rue Mouffetard;Agriculteur;INCHANGE;
+1496;Dumont;Pierre;;cadre;A_VERIFIER;Adresse absente, non reconstituable
+1497;Bertrand;Julie;Paris, 118 rue Blanche bis;Artisan / Commerçant;INCHANGE;
+1498;Vincene;Louis;Paris, 17 rue Turbigo;Professions intermédiaires;INCHANGE;
+1499;Picard;Lena;Paris, 70 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1500;Francois;Clara;Paris, 96 rue Menilmontant;Artisan / Commerçant;INCHANGE;
+1501;Michel;Arthur;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+1502;robert;Sébastien;Paris, 450 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1503;Martinez;Pierre;90 rue Vaugirard;cadre;INCHANGE;
+1504;Dupuis;Emma;Paris, 33 rue Menilmontant;Etudiant;INCHANGE;
+1505;Richard;Lola;Paris, 2 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1506;Bernard;;Paris, 27 rue Ordener;employé ;INCHANGE;
+1507;Gerard;Yanis;Paris, 113 rue Oberkampf bis;Cadre;INCHANGE;
+1508;lemaire;Louis;Paris, 53 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1509;Blanchard;Emma;Paris;Professions intermédiaires;INCHANGE;
+1510;Philippe;Mehdi;Paris, 30 rue Lepic;Artisan / Commerçant;INCHANGE;
+1511;Roger;Isabelle;Paris, 66 rue Turbigo;?;INCHANGE;
+1512;Duvau;Rose;Paris, 327 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1513;LEROY;Aicha;Paris, 26 rue Blanche;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1514;Vincent;Aicha;;Retraité;A_VERIFIER;Adresse absente, non reconstituable
+1515;Marie;Sarah;;Etudiant;A_VERIFIER;Adresse absente, non reconstituable
+1516;Aubert;Louise;Paris,113 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1517;Dumonu;;Paris, 146 rue 4Rthur Groussier bis;Professions intermédiaires;INCHANGE;
+1518;Simoa;Lola;Paris, 571 rue Inconnue;Agriculteur;INCHANGE;
+1519;Caron;Rose;Paris, 86 rue Vaugirard;Employé;INCHANGE;
+1520;gautier;Nadia;PARIS, 7 RUE ORDENER;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1521;Renard;;Paris,34 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1522;Francois;Nadia;PARIS, 11 RUE MOUFFETARD;Ouvrier;INCHANGE;
+1523;Dubois;Sébastien;Paris, 8 rue Lepic;Professions intermédiaires;INCHANGE;
+1524;Lemaire;Sophie;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1525;Brun;Marc;Paris, 102 rue Parmentier;Etudiant;INCHANGE;
+1526;Pierre;Emma;Paris, 134 rue Beaubourg;Etudiant;INCHANGE;
+1527;Girard;Axel;Paris,142 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1528;Lemoine;Rose;Paris, 150 rue Arthur Groussier;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+1529;Richard;Pierre;Paris, 21 rue Saint-Denis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1530;Vincent;Sophie;Paris, 769 rue Inconnue;?;INCHANGE;
+1531;Meunier;Lola;Paris,112 rue Montorgueil;Agriculteur;INCHANGE;
+1532;Morin;;PARIS, 14 RUE OBERKAMPF;Artisan / Commerçant;INCHANGE;
+1533;renaud;Alice;Paris, 146 rue Beaubourg;Agriculteur;INCHANGE;
+1534;Olivier;Léa;Paris, 26 rue Parmentier;Agriculteur;INCHANGE;
+1535;fabre;;Paris, 149 rue Oberkampf;Ouvrier;INCHANGE;
+1536;Arnaud;Olivier;Paris, 107 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1537;Picard;Yasmine;Paris, 125 rue Lepic;Retraité;INCHANGE;
+1538;Roux;Nassim;Paris, 367 rue Inconnue;Agriculteur;INCHANGE;
+1539;Morel;Bilal;Paris, 832 rue Inconnue;employé ;INCHANGE;
+1540;Morel;Jade;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+1541;Roy;Karim;Paris, 696 rue Inconnue;employé ;INCHANGE;
+1542;Roussel;Thomas;Paris, 50 rue Saint-Denis bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1543;Lemoine;Hugo;75010 Paris, 13 rue Ordener;Professions intermédiaires;INCHANGE;
+1544;Vincent;;12 rue Lepic;Professions intermédiaires;INCHANGE;
+1545;Gauthier;Yanis;Paris, 533 rue Inconnue;EMPLOYE;INCHANGE;
+1546;Aubert;Samir;Paris, 52 rue Parmentier;cadre;INCHANGE;
+1547;Bernard;;Paris, 58 rue Ordener;employé ;INCHANGE;
+1548;Fabre;Gabriel;Paris, 139 rue 4Rthur Groussier;Ouvrier;INCHANGE;
+1549;Mathieu;Samir;Paris, 135 rue Montorgueil;?;INCHANGE;
+1550;Duval;Hugo;Paris, 116 rue Belhomme;Employé;INCHANGE;
+1551;Meunier;Julie;Paris, 62 rue Vaugirard;Professions intermédiaires;INCHANGE;
+1552;Morin;Ahmed;Paris, 145 rue Courcelles;?;INCHANGE;
+1553;HENRY;Nathalie;Paris, 45 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1554;perez;Alice;Paris, 142 rue Saint-Denis bis;Employé;INCHANGE;
+1555;MORIN;Romain;75010 Paris, 149 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1556;Guerin;Gabriel;PARIS, 117 RUE BELGRAND;Professions intermédiaires;INCHANGE;
+1557;Bourgeois;Romain;Paris, 136 rue Belhomme;Retraité;INCHANGE;
+1558;Richare;Nassim;Paris, 127 rue Belgrand;Agriculteur;INCHANGE;
+1559;MARTINEZ;Louise;Paris, 118 rue Grenelle;Prof. interm.;INCHANGE;
+1560;Gautier;Arthur;Paris, 61 rue Rivoli;employé ;INCHANGE;
+1561;BOYER;Laura;Paris, 122 rue Ordener;Etudiant;INCHANGE;
+1562;MASSON;Chloé;Paris, 6 rue Saint-Denis;Agriculteur;INCHANGE;
+1563;Chevalier;Yasmine;PARIS, 110 RUE ARTHUR GROUSSIER;Etudiant;INCHANGE;
+1564;Philippe;Paul;Paris,68 rue Grenelle;Prof. interm.;INCHANGE;
+1565;Roo;;Paris, 144 rue Grenelle;EMPLOYE;INCHANGE;
+1566;Bernard;Lina;Paris, 8 rue Arthur Groussier;Ouvrier;INCHANGE;
+1567;Lacroix;Sébastien;Paris, 376 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1568;Vidal;;;Employé;A_VERIFIER;Adresse absente, non reconstituable
+1569;Richard;Pierre;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1570;Vincent;Inès;Paris, 3 rue Grenelle;employé ;INCHANGE;
+1571;Garcia ;Emma;Paris;Commerçant / Artisan;INCHANGE;
+1572;Faure;Adam;Paris, 45 rue Convention;Retraité;INCHANGE;
+1573;ROUX;Aicha;26 rue Blanche;Prof. interm.;INCHANGE;
+1574;Clement;Yanis;9 rue Lepic;Professions intermédiaires;INCHANGE;
+1575;Perrin;Julie;Paris, 41 rue Belgrand;cadre;INCHANGE;
+1576;Faure;Adam;Paris,100 rue Ordener;Employé;INCHANGE;
+1577;Caron;Nathan;Paris, 91 rue Oberkampf bis;Cadre;INCHANGE;
+1578;Lefevre;Mehdi;75010 Paris, 34 rue Parmentier;Cadre;INCHANGE;
+1579;Lucas;Olivier;Paris, 90 rue Turbigo;Commerçant / Artisan;INCHANGE;
+1580;lacroix;;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+1581;MOREL;Sébastien;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+1582;Martin;Hugo;Paris, 102 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1583;Gerard;Julien;PARIS, 103 RUE BEAUBOURG;Etudiant;INCHANGE;
+1584;Meunier;Rayan;Paris, 61 rue Grenelle;Retraité;INCHANGE;
+1585;Thomas;Clara;Paris, 704 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1586;dupont;Camille;66 rue Turbigo;Prof. interm.;INCHANGE;
+1587;David;Idir;Paris, 61 rue Arthur Groussier;Professions intermédiaires;INCHANGE;
+1588;Olivier;Mehdi;Paris, 135 rue Beaubourg;Professions intermédiaires;INCHANGE;
+1589;bourgeois;;Paris, 75 rue Montorgueil;EMPLOYE;INCHANGE;
+1590;Muller;Rayan;Paris,30 rue Ordener;EMPLOYE;INCHANGE;
+1591;Lemaire;Camille;Paris, 37 rue Turbigo;ouvrier.;INCHANGE;
+1592;Fabre;Manon;Paris, 37 rue Belhomme;Agriculteur;INCHANGE;
+1593;Francois;Paul;Paris, 142 rue Turbigo bis;Prof. interm.;INCHANGE;
+1594;Garnier;Thomas;113 rue Blanche;Agriculteur;INCHANGE;
+1595;Roussel;Samir;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+1596;Marchand;Julie;Paris, 707 rue Inconnue;Retraité;INCHANGE;
+1597;Petit;Nathalie;Paris, 527 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+1598;Duval;Marion;Paris, 68 rue Convention;Cadre;INCHANGE;
+1599;Blanchard;Jade;Paris, 73 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1600;Girary;Aicha;Paris, 139 rue Beaubourg;Commerçant / Artisan;INCHANGE;
+1601;Thomas;Théo;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+1602;Duval;Enzo;PARIS, 20 RUE RIVOLI;Professions intermédiaires;INCHANGE;
+1603;Dufour;Marion;Paris, 11 rue Montorgueil bis;Prof. interm.;INCHANGE;
+1604;Blanc;;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+1605;Roche;Sarah;75010 Paris, 127 rue Vaugirard;?;INCHANGE;
+1606;Meyer;Sofia;Paris, 101 rue Saint-Denis;Prof. interm.;INCHANGE;
+1607;Roussel;;Paris, 74 rue Menilmontant;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1608;Dumont;Louise;Paris, 544 rue Inconnue;Ouvrier;INCHANGE;
+1609;Lemaire;Manon;22 rue Beaubourg;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1610;Michel;Ahmed;Paris, 12 rue Ordener;Employé;INCHANGE;
+1611;Giraud;Ahmed;Paris, 29 rue Convention;Cadre;INCHANGE;
+1612;Barbier;Nathalie;Paris, 909 rue Inconnue;Employé;INCHANGE;
+1613;Bertrand;Pierre;Paris, 21 rue Turbigo;Etudiant;INCHANGE;
+1614;Leclerc;Claire;Paris, 69 rue Belhomme;Employé;INCHANGE;
+1615;Richard;Inès;Paris;employé ;INCHANGE;
+1616;Muller;Inès;Paris, 97 rue Grenelle;EMPLOYE;INCHANGE;
+1617;Renaud;Paul;Paris, 44 rue Menilmontant;Prof. interm.;INCHANGE;
+1618;Moreau;Anna;Paris, 43 rue Arthur Groussier;ouvrier.;INCHANGE;
+1619;Moreau;Yanis;Paris, 79 rue Beaubourg;Agriculteur;INCHANGE;
+1620;Schmitt;;Paris, 50 rue Oberk4Mpf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1621;Brunet;Sofia;Paris, 20 rue Convention;Commerçant / Artisan;INCHANGE;
+1622;Lemoine;Alice;Paris, 118 rue Lepic bis;Cadre;INCHANGE;
+1623;JOLY;Eva;Paris, 66 rue Turbigo;cadres et professions intellectuelles supérieures;INCHANGE;
+1624;Roy;Adam;Paris, 428 rue Inconnue;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+1625;Leclercq;Lina;Paris, 136 rue Lepic;employé ;INCHANGE;
+1626;Gautier;;Paris, 115 rue Saint-Denis;Artisan / Commerçant;INCHANGE;
+1627;Legrand ;Jade;Paris,136 rue Belhomme;Prof. interm.;INCHANGE;
+1628;Picard;Thomas;Paris, 144 rue Mouffetard;Etudiant;INCHANGE;
+1629;Faure;Julien;Paris, 43 rue Beaubourg;Employé;INCHANGE;
+1630;Bertrand;Jules;Paris, 536 rue Inconnue;cadre;INCHANGE;
+1631;Renaud;;Paris, 769 rue Inconnue;Professions intermédiaires;INCHANGE;
+1632;Robert;Louise;Paris, 128 rue Belgrand;Agriculteur;INCHANGE;
+1633;Giraud;Jules;Paris, 46 rue Beaubourg;Agriculteur;INCHANGE;
+1634;Roger;Camille;;Artisan / Commerçant;A_VERIFIER;Adresse absente, non reconstituable
+1635;Lucas ;Ahmed;Paris, 60 rue Broca;EMPLOYE;INCHANGE;
+1636;Leroux;Sofia;Paris, 139 rue Parmentier;cadre;INCHANGE;
+1637;Garcia;Clara;Paris, 757 rue Inconnue;Retraité;INCHANGE;
+1638;Moreau;Sophie;Paris, 626 rue Inconnue;Cadre;INCHANGE;
+1639;Schmitt;Arthur;;Artisan / Commerçant;A_VERIFIER;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle | Adresse absente, non reconstituable
+1640;Renard;;Paris, 128 rue Belgrand;Etudiant;INCHANGE;
+1641;Gaillare;Chloé;Paris, 145 rue Parmentier;Etudiant;INCHANGE;
+1642;Lefebvre;;75010 Paris, 35 rue Vaugirard;Etudiant;INCHANGE;
+1643;Rey;Laura;Paris;Retraité;INCHANGE;
+1644;Hubert;Rose;Paris, 138 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1645;Simon;Enzo;Paris, 13 rue Broca;Employé;INCHANGE;
+1646;Robin;Aicha;Paris,116 rue Beaubourg;Etudiant;INCHANGE;
+1647;Lefebvre;Amélie;Paris, 127 rue Ordener;cadres et professions intellectuelles supérieures;INCHANGE;
+1648;Olivier;Rayan;PARIS, 15 RUE TURBIGO;Retraité;INCHANGE;
+1649;Fournier;Romain;Paris, 21 rue Saint-Denis;Retraité;INCHANGE;
+1650;Boyer;Enzo;Paris, 122 rue Rivoli;Professions intermédiaires;INCHANGE;
+1651;Picard;;Paris, 103 rue Beaubourg;Retraité;INCHANGE;
+1652;Mariu;Idir;Paris, 73 rue Blanche;Retraité;INCHANGE;
+1653;renard;Nathalie;75010 Paris, 21 rue Turbigo;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1654;Rousseau;Maya;Paris, 45 rue Parmentier bis;Commerçant / Artisan;INCHANGE;
+1655;Nicolas;Olivier;PARIS, 86 RUE MONTORGUEIL;Ouvrier;INCHANGE;
+1656;Renaud;Sofia;Paris, 53 rue Beaubourg;Artisan / Commerçant;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 2 traduit en libelle
+1657;Lacroix;;75010 Paris, 94 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1658;Morel;Théo;Paris, 116 rue Montorgueil;Professions intermédiaires;INCHANGE;
+1659;MARTIN;Hugo;Paris, 800 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1660;Renard;Manon;Paris, 26 rue Montorgueil;Artisan / Commerçant;INCHANGE;
+1661;Benoit ;Marion;Paris, 46 rue Ordener bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1662;Perez;Mehdi;75010 Paris, 29 rue Blanche;Employé;INCHANGE;
+1663;Meunier;Marion;Paris, 81 rue Belgrand;Employé;INCHANGE;
+1664;Mercier;;Paris, 34 rue Ordener bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1665;Michel;Adam;Paris, 45 rue Convention;Commerçant / Artisan;INCHANGE;
+1666;Chevalier;Mehdi;PARIS, 68 RUE LEPIC;Ouvrier;INCHANGE;
+1667;Fournier;Claire;Paris, 7 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1668;Masson;Nassim;Paris,116 rue Montorgueil;Ouvrier;INCHANGE;
+1669;Andre;Julie;Paris, 13 rue Convention;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+1670;Barbier;Marc;PARIS, 22 RUE CONVENTION;Employé;INCHANGE;
+1671;Arnaud;;Paris, 459 rue Inconnue;employé ;INCHANGE;
+1672;Guerin;;;Retraité;A_VERIFIER;Adresse absente, non reconstituable
+1673;francois;Axel;Paris,16 rue Rivoli;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1674;fournier;Nassim;Paris, 39 rue Courcelles;ouvrier.;INCHANGE;
+1675;Lambert;Aicha;PARIS, 116 RUE SAINT-DENIS;Artisan / Commerçant;INCHANGE;
+1676;Renaud;Yanis;Paris, 7 rue Oberkampf;Commerçant / Artisan;INCHANGE;
+1677;Garcia;Lina;Paris, 489 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1678;Vincent;Yanis;Paris, 93 rue Lepic;Employé;INCHANGE;
+1679;Martinez;Bilal;75010 Paris, 58 rue Mouffetard;Ouvrier;INCHANGE;
+1680;Roger;Rose;Paris,112 rue Turbigo;Cadre;INCHANGE;
+1681;Leroy;Théo;Paris, 145 rue Arthur Groussier;Agriculteur;INCHANGE;
+1682;Boyer;Julien;Paris, 17 rue Turbigo;Professions intermédiaires;INCHANGE;
+1683;Rolland;Lucas;60 rue Parmentier;?;INCHANGE;
+1684;Bonnet;Enzo;Paris, 907 rue Inconnue;Etudiant;INCHANGE;
+1685;Vinceni;Manon;Paris,113 rue Oberkampf;cadres et professions intellectuelles supérieures;INCHANGE;
+1686;lemaire;Sébastien;Paris, 66 rue Arthur Groussier;Ouvrier;INCHANGE;
+1687;Dufour;Chloé;Paris, 128 rue Beaubourg;Ouvrier;INCHANGE;
+1688;Mathieu;Clara;Paris, 68 rue Lepic;Cadre;INCHANGE;
+1689;Durand;Maya;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1690;Mercier;Maya;Paris,39 rue Menilmontant;cadre;INCHANGE;
+1691;Jean;Paul;Paris, 713 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1692;Roy;Nassim;Paris, 912 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+1693;Garnier;Gabriel;Paris, 88 rue Grenelle;?;INCHANGE;
+1694;Pierre;Nathalie;Paris, 62 rue Saint-Denis bis;Cadre;INCHANGE;
+1695;Aubert;Nassim;Paris, 150 rue Rivoli;Etudiant;INCHANGE;
+1696;Fontaine;Idir;Paris, 97 rue Belhomme;cadre;INCHANGE;
+1697;LACROIX;;Paris, 330 rue Inconnue;Retraité;INCHANGE;
+1698;Lucas;Adam;Paris,31 rue Beaubourg;Cadre;INCHANGE;
+1699;Jean;Rayan;Paris, 500 rue Inconnue;Professions intermédiaires;INCHANGE;
+1700;Moreau;Nathan;;ouvrier.;A_VERIFIER;Adresse absente, non reconstituable
+101481;Picard;Inè;Paris;ouvrier.;INCHANGE;
+100848;Noel;Sami;Paris,148 rue Vaugirard;Artisan / Commerçant;INCHANGE;
+100212;Dubois;Kari;PARIS, 128 RUE BEAUBOURG;?;INCHANGE;
+101455;BENOIT;Paul;Paris, 407 rue Inconnue;Cadre;INCHANGE;
+100326;OLIVIER;Isabelle;75010 Paris, 108 rue Parmentier;Retraité;INCHANGE;
+101596;MARCHAND;Julie;Paris, 707 rue Inconnue;Retraité;INCHANGE;
+100159;ARNAUD;Ahmed;Paris, 458 rue Inconnue;Retraité;INCHANGE;
+100347;CHEVALIER;Lola;Paris;Artisan / Commerçant;INCHANGE;
+101053;Lopez;Lol;Paris, 59 rue Courcelles;Agriculteur;INCHANGE;
+100325;BLANC;Antoine;;Cadre;A_VERIFIER;Adresse absente, non reconstituable
+100402;PICARD;Jade;Paris, 127 rue Broca;?;INCHANGE;
+100147;ANDRE;Mehdi;75010 Paris, 94 rue Ordener;Artisan / Commerçant;INCHANGE;
+101114;DAVID;Amélie;Paris, 80 rue Belgrand;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101489;Dufour;Améli;Paris, 79 rue Courcelles;cadre;INCHANGE;
+101360;Clement;Sophi;Paris, 132 rue Belhomme;Employé;INCHANGE;
+101196;GIRAUD;Julie;Paris, 113 rue Blanche;Professions intermédiaires;INCHANGE;
+100494;Francois ;Clar;Paris, 1 rue Belhomme;Cadre;INCHANGE;
+100262;Joly;Chlo;;ouvrier.;A_VERIFIER;Adresse absente, non reconstituable
+100130;Garnier;Raya;Paris, 84 rue Blanche;Prof. interm.;INCHANGE;
+101008;Renard;Romai;Paris, 691 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+101254;DUPUIS;Sofia;PARIS, 97 RUE BELHOMME;Professions intermédiaires;INCHANGE;
+100976;Simon;Aich;Paris, 90 rue Beaubourg bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100131;Duval;Inay;Paris, 85 rue Convention;Etudiant;INCHANGE;
+100494;FRANCOIS ;Clara;Paris, 1 rue Belhomme;Cadre;INCHANGE;
+100416;OLIVIEA;Alice;29 rue Arthur Groussier;Retraité;INCHANGE;
+100857;LEROUX;Nadia;Paris, 46 rue Ordener;Agriculteur;INCHANGE;
+101636;Leroux;Sofi;Paris, 139 rue Parmentier;cadre;INCHANGE;
+101259;MEUNIER;Jules;PARIS, 96 RUE BELHOMME;Ouvrier;INCHANGE;
+101486;MARTIN;;Paris, 7 rue Montorgueil;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100842;Petit;Antoin;Paris, 109 rue Vaugirard;Employé;INCHANGE;
+100396;SCHMITT;Aicha;75010 Paris, 16 rue Rivoli;Prof. interm.;INCHANGE;
+101128;robert;Sophi;Paris, 20 rue Convention;Cadre;INCHANGE;
+101015;Morin ;na;Paris, 808 rue Inconnue;Etudiant;INCHANGE;
+101291;JOLY;Rayan;Paris, 356 rue Inconnue;Prof. interm.;INCHANGE;
+100657;Roger;Nadi;Paris, 535 rue Inconnue;cadre;INCHANGE;
+101087;MOREAU;Nathalie;Paris, 131 rue Montorgueil;Professions intermédiaires;INCHANGE;
+101533;RENAUD;Alice;Paris, 146 rue Beaubourg;Agriculteur;INCHANGE;
+100498;Duval;Ada;;Professions intermédiaires;A_VERIFIER;Adresse absente, non reconstituable
+100536;BLANCHARD;Marc;Paris, 35 rue Montorgueil;Employé;INCHANGE;
+100108;GIRARD;Pierre;Paris, 468 rue Inconnue;Employé;INCHANGE;
+101569;RICHARD;Pierre;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+100521;Roy;Loui;Paris, 145 rue Courcelles;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100579;Francois;Thoma;Paris, 15 rue Oberkampf;Retraité;INCHANGE;
+101270;DUPUIS;Camille;Paris,134 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101026;Pierre;Sophi;Paris, 964 rue Inconnue;Etudiant;INCHANGE;
+100595;MOREAU;Len;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+101657;Lacroix;na;75010 Paris, 94 rue Ordener;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101465;Fabri;Lin;Paris, 91 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101358;NGUYEN;Louis;Paris;ouvrier.;INCHANGE;
+100725;Girard;Nathali;Paris, 594 rue Inconnue;Etudiant;INCHANGE;
+101247;PICARD;Sarah;Paris, 679 rue Inconnue;Etudiant;INCHANGE;
+100540;LEMOINE;Jade;Paris, 660 rue Inconnue;Ouvrier;INCHANGE;
+101400;Andre;Chlo;Paris, 794 rue Inconnue;EMPLOYE;INCHANGE;
+101326;Simon;Mano;Paris, 108 rue Lepic;Cadre;INCHANGE;
+101465;Fabri;Lin;Paris, 91 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100327;MARTINEZ;Nathalie;Paris, 80 rue Saint-Denis;?;INCHANGE;
+101666;CHEVALIER;Mehdi;PARIS, 68 RUE LEPIC;Ouvrier;INCHANGE;
+100810;MEYEY;Inaya;Paris, 78 rue Broca bis;EMPLOYE;INCHANGE;
+100076;FAURE;Sébastien;Paris, 678 rue Inconnue;Professions intermédiaires;INCHANGE;
+100206;Moreau;Luca;Paris, 6 rue Turbigo;Retraité;INCHANGE;
+101491;LECLERC;Nassim;Paris, 9 rue Arthur Groussier;Commerçant / Artisan;INCHANGE;
+101244;Lacroix;na;Paris, 665 rue Inconnue;Artisan / Commerçant;INCHANGE;
+101128;robert;Sophi;Paris, 20 rue Convention;Cadre;INCHANGE;
+101049;BONNET;Ahmed;Paris, 61 rue Beaubourg;Cadre;INCHANGE;
+100791;Masson;Jad;Paris, 2 rue Rivoli;?;INCHANGE;
+100177;Bourgeois ;Isabell;Paris, 680 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100168;BLANA;Manon;Paris, 111 rue Ordener;Commerçant / Artisan;INCHANGE;
+101180;ROCHE;Karim;PARIS, 128 RUE VAUGIRARD;Agriculteur;INCHANGE;
+100365;Perez;Sébastie;75010 Paris, 48 rue Oberkampf;Employé;INCHANGE;
+101008;RENARD;Romain;Paris, 691 rue Inconnue;cadres et professions intellectuelles supérieures;INCHANGE;
+100626;ROBIN;Samir;Paris, 595 rue Inconnue;Commerçant / Artisan;INCHANGE;
+100052;Roussel;Lol;Paris, 41 rue Montorgueil bis;Professions intermédiaires;INCHANGE;
+100604;HENRY;Sébastien;Paris, 106 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100955;Thomas;Yani;137 rue Mouffetard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101311;Faure ;Aich;Paris, 44 rue Montorgueil;Etudiant;INCHANGE;
+100840;REY;Yanis;Paris, 79 rue Ordener bis;employé ;INCHANGE;
+101676;Renaud;Yani;Paris, 7 rue Oberkampf;Commerçant / Artisan;INCHANGE;
+100050;BOYER;Claire;Paris, 100 rue Belhomme bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101401;Petia;Idi;Paris, 92 rue Saint-Denis;Commerçant / Artisan;INCHANGE;
+100511;PICARD;;Paris, 22 rue Belgrand;Etudiant;INCHANGE;
+100091;Arnaud;Idi;Paris, 820 rue Inconnue;Ouvrier;INCHANGE;
+101308;Marchand;May;Paris, 60 rue Saint-Denis;Etudiant;INCHANGE;
+101393;Vincent;Pierr;Paris, 125 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100349;LAURENT;Karim;Paris, 69 rue Convention;?;INCHANGE;
+101142;David;Sophi;Paris, 711 rue Inconnue;Prof. interm.;INCHANGE;
+100982;LEGRAND;;Paris, 73 rue Vaugirard;cadres et professions intellectuelles supérieures;INCHANGE;
+100439;Chevalier;Yani;Paris, 89 rue Menilmontant;Ouvrier;INCHANGE;
+100880;Gerard;Lol;Paris, 321 rue Inconnue;ouvrier.;INCHANGE;
+100567;CARON;Julie;Paris, 60 rue Blanche;Professions intermédiaires;INCHANGE;
+101693;Garnier;Gabrie;Paris, 88 rue Grenelle;?;INCHANGE;
+101546;AUBERT;Samir;Paris, 52 rue Parmentier;cadre;INCHANGE;
+100141;ROCHE;Lena;Paris, 713 rue Inconnue;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+100711;GAUTIEO;Pierre;Paris, 85 rue Rivoli;Ouvrier;INCHANGE;
+100871;Nicolas;Isabell;Paris, 91 rue Broc4;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100792;Robio;Loui;Paris, 46 rue Ordener;Employé;INCHANGE;
+100050;Boyer;Clair;Paris, 100 rue Belhomme bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100777;Bernard;Mar;Paris, 135 rue Oberkampf;Etudiant;INCHANGE;
+101538;ROUX;Nassim;Paris, 367 rue Inconnue;Agriculteur;INCHANGE;
+101061;Francoie;Alic;75010 Paris, 87 rue Arthur Groussier;ouvrier.;INCHANGE;
+101286;CLEMENT;Inaya;Paris, 34 rue Convention bis;Ouvrier;INCHANGE;
+100024;Brun;Nathali;Paris, 73 rue Lepic;cadres et professions intellectuelles supérieures;INCHANGE;
+100067;PHILIPPE;Gabriel;Paris, 149 rue Montorgueil;Employé;INCHANGE;
+101267;MEYER;Zoé;Paris;cadres et professions intellectuelles supérieures;INCHANGE;
+101480;PICARD;Samir;Paris, 907 rue Inconnue;Ouvrier;INCHANGE;
+100806;Lefebvre;Sara;Paris, 117 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100448;CHEVALIER;Pierre;Paris, 605 rue Inconnue;Prof. interm.;INCHANGE;
+101208;GAILLARD;Zoé;Paris, 129 rue Saint-Denis bis;Cadre;INCHANGE;
+100636;GIRAUD;;Paris, 143 rue Ordener;Professions intermédiaires;INCHANGE;
+100779;Rolland;Sami;Paris, 138 rue Courcelles;Ouvrier;INCHANGE;
+100926;BARBIER;Paul;6 rue Saint-Denis;employé ;INCHANGE;
+100608;FOURNIER;;Paris,144 rue Beaubourg;?;INCHANGE;
+100219;PIERRE;Amélie;Paris, 36 rue Vaugirard;?;INCHANGE;
+101185;LEROY;Louise;Paris, 61 rue Beaubourg;Employé;INCHANGE;
+101443;MULLER;Sami;Paris, 122 rue Oberkampf;EMPLOYE;INCHANGE;
+100362;GARNIER;Karim;75010 Paris, 134 rue Mouffetard;Cadre;INCHANGE;
+100389;Nguyen;Raya;Paris, 808 rue Inconnue;Retraité;INCHANGE;
+100779;Rolland;Sami;Paris, 138 rue Courcelles;Ouvrier;INCHANGE;
+100987;Leroy;Sébastie;;Agriculteur;A_VERIFIER;Adresse absente, non reconstituable
+100059;Richard;Aich;Paris, 823 rue Inconnue;Commerçant / Artisan;INCHANGE;
+100125;SIMON;Nassim;Paris, 530 rue Inconnue;cadre;INCHANGE;
+101333;MERCIER;;Paris, 7 rue Broca;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101504;DUPUIS;Emma;Paris, 33 rue Menilmontant;Etudiant;INCHANGE;
+100680;DUMONT;Julien;Paris, 69 rue Lepic bis;Agriculteur;INCHANGE;
+100370;PIERRE;Paul;Paris, 21 rue Arthur Groussier;Artisan / Commerçant;INCHANGE;
+101174;BENOIT ;Alice;Paris;ouvrier.;INCHANGE;
+101329;MATHIEU;Bilal;Paris, 647 rue Inconnue;cadre;INCHANGE;
+101273;Perrin;Lol;132 rue Menilmontant;Etudiant;INCHANGE;
+100649;MOREL;Axel;Paris, 788 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100333;Renard;Aich;Paris, 140 rue Belhomme;Cadre;INCHANGE;
+100692;Hubert;Luca;Paris, 26 rue Blanche;Ouvrier;INCHANGE;
+101505;RICHARD;Lola;Paris, 2 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100823;Denis;Antoin;Paris, 7 rue Ordener;Etudiant;INCHANGE;
+100416;OLIVIEA;Alice;29 rue Arthur Groussier;Retraité;INCHANGE;
+101418;PIERRE;Emma;;cadres et professions intellectuelles supérieures;A_VERIFIER;Adresse absente, non reconstituable
+100013;Philippe;Emm;Paris, 141 rue Menilmontant;cadre;INCHANGE;
+101661;BENOIT ;Marion;Paris, 46 rue Ordener bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100097;FRANCOIS;Camille;Paris,41 rue Parmentier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100073;Perez;Laur;Paris, 68 rue Convention;Cadre;INCHANGE;
+101586;dupont;Camill;66 rue Turbigo;Prof. interm.;INCHANGE;
+100042;Robert ;Inè;75010 Paris, 118 rue Rivoli;Commerçant / Artisan;INCHANGE;
+100179;Lucas;Enz;Paris, 15 rue Courcelles;Agriculteur;INCHANGE;
+100067;Philippe;Gabrie;Paris, 149 rue Montorgueil;Employé;INCHANGE;
+101524;Lemaire;Sophi;Paris;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100801;DUMONT;Karim;Paris, 38 rue Turbigo;Commerçant / Artisan;INCHANGE;
+101148;MARTINEZ;Rose;Paris, 136 rue Blanche;Artisan / Commerçant;INCHANGE;
+101499;Picard;Len;Paris, 70 rue Oberkampf;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101396;Andre;Enz;PARIS, 11 RUE LEPIC;?;INCHANGE;
+101470;ROUSSEAU;Inaya;Paris, 354 rue Inconnue;Employé;INCHANGE;
+100616;NGUYEN;Mehdi;Paris, 129 rue Rivoli;Ouvrier;INCHANGE;
+100161;VIDAL;Laura;Paris,117 rue Arthur Groussier;Artisan / Commerçant;INCHANGE;
+100004;DUVAL;Adam;Paris, 58 rue Ordener;Agriculteur;INCHANGE;
+101612;Barbier;Nathali;Paris, 909 rue Inconnue;Employé;INCHANGE;
+100207;Picard;Améli;Paris, 39 rue Arthur Groussier;Employé;INCHANGE;
+100608;FOURNIER;;Paris,144 rue Beaubourg;?;INCHANGE;
+100272;GAILLARD ;Louis;Paris, 131 rue Saint-Denis;employé ;INCHANGE;
+101638;MOREAU;Sophie;Paris, 626 rue Inconnue;Cadre;INCHANGE;
+100231;GIRAUD;Sophie;Paris, 26 rue Montorgueil;?;INCHANGE;
+100413;CHEVALIER;Pierre;Paris, 53 rue Courcelles;Ouvrier;INCHANGE;
+100832;Vidau;Sophi;Paris, 69 rue Menilmontant;Commerçant / Artisan;INCHANGE;
+100640;DURAND ;Nathan;Paris, 82 rue Broca;Agriculteur;INCHANGE;
+100404;RENARD;Hugo;51 rue Montorgueil;Cadre;INCHANGE;
+100726;Joly;Alic;Paris, 117 rue Lepic;employé ;INCHANGE;
+101100;Philippe;Yani;75010 Paris, 98 rue Mouffetard;Ouvrier;INCHANGE;
+100756;LEFEBVRE ;Camille;101 rue Convention;Retraité;INCHANGE;
+101178;ROBERT;Claire;Paris, 62 rue Courcelles;?;INCHANGE;
+101421;Moreau;Zo;6 rue Arthur Groussier;?;INCHANGE;
+101029;PERRIN;Hugo;46 rue Montorgueil;Ouvrier;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 6 traduit en libelle
+101128;robert;Sophi;Paris, 20 rue Convention;Cadre;INCHANGE;
+100806;LEFEBVRE;Sarah;Paris, 117 rue Lepic;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100485;rousseau;Enz;Paris, 54 rue Parmentier bis;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100071;Martin;Sophi;Paris, 326 rue Inconnue;Prof. interm.;INCHANGE;
+101299;OLIVIER;Gabriel;Paris, 81 rue V4Ugirard;cadre;INCHANGE;
+100912;Perrin;Idi;Paris, 50 rue Rivoli;Employé;INCHANGE;
+101075;Dumas;Gabrie;Paris, 96 rue Belgr4Nd bis;cadre;INCHANGE;
+100531;Leclerc;Zo;Paris, 150 rue Arthur Groussier;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100095;Fernandez;Loui;Paris, 486 rue Inconnue;Retraité;INCHANGE;
+100353;DUVAL;Clara;Paris, 116 rue Menilmontant;Artisan / Commerçant;INCHANGE;
+100346;Fontaine;Pierr;Paris, 16 rue Belhomme;Cadre;INCHANGE;
+100759;DENIS;Sébastien;Paris, 110 rue Menilmontant;Retraité;INCHANGE;
+100614;BRUN;;Paris, 13 rue Ordener bis;EMPLOYE;INCHANGE;
+101504;DUPUIS;Emma;Paris, 33 rue Menilmontant;Etudiant;INCHANGE;
+101212;Durand;Mario;86 rue Vaugirard;Ouvrier;INCHANGE;
+100988;Philippe;Aich;Paris, 119 rue Broca;Retraité;INCHANGE;
+101025;hubert;Bila;Paris;ouvrier.;INCHANGE;
+100410;ANDRE;Claire;Paris, 60 rue Blanche;employé ;INCHANGE;
+100787;LECLERCQ;Sofia;Paris, 76 rue Convention;cadre;INCHANGE;
+100340;Renaud;Isabell;Paris, 96 rue Belhomme;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101671;Arnaud;na;Paris, 459 rue Inconnue;employé ;INCHANGE;
+101254;Dupuis;Sofi;PARIS, 97 RUE BELHOMME;Professions intermédiaires;INCHANGE;
+101140;PICARD;Samir;Paris, 805 rue Inconnue;Agriculteur;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 1 traduit en libelle
+100775;Simon ;Yani;;EMPLOYE;A_VERIFIER;Adresse absente, non reconstituable
+101185;LEROY;Louise;Paris, 61 rue Beaubourg;Employé;INCHANGE;
+100719;legrand;Sophi;Paris, 94 rue Broca;cadres et professions intellectuelles supérieures;INCHANGE;
+100182;Philippe;Nathali;Paris, 37 rue Rivoli bis;?;INCHANGE;
+101246;ROUSSEL;Pierre;Paris, 13 rue Convention;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100600;BRUNET;Ahmed;PARIS, 83 RUE COURCELLES;cadre;INCHANGE;
+100949;ROBERT;;Paris, 969 rue Inconnue;Artisan / Commerçant;INCHANGE;
+101482;MARTIN;Améli;Paris, 554 rue Inconnue;Employé;INCHANGE;
+101249;HENRY;Paul;Paris, 43 rue Parmentier;Retraité;INCHANGE;
+100017;Noel;Juli;PARIS, 29 RUE BLANCHE;Retraité;INCHANGE;
+100906;fournier;Mano;Paris, 6 rue Mouffetard;Artisan / Commerçant;INCHANGE;
+100503;NICOLAS;;Paris, 12 rue Beaubourg;cadre;INCHANGE;
+101491;LECLERC;Nassim;Paris, 9 rue Arthur Groussier;Commerçant / Artisan;INCHANGE;
+100133;ROBERE;Aicha;Paris, 87 rue Montorgueil;Ouvrier;INCHANGE;
+100957;BLANC;Sofia;Paris, 88 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101254;Dupuis;Sofi;PARIS, 97 RUE BELHOMME;Professions intermédiaires;INCHANGE;
+100098;LAMBERT;Karim;Paris, 135 rue Vaugirard;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100274;Muller;na;Paris, 118 rue Lepic bis;Professions intermédiaires;INCHANGE;
+100435;Mercier;Mar;Paris, 104 rue Belgrand;Prof. interm.;INCHANGE;
+100523;simon;Enz;Paris, 529 rue Inconnue;cadre;INCHANGE;
+101260;BARBIER;Antoine;Paris, 34 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100473;LEFEVRE;Rayan;75010 Paris, 42 rue Blanche;Cadre;INCHANGE;
+101025;hubert;Bila;Paris;ouvrier.;INCHANGE;
+100044;DENIS;Enzo;Paris;Employé;INCHANGE;
+100666;Caron;Inè;Paris, 692 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101170;LEROUX;Emma;75010 Paris, 67 rue Blanche;Professions intermédiaires;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 4 traduit en libelle
+101503;MARTINEZ;Pierre;90 rue Vaugirard;cadre;INCHANGE;
+100909;PHILIPPE;Marc;Paris, 319 rue Inconnue;Cadre;INCHANGE;
+101259;MEUNIER;Jules;PARIS, 96 RUE BELHOMME;Ouvrier;INCHANGE;
+100163;Martin;Len;Paris, 110 rue Vaugirard;employé ;INCHANGE;
+100639;BERTRAND;;Paris, 978 rue Inconnue;cadre;INCHANGE;
+100611;Barbier;na;Paris, 150 rue Menilmontant;EMPLOYE;INCHANGE;
+100871;NICOLAS;Isabelle;Paris, 91 rue Broc4;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+101091;Francois;Aich;;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry | Adresse absente, non reconstituable
+100271;Mercier;Pau;Paris, 61 rue Grenelle;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100666;CARON;Inès;Paris, 692 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100548;SIMON;;PARIS, 54 RUE PARMENTIER;?;INCHANGE;
+100369;MARIE;;Paris, 493 rue Inconnue;;A_VERIFIER;CSP absente, personne introuvable dans Population_Evry
+100130;Garnier;Raya;Paris, 84 rue Blanche;Prof. interm.;INCHANGE;
+100841;Renaui;Mano;75010 Paris, 33 rue Menilmontant;Ouvrier;INCHANGE;
+100795;GAUTHIER;Chloé;75010 Paris, 102 rue Ordener;cadres et professions intellectuelles supérieures;INCHANGE;
+100255;Martinez;Gabrie;Paris, 106 rue Grenelle;Professions intermédiaires;INCHANGE;
+100149;MARTINEZ;;75010 Paris, 56 rue Parmentier;Ouvrier;INCHANGE;
+101467;Leroy;Zo;3 rue Convention;?;INCHANGE;
+100674;RENAUD;Maya;Paris, 95 rue Menilmontant;Cadre;ESTIME;CSP reprise de Population_Evry (meme nom et prenom) : code 3 traduit en libelle
+100301;ROUSSEL;Olivier;Paris, 108 rue Rivoli;Professions intermédiaires;INCHANGE;
+101306;Gautier;Yasmin;Paris, 450 rue Inconnue;Employé;INCHANGE;

@@ -1,0 +1,1930 @@
+ID_Personne;Nom;Prénom;Adresse;CSP;nb_occurrences;nb_supprimes;statut;detail
+AndAnn;Andre;Anna;Evry-Courcouronnes, 91000, 310 square La Bruyère;7.0;1;0;INCHANGE;
+AndChl;Andre;Chloé;Evry-Courcouronnes, 91000, 372 Boulevard Aguado;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AndChlx;Andre;Chloé;Evry-Courcouronnes, 91000, 372 Boulevard Aguado;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AndIna;Andre;Inaya;;7.0;1;0;INCHANGE;
+AndJad;Andre;Jade;;1.0;1;0;INCHANGE;
+AndJul;Andre;Julien;Evry-Courcouronnes, 91000, 336 Square Gutenberg;7.0;1;0;INCHANGE;
+AndJul1;Andre;Julie;;1.0;1;0;INCHANGE;
+AndLin;Andre;Lina;Evry-Courcouronnes, 91000, 330 place George Washington;99.0;1;0;INCHANGE;
+AndNad;Andre;Nadia;Evry-Courcouronnes, 91000, 348 rue Voltaire;2.0;1;0;INCHANGE;
+AndNas;Andre;Nassim;;9.0;1;0;INCHANGE;
+AndNat;Andre;Nathan;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;0.0;1;0;INCHANGE;
+AndNatx;andre;Nathan;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;0.0;1;0;INCHANGE;
+AndOli;Andre;Olivier;Evry-Courcouronnes, 391 rue Pablo Picasso;5.0;1;0;INCHANGE;
+AndPau;Andre;Paul;Evry-Courcouronnes, 56 rue du Champtier;7.0;1;0;INCHANGE;
+AndYas;Andre;Yasmine;Evry-Courcouronnes, 91000, 200 rue Voltaire;6.0;1;0;INCHANGE;
+AndYas1;Andre;Yasmine;Evry-Courcouronnes, 91000, 341 allée Pablo Neruda;0.0;1;0;INCHANGE;
+ArnAda;Arnaud;Adam;Evry-Courcouronnes, 91000, 308 allée Pablo Neruda;7.0;1;0;INCHANGE;
+ArnCam;Arnaud;Camille;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ArnCam1;Arnaud;Camille;Evry;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ArnCamx;arnaud;Camille;Evry;1.0;1;0;INCHANGE;
+ArnCla;Arnaud;Claire;Evry-Courcouronnes, 91000, 309 square La Bruyère;;1;0;INCHANGE;
+ArnEmm;Arnaud;Emma;EVRY-COURCOURONNES, 91000, 355 RUE VOLTAIRE;7.0;1;0;INCHANGE;
+ArnLau;Arnaud;Laura;EVRY-COURCOURONNES, 91000, 81 RUE DU CHAMPTIER;2.0;1;0;INCHANGE;
+ArnLin;Arnaud;Lina;Evry-Courcouronnes, 319 square Jacques Prévert;0.0;1;0;INCHANGE;
+ArnLol;Arnaud;Lola;Evry-Courcouronnes, 91000, 242 square La Bruyère;9.0;1;0;INCHANGE;
+ArnLou;Arnaud;Louise;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+ArnLou1;Arnaud;Louise;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+ArnLou1x;Arnaud;Louise;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+ArnLou2;Arnaud;Louis;Evry-Courcouronnes, 91000, 167 Square La Bruyer;1.0;1;0;INCHANGE;
+ArnMan;Arnaud;Manon;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;6.0;1;0;INCHANGE;
+ArnMay;Arnaud;Maya;EVRY-COURCOURONNES, 91000, 63 SQUARE GUTENBERG;9.0;1;0;INCHANGE;
+ArnPau;Arnaud;Paul;Evry-Courcouronnes, 91000, 68 square Jacques Prévert;4.0;1;0;INCHANGE;
+ArnPie;Arnaud;Pierre;Evry-Courcouronnes, 91000, 30 square Jacques Prévert;1.0;1;0;INCHANGE;
+ArnSof;Arnaud;Sofia;Evry-Courcouronnes, 91000, 27 Boulevard Aguado;1.0;1;0;INCHANGE;
+ArnSéb;Arnaud;Sébastien;Evry-Courcouronnes, 91000, 270 Boulevard Aguado;7.0;1;0;INCHANGE;
+AubAic;Aubert;Aicha;Evry-Courcouronnes, 91000, 15 place George Washington;2.0;1;0;INCHANGE;
+AubAmé;Aubert;Amélie;Evry-Courcouronnes, 91000, 64 avenue du Lac;1.0;1;0;INCHANGE;
+AubChl;Aubert;Chloé;;;1;0;INCHANGE;
+AubChlx;aubert;Chloé;;;1;0;INCHANGE;
+AubGab;Aubert;Gabriel;;2.0;1;0;INCHANGE;
+AubHug;Aubert;Hugo;Evry-Courcouronnes, 91000, 175 R. Pablo Picasso;7.0;1;0;INCHANGE;
+AubJul;Aubert;Jules;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AubJul1;Aubert;Jules;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;99.0;1;0;INCHANGE;
+AubJul2;Aubert;Jules;;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AubJul3;Aubert;Julie;Evry-Courcouronnes, 91000, 386 square La Bruyère;0.0;1;0;INCHANGE;
+AubMan;Aubert;Manon;Evry-Courcouronnes, 91000, 46 place George Washington;0.0;1;0;INCHANGE;
+AubMar;Aubert;Marc;;;1;0;INCHANGE;
+AubMeh;Aubert;Mehdi;Evry-Courcouronnes, 91000, 386 Square Gutenberg;2.0;1;0;INCHANGE;
+AubMeh1;Aubert;Mehdi;;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AubMeh1x;Aubert;Mehdi;;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+AubNat;Aubert;Nathan;;1.0;1;0;INCHANGE;
+AubPie;Aubert;Pierre;Evry-Courcouronnes, 91000, 139 rue Voltaire;7.0;1;0;INCHANGE;
+AubSop;Aubert;Sophie;EVRY-COURCOURONNES, 91000, 218 RUE PABLO PICASS;4.0;1;0;INCHANGE;
+AubSéb;Aubert;Sébastien;Evry;1.0;1;0;INCHANGE;
+AubZoé;Aubert;Zoé;Evry-Courcouronnes, 91000, 330 Boulevard Aguado;1.0;1;0;INCHANGE;
+BarAhm;Barbier;Ahmed;Evry-Courcouronnes, 91000, 127 rue Voltaire;9.0;1;0;INCHANGE;
+BarCam;Barbier;Camille;Evry-Courcouronnes, 91000, 141 allée Pablo Neruda;9.0;1;0;INCHANGE;
+BarCamx;barbier;Camille;Evry-Courcouronnes, 91000, 141 allée Pablo Neruda;9.0;1;0;INCHANGE;
+BarChl;Barbier;Chloé;Evry-Courcouronnes, 91000, 303 rue du Champtier;0.0;1;0;INCHANGE;
+BarCla;Barbier;Clara;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BarClax;Barbier;Clara;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BarEnz;Barbier;Enzo;Evry-Courcouronnes, 91000, 280 rue Voltaire;7.0;1;0;INCHANGE;
+BarGab;Barbier;Gabriel;Evry-Courcouronnes, 91000, 102 rue Pablo Picasso;6.0;1;0;INCHANGE;
+BarIna;Barbier;Inaya;EVRY-COURCOURONNES, 91000, 331 RUE DU CHAMPTIER;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BarInax;Barbier;Inaya;EVRY-COURCOURONNES, 91000, 331 RUE DU CHAMPTIER;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BarIsa;Barbier;Isabelle;Evry-Courcouronnes, 233 avenue du Lac;6.0;1;0;INCHANGE;
+BarJad;Barbier;Jade;;4.0;1;0;INCHANGE;
+BarJul;Barbier;Jules;Evry-Courcouronnes, 91000, 389 rue du Champtier;99.0;1;0;INCHANGE;
+BarLau;Barbier;Laura;Evry-Courcouronnes, 91000, 105 Square Gutenberg;99.0;1;0;INCHANGE;
+BarLaux;barbier;Laura;Evry-Courcouronnes, 91000, 105 Square Gutenberg;99.0;1;0;INCHANGE;
+BarLuc;Barbier;Lucas;Evry-Courcouronnes, 91000, 89 rue du Champtier;2.0;1;0;INCHANGE;
+BarLéa;Barbier;Léa;Evry-Courcouronnes, 91000, 269 place George Washington;5.0;1;0;INCHANGE;
+BarMay;Barbier;Maya;;1.0;1;0;INCHANGE;
+BarMeh;Barbier;Mehdi;Evry-Courcouronnes, 91000, 194 Boulevard Aguad;4.0;1;0;INCHANGE;
+BarNad;Barbier;Nadia;Evry-Courcouronnes, 91000, 153 place George Washington;4.0;1;0;INCHANGE;
+BarNat;Barbier;Nathan;Evry-Courcouronnes, 91000, 27 allée Pablo Neruda;2.0;1;0;INCHANGE;
+BarSam;Barbier;Samir;Evry-Courcouronnes, 91000, 142 Square Gutenberg;4.0;1;0;INCHANGE;
+BenAhm;Benoit;Ahmed;Evry-Courcouronnes, 91000, 160 square La Bruyère;5.0;1;0;INCHANGE;
+BenAhm1;Benoit;Ahmed;Evry-Courcouronnes, 91000, 92 allée Pablo Neruda;0.0;1;0;INCHANGE;
+BenAli;Benoit;Alice;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;9.0;1;0;INCHANGE;
+BenAmé;Benoit;Amélie;;5.0;1;0;INCHANGE;
+BenAmé1;Benoit;Amélie;Evry-Courcouronnes, 91000, 268 allée Pablo Neruda;0.0;1;0;INCHANGE;
+BenEmm;Benoit;Emma;Evry-Courcouronnes, 415 rue des Pyramides;2.0;1;0;INCHANGE;
+BenEmmx;benoit;Emma;Evry-Courcouronnes, 415 rue des Pyramides;2.0;1;0;INCHANGE;
+BenGab;Benoit;Gabriel;EVRY-COURCOURONNES, 91000, 11 RUE PABLO PICASSO;2.0;1;0;INCHANGE;
+BenIdi;Benoit;Idir;;5.0;1;0;INCHANGE;
+BenInè;Benoit;Inès;;6.0;1;0;INCHANGE;
+BenPie;Benoit;Pierre;Evry-Courcouronnes, 91000, 167 Square La Bruyer;0.0;1;0;INCHANGE;
+BenPiex;benoit;Pierre;Evry-Courcouronnes, 91000, 167 Square La Bruyer;0.0;1;0;INCHANGE;
+BenSam;Benoit;Samir;Evry-Courcouronnes, 91000, 230 square La Bruyère;4.0;1;0;INCHANGE;
+BenSar;Benoit;Sarah;Evry;6.0;1;0;INCHANGE;
+BenSar1;Benoit;Sarah;Evry-Courcouronnes, 91000, 78 allée Pablo Neruda;2.0;1;0;INCHANGE;
+BenSop;Benoit;Sophie;Evry-Courcouronnes, 91000, 149 avenue du Lac;3.0;1;0;INCHANGE;
+BenYas;Benoit;Yasmine;Evry-Courcouronnes, 91000, 53 rue Pablo Picasso;5.0;1;0;INCHANGE;
+BenZoé;Benoit;Zoé;EVRY-COURCOURONNES, 91000, 355 BOULEVARD AGUADO;6.0;1;0;INCHANGE;
+BerAhm;Bernard;Ahmed;;7.0;1;0;INCHANGE;
+BerAli;Bertrand;Alice;Evry-Courcouronnes, 91000, 330 Square Gutenberg;0.0;1;0;INCHANGE;
+BerAmé;Bernard;Amélie;Evry-Courcouronnes, 91000, 402 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+BerCla;Bernard;Claire;Evry;7.0;1;0;INCHANGE;
+BerCla1;Bernard;Clara;Evry-Courcouronnes, 91000, 386 rue des Pyramides;0.0;1;0;INCHANGE;
+BerEva;Bernard;Eva;;99.0;1;0;INCHANGE;
+BerHug;Bernard;Hugo;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;;1;0;INCHANGE;
+BerIdi;Bertrand;Idir;Evry;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BerIdix;Bertrand;Idir;Evry;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BerIna;Bernard;Inaya;Evry-Courcouronnes, 91000, 310 rue des Pyramides;6.0;1;0;INCHANGE;
+BerInè;Bertrand;Inès;Evry-Courcouronnes, 91000, 399 rue du Champtier;99.0;1;0;INCHANGE;
+BerIsa;Bertrand;Isabelle;Evry-Courcouronnes, 91000, 348 rue Voltaire;5.0;1;0;INCHANGE;
+BerJad;Bertrand;Jade;Evry;0.0;1;0;INCHANGE;
+BerJul;Bernard;Julien;Evry-Courcouronnes, 91000, 322 rue Voltaire;;1;0;INCHANGE;
+BerKar;Bertrand;Karim;Evry;4.0;1;0;INCHANGE;
+BerLau;Bertrand;Laura;Evry-Courcouronnes, 91000, 139 square Jacques Prévert;3.0;1;0;INCHANGE;
+BerLen;Bertrand;Lena;Evry;5.0;1;0;INCHANGE;
+BerLuc;Bernard;Lucas;Evry-Courcouronnes, 116 allée Pablo Neruda;1.0;1;0;INCHANGE;
+BerLéa;Bertrand;Léa;Evry-Courcouronnes, 91000, 13 square Jacques Prévert;4.0;1;0;INCHANGE;
+BerMan;Bertrand;Manon;Evry-Courcouronnes, 91000, 135 rue Pablo Picasso;7.0;1;0;INCHANGE;
+BerMar;Bertrand;Marion;Evry-Courcouronnes, 98 Square Gutenberg;6.0;1;0;INCHANGE;
+BerMay;Bertrand;Maya;Evry-Courcouronnes, 91000, 330 rue Voltaire;9.0;1;0;INCHANGE;
+BerMay1;Bertrand;Maya;Evry-Courcouronnes, 91000, 170 rue des Pyramides;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BerMay1x;Bertrand;Maya;Evry-Courcouronnes, 91000, 170 rue des Pyramides;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BerMay2;Bernard;Maya;Evry-Courcouronnes, 330 Square Gutenberg;99.0;1;0;INCHANGE;
+BerNat;Bernard;Nathalie;;2.0;1;0;INCHANGE;
+BerNat1;Bernard;Nathan;;7.0;1;0;INCHANGE;
+BerOli;Bernard;Olivier;;0.0;1;0;INCHANGE;
+BerPau;Bernard;Paul;EVRY-COURCOURONNES, 91000, 379 ALLÉE PABLO NERUDA;99.0;1;0;INCHANGE;
+BerPie;Bertrand;Pierre;EVRY-COURCOURONNES, 91000, 97 ALLÉE PABLO NERUDA;5.0;1;0;INCHANGE;
+BerSop;Bertrand;Sophie;EVRY-COURCOURONNES, 91000, 292 SQUARE GUTENBERG;;1;0;INCHANGE;
+BerSop1;Bertrand;Sophie;Evry-Courcouronnes, 91000, 214 square La Bruyère;9.0;1;0;INCHANGE;
+BerYas;Bernard;Yasmine;Evry;99.0;1;0;INCHANGE;
+BerZoé;Bernard;Zoé;Evry-Courcouronnes, 91000, 175 avenue du Lac;2.0;1;0;INCHANGE;
+BerZoé1;Bertrand;Zoé;Evry-Courcouronnes, 91000, 310 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+BlaAda;Blanchard;Adam;Evry-Courcouronnes, 91000, 171 rue du Champtier;5.0;1;0;INCHANGE;
+BlaAli;Blanc;Alice;Evry;6.0;1;0;INCHANGE;
+BlaAnt;Blanchard;Antoine;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaAntx;Blanchard;Antoine;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaCla;Blanchard;Clara;;0.0;1;0;INCHANGE;
+BlaCla1;Blanchard;Clara;Evry-Courcouronnes, 278 Allée des Champs Elysées;6.0;1;0;INCHANGE;
+BlaEnz;Blanchard;Enzo;Evry-Courcouronnes, 91000, 203 Square Gutenberg;7.0;1;0;INCHANGE;
+BlaGab;Blanc;Gabriel;Evry-Courcouronnes, 91000, 391 Boulevard Aguado;;1;0;INCHANGE;
+BlaGabx;blanc;Gabriel;Evry-Courcouronnes, 91000, 391 Boulevard Aguado;;1;0;INCHANGE;
+BlaHug;Blanchard;Hugo;Evry-Courcouronnes, 91000, 204 rue du Champtier;4.0;1;0;INCHANGE;
+BlaHug1;Blanchard;Hugo;Evry-Courcouronnes, 91000, 225 Allée des Champs Elysées;9.0;1;0;INCHANGE;
+BlaJul;Blanc;Julie;Evry;;1;0;INCHANGE;
+BlaJul1;Blanc;Julien;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaJul1x;Blanc;Julien;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaJul2;Blanc;Jules;;6.0;1;0;INCHANGE;
+BlaJul3;Blanchard;Julie;Evry-Courcouronnes, 91000, 208 place George Washington;5.0;1;0;INCHANGE;
+BlaJul4;Blanchard;Julien;EVRY-COURCOURONNES, 91000, 49 ALLEE PABLO NERUD;99.0;1;0;INCHANGE;
+BlaKar;Blanchard;Karim;;0.0;1;0;INCHANGE;
+BlaLau;Blanchard;Laura;Evry-Courcouronnes, 91000, 157 rue Voltaire;1.0;1;0;INCHANGE;
+BlaLin;Blanchard;Lina;EVRY-COURCOURONNES, 91000, 323 ALLÉE PABLO NERUDA;7.0;1;0;INCHANGE;
+BlaLin1;Blanchard;Lina;Evry-Courcouronnes, 91000, 150 rue du Champtier;5.0;1;0;INCHANGE;
+BlaLol;Blanc;Lola;Evry;1.0;1;0;INCHANGE;
+BlaLou;Blanc;Louise;;6.0;1;0;INCHANGE;
+BlaLou1;Blanchard;Louis;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4.0;1;0;INCHANGE;
+BlaLou2;Blanchard;Louise;;5.0;1;0;INCHANGE;
+BlaLuc;Blanchard;Lucas;Evry-Courcouronnes, 91000, 389 rue du Champtier;2.0;1;0;INCHANGE;
+BlaMan;Blanc;Manon;;4.0;1;0;INCHANGE;
+BlaMar;Blanchard;Marion;Evry-Courcouronnes, 91000, 8 square La Bruyère;3.0;1;0;INCHANGE;
+BlaMar1;Blanchard;Marc;Evry-Courcouronnes, 137 rue des Pyramides;3.0;1;0;INCHANGE;
+BlaMar2;Blanchard;Marion;Evry-Courcouronnes, 91000, 342 Square Gutenberg;;1;0;INCHANGE;
+BlaMar2x;blanchard;Marion;Evry-Courcouronnes, 91000, 342 Square Gutenberg;;1;0;INCHANGE;
+BlaMar3;Blanc;Marc;Evry-Courcouronnes, 91000, 54 avenue du Lac;9.0;1;0;INCHANGE;
+BlaMay;Blanc;Maya;EVRY-COURCOURONNES, 91000, 14 PLACE GEORGE WASHINGTON;6.0;1;0;INCHANGE;
+BlaMay1;Blanchard;Maya;Evry-Courcouronnes, 91000, 362 rue du Champtier;;1;0;INCHANGE;
+BlaMeh;Blanchard;Mehdi;Evry-Courcouronnes, 91000, 152 rue Voltaire;;1;0;INCHANGE;
+BlaNas;Blanchard;Nassim;Evry-Courcouronnes, 50 rue du Champtier;6.0;1;0;INCHANGE;
+BlaNat;Blanc;Nathan;Evry-Courcouronnes, 91000, 123 Square Gutenberg;99.0;1;0;INCHANGE;
+BlaNat1;Blanc;Nathan;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaNat1x;Blanc;Nathan;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaNat2;Blanchard;Nathan;Evry-Courcouronnes, 91000, 133 Rue Du Champtie;1.0;1;0;INCHANGE;
+BlaNat3;Blanchard;Nathalie;Evry-Courcouronnes, 48 rue Voltaire;5.0;1;0;INCHANGE;
+BlaOli;Blanc;Olivier;Evry-Courcouronnes, 91000, 172 allée Pablo Neruda;4.0;1;0;INCHANGE;
+BlaRay;Blanchard;Rayan;Evry-Courcouronnes, 295 rue du Champtier;2.0;1;0;INCHANGE;
+BlaSam;Blanc;Samir;Evry-Courcouronnes, 91000, 283 square Jacques Prévert;1.0;1;0;INCHANGE;
+BlaSar;Blanchard;Sarah;Evry-Courcouronnes, 91000, 157 rue Voltaire;6.0;1;0;INCHANGE;
+BlaSop;Blanc;Sophie;Evry-Courcouronnes, 91000, 267 avenue du Lac;;1;0;INCHANGE;
+BlaSop1;Blanc;Sophie;Evry-Courcouronnes, 91000, 133 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaSop1x;Blanc;Sophie;Evry-Courcouronnes, 91000, 133 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaTho;Blanc;Thomas;Evry-Courcouronnes, 91000, 57 rue Voltaire;7.0;1;0;INCHANGE;
+BlaTho1;Blanchard;Thomas;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaTho1x;Blanchard;Thomas;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaThé;Blanchard;Théo;Evry-Courcouronnes, 91000, 94 square Jacques Prévert;4.0;1;0;INCHANGE;
+BlaThé1;Blanchard;Théo;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaThé1x;Blanchard;Théo;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BlaYas;Blanchard;Yasmine;Evry-Courcouronnes, 296 square Jacques Prévert;6.0;1;0;INCHANGE;
+BlaZoé;Blanc;Zoé;Evry;2.0;1;0;INCHANGE;
+BonAnt;Bonnet;Antoine;Evry;2.0;1;0;INCHANGE;
+BonAxe;Bonnet;Axel;;7.0;1;0;INCHANGE;
+BonAxe1;Bonnet;Axel;Evry-Courcouronnes, 187 avenue du Lac;5.0;1;0;INCHANGE;
+BonAxe1x;bonnet;Axel;Evry-Courcouronnes, 187 avenue du Lac;5.0;1;0;INCHANGE;
+BonCla;Bonnet;Clara;;7.0;1;0;INCHANGE;
+BonCla1;Bonnet;Claire;Evry-Courcouronnes, 91000, 206 allée Pablo Neruda;6.0;1;0;INCHANGE;
+BonJul;Bonnet;Jules;;4.0;1;0;INCHANGE;
+BonJul1;Bonnet;Jules;Evry-Courcouronnes, 278 rue du Champtier;1.0;1;0;INCHANGE;
+BonLen;Bonnet;Lena;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BonLenx;Bonnet;Lena;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BonLou;Bonnet;Louis;;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BonLou1;Bonnet;Louis;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BonLoux;bonnet;Louis;;6.0;1;0;INCHANGE;
+BonLéa;Bonnet;Léa;Evry-Courcouronnes, 91000, 342 Square Gutenberg;2.0;1;0;INCHANGE;
+BonMeh;Bonnet;Mehdi;Evry-Courcouronnes, 99 rue Voltaire;6.0;1;0;INCHANGE;
+BonMeh1;Bonnet;Mehdi;Evry-Courcouronnes, 91000, 331 square Jacques Prévert;2.0;1;0;INCHANGE;
+BonRom;Bonnet;Romain;EVRY-COURCOURONNES, 91000, 162 RUE VOLTAIRE;5.0;1;0;INCHANGE;
+BonRom1;Bonnet;Romain;Evry-Courcouronnes, 91000, 105 rue du Champtier;3.0;1;0;INCHANGE;
+BonSof;Bonnet;Sofia;Evry-Courcouronnes, 316 Square Gutenberg;99.0;1;0;INCHANGE;
+BonSop;Bonnet;Sophie;Evry-Courcouronnes, 91000, 167 rue Voltaire;5.0;1;0;INCHANGE;
+BonSop1;Bonnet;Sophie;Evry-Courcouronnes, 91000, 45 Square Gutenberg;99.0;1;0;INCHANGE;
+BonYas;Bonnet;Yasmine;Evry;99.0;1;0;INCHANGE;
+BouAda;Bourgeois;Adam;Evry-Courcouronnes, 237 avenue du Lac;1.0;1;0;INCHANGE;
+BouArt;Bourgeois;Arthur;;2.0;1;0;INCHANGE;
+BouChl;Bourgeois;Chloé;EVRY-COURCOURONNES, 91000, 123 SQUARE JACQUES PRÉVERT;;1;0;INCHANGE;
+BouEmm;Bourgeois;Emma;Evry-Courcouronnes, 91000, 16 rue des Pyramides;1.0;1;0;INCHANGE;
+BouEva;Bourgeois;Eva;Evry-Courcouronnes, 91000, 232 rue des Pyramides;0.0;1;0;INCHANGE;
+BouIdi;Bourgeois;Idir;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BouIdix;Bourgeois;Idir;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BouJul;Bourgeois;Jules;Evry-Courcouronnes, 91000, 73 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+BouKar;Bourgeois;Karim;Evry;9.0;1;0;INCHANGE;
+BouMeh;Bourgeois;Mehdi;Evry-Courcouronnes, 91000, 404 avenue du Lac;4.0;1;0;INCHANGE;
+BouNat;Bourgeois;Nathan;Evry-Courcouronnes, 91000, 150 rue du Champtier;1.0;1;0;INCHANGE;
+BouRom;Bourgeois;Romain;Evry;2.0;1;0;INCHANGE;
+BouSam;Bourgeois;Samir;;6.0;1;0;INCHANGE;
+BouYan;Bourgeois;Yanis;Evry-Courcouronnes, 91000, 35 rue Pablo Picasso;4.0;1;0;INCHANGE;
+BouYas;Bourgeois;Yasmine;Evry-Courcouronnes, 91000, 231 Boulevard Aguado;0.0;1;0;INCHANGE;
+BoyAxe;Boyer;Axel;EVRY-COURCOURONNES, 91000, 59 BOULEVARD AGUADO;5.0;1;0;INCHANGE;
+BoyCam;Boyer;Camille;Evry-Courcouronnes, 36 Square Gutenberg;0.0;1;0;INCHANGE;
+BoyCam1;Boyer;Camille;Evry-Courcouronnes, 102 rue Pablo Picasso;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BoyCam1x;Boyer;Camille;Evry-Courcouronnes, 102 rue Pablo Picasso;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BoyCamx;boyer;Camille;Evry-Courcouronnes, 36 Square Gutenberg;0.0;1;0;INCHANGE;
+BoyIsa;Boyer;Isabelle;EVRY-COURCOURONNES, 91000, 180 RUE DES PYRAMIDES;9.0;1;0;INCHANGE;
+BoyLol;Boyer;Lola;Evry-Courcouronnes, 91000, 239 place George Washington;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BoyLolx;Boyer;Lola;Evry-Courcouronnes, 91000, 239 place George Washington;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BoyPau;Boyer;Paul;Evry-Courcouronnes, 91000, 405 square Jacques Prévert;5.0;1;0;INCHANGE;
+BoyRos;Boyer;Rose;Evry-Courcouronnes, 295 rue du Champtier;0.0;1;0;INCHANGE;
+BoySar;Boyer;Sarah;Evry-Courcouronnes, 91000, 235 Allée des Champs Elysées;;1;0;INCHANGE;
+BoySar1;Boyer;Sarah;Evry;0.0;1;0;INCHANGE;
+BoySop;Boyer;Sophie;EVRY-COURCOURONNES, 91000, 328 SQUARE GUTENBERG;2.0;1;0;INCHANGE;
+BoyThé;Boyer;Théo;Evry-Courcouronnes, 91000, 140 rue du Champtier;5.0;1;0;INCHANGE;
+BoyZoé;Boyer;Zoé;;3.0;1;0;INCHANGE;
+BoyZoé1;Boyer;Zoé;Evry-Courcouronnes, 91000, 133 avenue du Lac;99.0;1;0;INCHANGE;
+BoyZoé1x;boyer;Zoé;Evry-Courcouronnes, 91000, 133 avenue du Lac;99.0;1;0;INCHANGE;
+BoyZoéx;boyer;Zoé;;3.0;1;0;INCHANGE;
+BruAli;Brun;Alice;;1.0;1;0;INCHANGE;
+BruAmé;Brunet;Amélie;Evry-Courcouronnes, 359 square La Bruyère;2.0;1;0;INCHANGE;
+BruAmé1;Brun;Amélie;Evry-Courcouronnes, 278 avenue du Lac;6.0;1;0;INCHANGE;
+BruAxe;Brunet;Axel;;0.0;1;0;INCHANGE;
+BruChl;Brun;Chloé;Evry-Courcouronnes, 91000, 306 rue du Champtier;0.0;1;0;INCHANGE;
+BruCla;Brun;Clara;Evry-Courcouronnes, 207 Square Gutenberg;5.0;1;0;INCHANGE;
+BruCla1;Brunet;Claire;Evry-Courcouronnes, 316 Square Gutenberg;6.0;1;0;INCHANGE;
+BruCla1x;brunet;Claire;Evry-Courcouronnes, 316 Square Gutenberg;6.0;1;0;INCHANGE;
+BruGab;Brun;Gabriel;Evry-Courcouronnes, 234 place George Washington;2.0;1;0;INCHANGE;
+BruHug;Brun;Hugo;Evry-Courcouronnes, 91000, 419 Square Gutenberg;99.0;1;0;INCHANGE;
+BruIdi;Brun;Idir;EVRY-COURCOURONNES, 91000, 61 SQUARE GUTENBERG;7.0;1;0;INCHANGE;
+BruIdi1;Brun;Idir;;2.0;1;0;INCHANGE;
+BruIdi2;Brunet;Idir;;6.0;1;0;INCHANGE;
+BruIna;Brunet;Inaya;Evry-Courcouronnes, 91000, 96 place George Washington;3.0;1;0;INCHANGE;
+BruIsa;Brun;Isabelle;EVRY-COURCOURONNES, 91000, 133 RUE PABLO PICASSO;;1;0;INCHANGE;
+BruJad;Brun;Jade;Evry-Courcouronnes, 133 allée Pablo Neruda;99.0;1;0;INCHANGE;
+BruLau;Brunet;Laura;Evry-Courcouronnes, 91000, 151 rue Voltaire;4.0;1;0;INCHANGE;
+BruLau1;Brunet;Laura;Evry-Courcouronnes, 91000, 33 Square La Bruyer;6.0;1;0;INCHANGE;
+BruLen;Brun;Lena;Evry-Courcouronnes, 91000, 149 avenue du Lac;9.0;1;0;INCHANGE;
+BruLen1;Brunet;Lena;Evry;1.0;1;0;INCHANGE;
+BruLol;Brunet;Lola;Evry-Courcouronnes, 91000, 282 rue Pablo Picasso;;1;0;INCHANGE;
+BruLol1;Brun;Lola;Evry-Courcouronnes, 81 square La Bruyère;1.0;1;0;INCHANGE;
+BruLol1x;brun;Lola;Evry-Courcouronnes, 81 square La Bruyère;1.0;1;0;INCHANGE;
+BruLol2;Brun;Lola;EVRY-COURCOURONNES, 91000, 346 ALLÉE DES CHAMPS ELYSÉES;9.0;1;0;INCHANGE;
+BruLuc;Brun;Lucas;Evry-Courcouronnes, 91000, 167 Square La Bruyer;99.0;1;0;INCHANGE;
+BruMay;Brun;Maya;;2.0;1;0;INCHANGE;
+BruOli;Brunet;Olivier;Evry-Courcouronnes, 91000, 165 rue Pablo Picasso;9.0;1;0;INCHANGE;
+BruRom;Brun;Romain;EVRY-COURCOURONNES, 91000, 379 SQUARE JACQUES PRÉVERT;0.0;1;0;INCHANGE;
+BruSof;Brun;Sofia;Evry-Courcouronnes, 91000, 62 avenue du Lac;9.0;1;0;INCHANGE;
+BruSop;Brunet;Sophie;;9.0;1;0;INCHANGE;
+BruSéb;Brun;Sébastien;;4.0;1;0;INCHANGE;
+BruTho;Brunet;Thomas;Evry-Courcouronnes, 91000, 124 allée Pablo Neruda;;1;0;INCHANGE;
+BruYan;Brun;Yanis;Evry-Courcouronnes, 91000, 86 square La Bruyère;5.0;1;0;INCHANGE;
+BruYan1;Brunet;Yanis;;6.0;1;0;INCHANGE;
+BruYan2;Brunet;Yanis;Evry-Courcouronnes, 91000, 197 rue Voltaire;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+BruYan2x;Brunet;Yanis;Evry-Courcouronnes, 91000, 197 rue Voltaire;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CarAmé;Caron;Amélie;Evry;3.0;1;0;INCHANGE;
+CarAnt;Caron;Antoine;;4.0;1;0;INCHANGE;
+CarBil;Caron;Bilal;Evry-Courcouronnes, 91000, 250 Square Gutenberg;2.0;1;0;INCHANGE;
+CarBil1;Caron;Bilal;Evry;2.0;1;0;INCHANGE;
+CarCam;Caron;Camille;EVRY-COURCOURONNES, 91000, 385 ALLÉE DES CHAMPS ELYSÉES;5.0;1;0;INCHANGE;
+CarCla;Caron;Clara;Evry-Courcouronnes, 241 Avenue Du La;9.0;1;0;INCHANGE;
+CarEva;Caron;Eva;Evry-Courcouronnes, 91000, 291 rue des Pyramides;;1;0;INCHANGE;
+CarEva1;Caron;Eva;Evry-Courcouronnes, 91000, 121 rue du Champtier;0.0;1;0;INCHANGE;
+CarJad;Caron;Jade;Evry-Courcouronnes, 81 square Jacques Prévert;3.0;1;0;INCHANGE;
+CarKar;Caron;Karim;Evry-Courcouronnes, 91000, 221 allée Pablo Neruda;7.0;1;0;INCHANGE;
+CarLau;Caron;Laura;Evry-Courcouronnes, 91000, 357 avenue du Lac;6.0;1;0;INCHANGE;
+CarLin;Caron;Lina;;;1;0;INCHANGE;
+CarLinx;caron;Lina;;;1;0;INCHANGE;
+CarNat;Caron;Nathan;Evry-Courcouronnes, 235 place George Washington;3.0;1;0;INCHANGE;
+CarPau;Caron;Paul;;4.0;1;0;INCHANGE;
+CarSop;Caron;Sophie;EVRY-COURCOURONNES, 91000, 167 PLACE GEORGE WASHINGTON;5.0;1;0;INCHANGE;
+CarThé;Caron;Théo;Evry-Courcouronnes, 91000, 352 place George Washington;2.0;1;0;INCHANGE;
+CarThéx;caron;Théo;Evry-Courcouronnes, 91000, 352 place George Washington;2.0;1;0;INCHANGE;
+CarYan;Caron;Yanis;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;5.0;1;0;INCHANGE;
+CarYas;Caron;Yasmine;;3.0;1;0;INCHANGE;
+CheAxe;Chevalier;Axel;Evry-Courcouronnes, 91000, 62 avenue du Lac;6.0;1;0;INCHANGE;
+CheCam;Chevalier;Camille;EVRY-COURCOURONNES, 91000, 373 PLACE GEORGE WASHINGTON;;1;0;INCHANGE;
+CheCam1;Chevalier;Camille;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CheCam1x;Chevalier;Camille;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CheChl;Chevalier;Chloé;;1.0;1;0;INCHANGE;
+CheCla;Chevalier;Claire;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CheClax;Chevalier;Claire;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CheGab;Chevalier;Gabriel;Evry-Courcouronnes, 91000, 358 Boulevard Aguado;3.0;1;0;INCHANGE;
+CheGab1;Chevalier;Gabriel;Evry-Courcouronnes, 91000, 23 place George Washington;5.0;1;0;INCHANGE;
+CheIsa;Chevalier;Isabelle;EVRY-COURCOURONNES, 91000, 98 R. DES PYRAMIDES;;1;0;INCHANGE;
+CheJad;Chevalier;Jade;;2.0;1;0;INCHANGE;
+CheKar;Chevalier;Karim;;5.0;1;0;INCHANGE;
+CheKar1;Chevalier;Karim;Evry-Courcouronnes, 16 avenue du Lac;9.0;1;0;INCHANGE;
+CheMan;Chevalier;Manon;Evry;99.0;1;0;INCHANGE;
+CheMan1;Chevalier;Manon;Evry-Courcouronnes, 91000, 108 place George Washington;99.0;1;0;INCHANGE;
+CheMay;Chevalier;Maya;Evry-Courcouronnes, 332 square Jacques Prévert;0.0;1;0;INCHANGE;
+ChePie;Chevalier;Pierre;EVRY-COURCOURONNES, 91000, 310 SQUARE LA BRUYÈRE;5.0;1;0;INCHANGE;
+CheRom;Chevalier;Romain;;1.0;1;0;INCHANGE;
+CheSof;Chevalier;Sofia;EVRY-COURCOURONNES, 91000, 367 RUE DU CHAMPTIER;99.0;1;0;INCHANGE;
+CheThé;Chevalier;Théo;Evry;5.0;1;0;INCHANGE;
+CleAli;Clement;Alice;Evry-Courcouronnes, 91000, 25 rue des Pyramides;7.0;1;0;INCHANGE;
+CleAlix;clement;Alice;Evry-Courcouronnes, 91000, 25 rue des Pyramides;7.0;1;0;INCHANGE;
+CleAnt;Clement;Antoine;Evry;;1;0;INCHANGE;
+CleAxe;Clement;Axel;Evry-Courcouronnes, 91000, 417 rue du Champtier;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CleAxex;Clement;Axel;Evry-Courcouronnes, 91000, 417 rue du Champtier;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+CleCam;Clement;Camille;;6.0;1;0;INCHANGE;
+CleHug;Clement;Hugo;Evry-Courcouronnes, 36 avenue du Lac;5.0;1;0;INCHANGE;
+CleIdi;Clement;Idir;Evry-Courcouronnes, 91000, 9 rue du Champtier;4.0;1;0;INCHANGE;
+CleJul;Clement;Julie;Evry-Courcouronnes, 91000, 296 place George Washington;6.0;1;0;INCHANGE;
+CleMar;Clement;Marion;Evry-Courcouronnes, 91000, 85 Allée des Champs Elysées;7.0;1;0;INCHANGE;
+CleNat;Clement;Nathan;Evry-Courcouronnes, 91000, 151 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+CleRom;Clement;Romain;Evry-Courcouronnes, 91000, 355 square Jacques Prévert;7.0;1;0;INCHANGE;
+CleYas;Clement;Yasmine;Evry-Courcouronnes, 372 avenue du Lac;7.0;1;0;INCHANGE;
+ColAda;Colin;Adam;Evry-Courcouronnes, 267 avenue du Lac;1.0;1;0;INCHANGE;
+ColArt;Colin;Arthur;Evry-Courcouronnes, 61 Square Gutenberg;0.0;1;0;INCHANGE;
+ColCla;Colin;Clara;Evry-Courcouronnes, 91000, 419 rue Voltaire;1.0;1;0;INCHANGE;
+ColEnz;Colin;Enzo;EVRY-COURCOURONNES, 91000, 229 RUE VOLTAIRE;6.0;1;0;INCHANGE;
+ColInè;Colin;Inès;Evry;0.0;1;0;INCHANGE;
+ColIsa;Colin;Isabelle;Evry-Courcouronnes, 91000, 346 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+ColJul;Colin;Julien;Evry-Courcouronnes, 91000, 11 rue Pablo Picasso;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ColJul1;Colin;Julien;Evry-Courcouronnes, 91000, 131 square La Bruyère;6.0;1;0;INCHANGE;
+ColJulx;Colin;Julien;Evry-Courcouronnes, 91000, 11 rue Pablo Picasso;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ColLau;Colin;Laura;;2.0;1;0;INCHANGE;
+ColLol;Colin;Lola;Evry-Courcouronnes, 91000, 268 Rue Voltair;5.0;1;0;INCHANGE;
+ColLou;Colin;Louis;;6.0;1;0;INCHANGE;
+ColLou1;Colin;Louis;Evry-Courcouronnes, 218 rue du Champtier;4.0;1;0;INCHANGE;
+ColLuc;Colin;Lucas;Evry-Courcouronnes, 91000, 23 place George Washington;0.0;1;0;INCHANGE;
+ColLéa;Colin;Léa;;4.0;1;0;INCHANGE;
+ColNad;Colin;Nadia;;1.0;1;0;INCHANGE;
+ColNad1;Colin;Nadia;Evry-Courcouronnes, 91000, 375 square La Bruyère;4.0;1;0;INCHANGE;
+ColNat;Colin;Nathan;EVRY-COURCOURONNES, 91000, 271 SQUARE GUTENBERG;3.0;1;0;INCHANGE;
+ColNat1;Colin;Nathalie;Evry-Courcouronnes, 91000, 321 rue Pablo Picasso;4.0;1;0;INCHANGE;
+ColNat1x;colin;Nathalie;Evry-Courcouronnes, 91000, 321 rue Pablo Picasso;4.0;1;0;INCHANGE;
+ColPie;Colin;Pierre;Evry-Courcouronnes, 91000, 254 rue du Champtier;6.0;1;0;INCHANGE;
+ColRom;Colin;Romain;EVRY-COURCOURONNES, 91000, 96 RUE DU CHAMPTIER;5.0;1;0;INCHANGE;
+ColSam;Colin;Samir;EVRY-COURCOURONNES, 91000, 220 SQUARE GUTENBERG;0.0;1;0;INCHANGE;
+DavAxe;David;Axel;Evry-Courcouronnes, 103 Boulevard Aguado;2.0;1;0;INCHANGE;
+DavChl;David;Chloé;Evry;9.0;1;0;INCHANGE;
+DavCla;David;Claire;Evry-Courcouronnes, 91000, 15 square La Bruyère;99.0;1;0;INCHANGE;
+DavEmm;David;Emma;Evry;0.0;1;0;INCHANGE;
+DavEva;David;Eva;Evry-Courcouronnes, 91000, 323 allée Pablo Neruda;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DavEva1;David;Eva;Evry-Courcouronnes, 91000, 232 allée Pablo Neruda;;1;0;INCHANGE;
+DavEvax;David;Eva;Evry-Courcouronnes, 91000, 323 allée Pablo Neruda;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DavGab;David;Gabriel;Evry-Courcouronnes, 91000, 211 Square Gutenber;0.0;1;0;INCHANGE;
+DavIdi;David;Idir;Evry;1.0;1;0;INCHANGE;
+DavIdi1;David;Idir;Evry-Courcouronnes, 91000, 76 rue des Pyramides;99.0;1;0;INCHANGE;
+DavJad;David;Jade;;;1;0;INCHANGE;
+DavLou;David;Louise;Evry-Courcouronnes, 91000, 248 R. Du Champtier;5.0;1;0;INCHANGE;
+DavLuc;David;Lucas;Evry-Courcouronnes, 91000, 127 rue du Champtier;4.0;1;0;INCHANGE;
+DavLéa;David;Léa;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DavLéax;David;Léa;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DavOli;David;Olivier;Evry-Courcouronnes, 162 square Jacques Prévert;99.0;1;0;INCHANGE;
+DavOlix;david;Olivier;Evry-Courcouronnes, 162 square Jacques Prévert;99.0;1;0;INCHANGE;
+DavSof;David;Sofia;Evry-Courcouronnes, 91000, 167 rue Voltaire;9.0;1;0;INCHANGE;
+DavSop;David;Sophie;Evry-Courcouronnes, 91000, 208 allée Pablo Neruda;7.0;1;0;INCHANGE;
+DavYas;David;Yasmine;;0.0;1;0;INCHANGE;
+DavZoé;David;Zoé;Evry-Courcouronnes, 91000, 382 allée Pablo Neruda;2.0;1;0;INCHANGE;
+DenAda;Denis;Adam;Evry-Courcouronnes, 91000, 204 allée Pablo Neruda;0.0;1;0;INCHANGE;
+DenAdax;denis;Adam;Evry-Courcouronnes, 91000, 204 allée Pablo Neruda;0.0;1;0;INCHANGE;
+DenArt;Denis;Arthur;Evry;3.0;1;0;INCHANGE;
+DenCam;Denis;Camille;Evry-Courcouronnes, 91000, 355 R. Voltaire;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DenCamx;Denis;Camille;Evry-Courcouronnes, 91000, 355 R. Voltaire;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DenCla;Denis;Claire;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;1.0;1;0;INCHANGE;
+DenEnz;Denis;Enzo;Evry-Courcouronnes, 91000, 60 rue Pablo Picasso;2.0;1;0;INCHANGE;
+DenIdi;Denis;Idir;EVRY-COURCOURONNES, 91000, 226 ALLÉE DES CHAMPS ELYSÉES;99.0;1;0;INCHANGE;
+DenMeh;Denis;Mehdi;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;7.0;1;0;INCHANGE;
+DenOli;Denis;Olivier;Evry-Courcouronnes, 91000, 109 rue des Pyramides;7.0;1;0;INCHANGE;
+DenPie;Denis;Pierre;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DenPie1;Denis;Pierre;;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DenRay;Denis;Rayan;;3.0;1;0;INCHANGE;
+DenRayx;denis;Rayan;;3.0;1;0;INCHANGE;
+DenSar;Denis;Sarah;Evry-Courcouronnes, 257 Boulevard Aguado;7.0;1;0;INCHANGE;
+DubAda;Dubois;Adam;Evry-Courcouronnes, 91000, 208 rue du Champtier;;1;0;INCHANGE;
+DubAhm;Dubois;Ahmed;Evry-Courcouronnes, 91000, 186 avenue du Lac;6.0;1;0;INCHANGE;
+DubAnt;Dubois;Antoine;Evry-Courcouronnes, 91000, 344 rue du Champtier;1.0;1;0;INCHANGE;
+DubBil;Dubois;Bilal;;9.0;1;0;INCHANGE;
+DubCla;Dubois;Clara;;;1;0;INCHANGE;
+DubCla1;Dubois;Claire;;99.0;1;0;INCHANGE;
+DubGab;Dubois;Gabriel;Evry-Courcouronnes, 91000, 301 rue Pablo Picasso;5.0;1;0;INCHANGE;
+DubGabx;dubois;Gabriel;Evry-Courcouronnes, 91000, 301 rue Pablo Picasso;5.0;1;0;INCHANGE;
+DubHug;Dubois;Hugo;;7.0;1;0;INCHANGE;
+DubInè;Dubois;Inès;Evry-Courcouronnes, 91000, 244 Boulevard Aguado;;1;0;INCHANGE;
+DubInè1;Dubois;Inès;Evry-Courcouronnes, 17 rue des Pyramides;3.0;1;0;INCHANGE;
+DubInè1x;dubois;Inès;Evry-Courcouronnes, 17 rue des Pyramides;3.0;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+DubJad;Dubois;Jade;;4.0;1;0;INCHANGE;
+DubLin;Dubois;Lina;EVRY-COURCOURONNES, 91000, 335 PLACE GEORGE WASHINGTON;4.0;1;0;INCHANGE;
+DubLéa;Dubois;Léa;;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DubLéa1;Dubois;Léa;;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DubLéa2;Dubois;Léa;Evry-Courcouronnes, 91000, 125 rue du Champtier;7.0;1;0;INCHANGE;
+DubMan;Dubois;Manon;Evry-Courcouronnes, 91000, 198 allée Pablo Neruda;99.0;1;0;INCHANGE;
+DubMay;Dubois;Maya;Evry;;1;0;INCHANGE;
+DubMay1;Dubois;Maya;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;99.0;1;0;INCHANGE;
+DubNad;Dubois;Nadia;;99.0;1;0;INCHANGE;
+DubOli;Dubois;Olivier;Evry-Courcouronnes, 91000, 161 square La Bruyère;6.0;1;0;INCHANGE;
+DubPau;Dubois;Paul;;9.0;1;0;INCHANGE;
+DubSar;Dubois;Sarah;Evry-Courcouronnes, 91000, 299 place George Washington;5.0;1;0;INCHANGE;
+DubYan;Dubois;Yanis;Evry-Courcouronnes, 17 rue des Pyramides;;1;0;INCHANGE;
+DubZoé;Dubois;Zoé;Evry-Courcouronnes, 326 rue des Pyramides;0.0;1;0;INCHANGE;
+DufAhm;Dufour;Ahmed;Evry-Courcouronnes, 91000, 396 Square Jacques Prever;4.0;1;0;INCHANGE;
+DufAhm1;Dufour;Ahmed;Evry-Courcouronnes, 91000, 179 rue des Pyramides;6.0;1;0;INCHANGE;
+DufAhmx;dufour;Ahmed;Evry-Courcouronnes, 91000, 396 Square Jacques Prever;4.0;1;0;INCHANGE;
+DufAli;Dufour;Alice;Evry-Courcouronnes, 91000, 208 Square Gutenberg;99.0;1;0;INCHANGE;
+DufAnn;Dufour;Anna;Evry-Courcouronnes, 91000, 202 rue Pablo Picasso;4.0;1;0;INCHANGE;
+DufChl;Dufour;Chloé;Evry-Courcouronnes, 91000, 205 rue Pablo Picasso;3.0;1;0;INCHANGE;
+DufCla;Dufour;Claire;Evry-Courcouronnes, 91000, 293 rue Pablo Picasso;6.0;1;0;INCHANGE;
+DufCla1;Dufour;Claire;Evry-Courcouronnes, 91000, 167 rue des Pyramides;2.0;1;0;INCHANGE;
+DufEmm;Dufour;Emma;;1.0;1;0;INCHANGE;
+DufEnz;Dufour;Enzo;EVRY-COURCOURONNES, 91000, 64 BOULEVARD AGUADO;99.0;1;0;INCHANGE;
+DufEnz1;Dufour;Enzo;Evry;1.0;1;0;INCHANGE;
+DufEnz1x;dufour;Enzo;Evry;1.0;1;0;INCHANGE;
+DufEva;Dufour;Eva;;3.0;1;0;INCHANGE;
+DufIdi;Dufour;Idir;Evry-Courcouronnes, 91000, 271 square Jacques Prévert;6.0;1;0;INCHANGE;
+DufIsa;Dufour;Isabelle;EVRY-COURCOURONNES, 91000, 280 RUE PABLO PICASSO;99.0;1;0;INCHANGE;
+DufJul;Dufour;Julie;;6.0;1;0;INCHANGE;
+DufLen;Dufour;Lena;;99.0;1;0;INCHANGE;
+DufLou;Dufour;Louise;;0.0;1;0;INCHANGE;
+DufMeh;Dufour;Mehdi;;6.0;1;0;INCHANGE;
+DufRom;Dufour;Romain;Evry-Courcouronnes, 91000, 233 place George Washington;1.0;1;0;INCHANGE;
+DufRos;Dufour;Rose;Evry;9.0;1;0;INCHANGE;
+DufSam;Dufour;Samir;Evry-Courcouronnes, 172 allée Pablo Neruda;2.0;1;0;INCHANGE;
+DumAda;Dumas;Adam;Evry-Courcouronnes, 91000, 356 Boulevard Aguado;99.0;1;0;INCHANGE;
+DumAdax;dumas;Adam;Evry-Courcouronnes, 91000, 356 Boulevard Aguado;99.0;1;0;INCHANGE;
+DumAhm;Dumont;Ahmed;Evry-Courcouronnes, 91000, 410 rue du Champtier;1.0;1;0;INCHANGE;
+DumAic;Dumont;Aicha;Evry-Courcouronnes, 91000, 74 allée Pablo Neruda;1.0;1;0;INCHANGE;
+DumBil;Dumont;Bilal;Evry-Courcouronnes, 110 allée Pablo Neruda;6.0;1;0;INCHANGE;
+DumBilx;dumont;Bilal;Evry-Courcouronnes, 110 allée Pablo Neruda;6.0;1;0;INCHANGE;
+DumChl;Dumont;Chloé;Evry-Courcouronnes, 91000, 358 Square Gutenberg;3.0;1;0;INCHANGE;
+DumCla;Dumont;Claire;Evry-Courcouronnes, 91000, 376 rue des Pyramides;99.0;1;0;INCHANGE;
+DumHug;Dumas;Hugo;;6.0;1;0;INCHANGE;
+DumInè;Dumont;Inès;Evry-Courcouronnes, 91000, 313 square Jacques Prévert;9.0;1;0;INCHANGE;
+DumInè1;Dumont;Inès;Evry-Courcouronnes, 91000, 25 place George Washington;2.0;1;0;INCHANGE;
+DumIsa;Dumont;Isabelle;Evry-Courcouronnes, 351 Square Gutenberg;1.0;1;0;INCHANGE;
+DumJul;Dumas;Jules;Evry;1.0;1;0;INCHANGE;
+DumLen;Dumont;Lena;;4.0;1;0;INCHANGE;
+DumLou;Dumas;Louise;Evry-Courcouronnes, 91000, 50 Rue Pablo Picass;0.0;1;0;INCHANGE;
+DumLou1;Dumont;Louis;;99.0;1;0;INCHANGE;
+DumLou2;Dumas;Louise;;7.0;1;0;INCHANGE;
+DumLou3;Dumas;Louis;Evry-Courcouronnes, 91000, 225 square Jacques Prévert;;1;0;INCHANGE;
+DumLéa;Dumont;Léa;Evry-Courcouronnes, 91000, 222 allée Pablo Neruda;2.0;1;0;INCHANGE;
+DumMar;Dumas;Marion;Evry-Courcouronnes, 91000, 302 rue Voltaire;4.0;1;0;INCHANGE;
+DumMar1;Dumont;Marion;EVRY-COURCOURONNES, 91000, 263 RUE PABLO PICASSO;2.0;1;0;INCHANGE;
+DumMeh;Dumont;Mehdi;Evry-Courcouronnes, 91000, 268 Rue Voltair;2.0;1;0;INCHANGE;
+DumNad;Dumas;Nadia;Evry-Courcouronnes, 26 rue Voltaire;0.0;1;0;INCHANGE;
+DumNad1;Dumont;Nadia;EVRY-COURCOURONNES, 91000, 275 RUE DES PYRAMIDE;6.0;1;0;INCHANGE;
+DumNat;Dumas;Nathalie;Evry-Courcouronnes, 91000, 310 rue Voltaire;3.0;1;0;INCHANGE;
+DumPau;Dumas;Paul;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+DumRom;Dumont;Romain;Evry-Courcouronnes, 91000, 53 square Jacques Prévert;0.0;1;0;INCHANGE;
+DumSam;Dumont;Samir;Evry-Courcouronnes, 91000, 290 R. Du Champtier;0.0;1;0;INCHANGE;
+DumSop;Dumas;Sophie;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DumSopx;Dumas;Sophie;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DumSéb;Dumont;Sébastien;Evry-Courcouronnes, 91000, 375 square La Bruyère;7.0;1;0;INCHANGE;
+DumYan;Dumont;Yanis;Evry-Courcouronnes, 91000, 64 place George Washington;3.0;1;0;INCHANGE;
+DumYas;Dumas;Yasmine;Evry-Courcouronnes, 91000, 25 place George Washington;0.0;1;0;INCHANGE;
+DupAda;Dupuis;Adam;Evry-Courcouronnes, 91000, 28 Boulevard Aguado;99.0;1;0;INCHANGE;
+DupAnn;Dupont;Anna;Evry-Courcouronnes, 91000, 224 rue Voltaire;6.0;1;0;INCHANGE;
+DupAnt;Dupuis;Antoine;;2.0;1;0;INCHANGE;
+DupAxe;Dupont;Axel;Evry-Courcouronnes, 410 rue du Champtier;9.0;1;0;INCHANGE;
+DupEnz;Dupont;Enzo;Evry-Courcouronnes, 91000, 96 Allée des Champs Elysées;6.0;1;0;INCHANGE;
+DupEva;Dupuis;Eva;Evry-Courcouronnes, 104 allée Pablo Neruda;99.0;1;0;INCHANGE;
+DupIsa;Dupont;Isabelle;Evry-Courcouronnes, 91000, 110 allée Pablo Neruda;;1;0;INCHANGE;
+DupIsa1;Dupont;Isabelle;Evry-Courcouronnes, 91000, 105 Square Gutenberg;7.0;1;0;INCHANGE;
+DupJad;Dupuis;Jade;Evry-Courcouronnes, 91000, 232 R. Voltaire;5.0;1;0;INCHANGE;
+DupJul;Dupuis;Jules;Evry-Courcouronnes, 140 Boulevard Aguad;5.0;1;0;INCHANGE;
+DupJul1;Dupuis;Julie;EVRY-COURCOURONNES, 91000, 410 ALLÉE PABLO NERUDA;1.0;1;0;INCHANGE;
+DupLau;Dupont;Laura;Evry-Courcouronnes, 91000, 401 Square Gutenberg;2.0;1;0;INCHANGE;
+DupLen;Dupuis;Lena;Evry-Courcouronnes, 91000, 133 place George Washington;3.0;1;0;INCHANGE;
+DupLou;Dupont;Louis;Evry-Courcouronnes, 373 place George Washington;1.0;1;0;INCHANGE;
+DupMay;Dupuis;Maya;Evry-Courcouronnes, 358 Boulevard Aguado;3.0;1;0;INCHANGE;
+DupNad;Dupuis;Nadia;Evry-Courcouronnes, 91000, 198 rue des Pyramides;7.0;1;0;INCHANGE;
+DupNas;Dupuis;Nassim;;4.0;1;0;INCHANGE;
+DupPie;Dupuis;Pierre;EVRY-COURCOURONNES, 91000, 241 ALLÉE PABLO NERUDA;9.0;1;0;INCHANGE;
+DupRay;Dupont;Rayan;Evry-Courcouronnes, 91000, 43 rue Pablo Picasso;2.0;1;0;INCHANGE;
+DupRay1;Dupuis;Rayan;Evry;5.0;1;0;INCHANGE;
+DupRos;Dupont;Rose;Evry-Courcouronnes, 91000, 404 Square Gutenberg;6.0;1;0;INCHANGE;
+DupSar;Dupont;Sarah;;6.0;1;0;INCHANGE;
+DupSarx;dupont;Sarah;;6.0;1;0;INCHANGE;
+DupSof;Dupont;Sofia;;6.0;1;0;INCHANGE;
+DupSop;Dupont;Sophie;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;0.0;1;0;INCHANGE;
+DupSop1;Dupont;Sophie;Evry-Courcouronnes, 272 Boulevard Aguado;3.0;1;0;INCHANGE;
+DupSéb;Dupuis;Sébastien;EVRY-COURCOURONNES, 91000, 221 SQUARE LA BRUYÈRE;3.0;1;0;INCHANGE;
+DupTho;Dupont;Thomas;Evry-Courcouronnes, 91000, 131 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DupThox;Dupont;Thomas;Evry-Courcouronnes, 91000, 131 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DupYas;Dupont;Yasmine;;7.0;1;0;INCHANGE;
+DupYasx;dupont;Yasmine;;7.0;1;0;INCHANGE;
+DurAnn;Durand;Anna;Evry-Courcouronnes, 91000, 271 rue Voltaire;4.0;1;0;INCHANGE;
+DurCla;Durand;Clara;Evry-Courcouronnes, 91000, 21 Boulevard Aguado;0.0;1;0;INCHANGE;
+DurGab;Durand;Gabriel;Evry-Courcouronnes, 91000, 56 rue du Champtier;0.0;1;0;INCHANGE;
+DurIdi;Durand;Idir;;7.0;1;0;INCHANGE;
+DurIna;Durand;Inaya;Evry-Courcouronnes, 91000, 389 rue du Champtier;2.0;1;0;INCHANGE;
+DurIsa;Durand;Isabelle;Evry-Courcouronnes, 91000, 415 rue des Pyramides;2.0;1;0;INCHANGE;
+DurKar;Durand;Karim;Evry-Courcouronnes, 91000, 49 Allee Pablo Nerud;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DurKarx;Durand;Karim;Evry-Courcouronnes, 91000, 49 Allee Pablo Nerud;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+DurLuc;Durand;Lucas;Evry-Courcouronnes, 91000, 306 rue du Champtier;1.0;1;0;INCHANGE;
+DurMar;Durand;Marion;Evry-Courcouronnes, 91000, 225 Square Gutenberg;2.0;1;0;INCHANGE;
+DurNad;Durand;Nadia;Evry-Courcouronnes, 91000, 323 rue du Champtier;7.0;1;0;INCHANGE;
+DurNat;Durand;Nathan;Evry-Courcouronnes, 91000, 76 rue des Pyramides;2.0;1;0;INCHANGE;
+DurRay;Durand;Rayan;Evry-Courcouronnes, 91000, 326 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+DurRos;Durand;Rose;;4.0;1;0;INCHANGE;
+DurSar;Durand;Sarah;EVRY-COURCOURONNES, 91000, 272 SQUARE GUTENBERG;5.0;1;0;INCHANGE;
+DurTho;Durand;Thomas;Evry;;1;0;INCHANGE;
+DurZoé;Durand;Zoé;Evry-Courcouronnes, 368 rue du Champtier;3.0;1;0;INCHANGE;
+DurZoé1;Durand;Zoé;;5.0;1;0;INCHANGE;
+DuvAhm;Duval;Ahmed;Evry-Courcouronnes, 109 rue des Pyramides;3.0;1;0;INCHANGE;
+DuvCam;Duval;Camille;Evry-Courcouronnes, 91000, 257 Boulevard Aguado;0.0;1;0;INCHANGE;
+DuvInè;Duval;Inès;;5.0;1;0;INCHANGE;
+DuvInè1;Duval;Inès;Evry-Courcouronnes, 91000, 133 Square Gutenberg;0.0;1;0;INCHANGE;
+DuvLol;Duval;Lola;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;9.0;1;0;INCHANGE;
+DuvLolx;duval;Lola;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;9.0;1;0;INCHANGE;
+DuvNas;Duval;Nassim;EVRY-COURCOURONNES, 91000, 89 AVENUE DU LAC;1.0;1;0;INCHANGE;
+DuvPie;Duval;Pierre;Evry-Courcouronnes, 103 avenue du Lac;1.0;1;0;INCHANGE;
+DuvRom;Duval;Romain;Evry-Courcouronnes, 91000, 314 rue des Pyramides;4.0;1;0;INCHANGE;
+FabAmé;Fabre;Amélie;Evry-Courcouronnes, 91000, 117 rue des Pyramides;4.0;1;0;INCHANGE;
+FabBil;Fabre;Bilal;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FabBilx;Fabre;Bilal;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FabCla;Fabre;Claire;Evry-Courcouronnes, 91000, 12 rue Pablo Picasso;;1;0;INCHANGE;
+FabIdi;Fabre;Idir;Evry-Courcouronnes, 91000, 120 allée Pablo Neruda;99.0;1;0;INCHANGE;
+FabJad;Fabre;Jade;;6.0;1;0;INCHANGE;
+FabJul;Fabre;Julie;Evry-Courcouronnes, 91000, 221 place George Washington;7.0;1;0;INCHANGE;
+FabLen;Fabre;Lena;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;3.0;1;0;INCHANGE;
+FabLou;Fabre;Louis;Evry-Courcouronnes, 254 rue Voltaire;7.0;1;0;INCHANGE;
+FabLéa;Fabre;Léa;Evry-Courcouronnes, 91000, 258 place George Washington;7.0;1;0;INCHANGE;
+FabMan;Fabre;Manon;Evry;9.0;1;0;INCHANGE;
+FabMar;Fabre;Marion;Evry-Courcouronnes, 91000, 419 Square Gutenberg;4.0;1;0;INCHANGE;
+FabNat;Fabre;Nathalie;Evry;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FabNatx;Fabre;Nathalie;Evry;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FabPie;Fabre;Pierre;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;1.0;1;0;INCHANGE;
+FabSop;Fabre;Sophie;Evry-Courcouronnes, 91000, 258 place George Washington;99.0;1;0;INCHANGE;
+FabSop1;Fabre;Sophie;Evry-Courcouronnes, 91000, 207 Square Gutenberg;7.0;1;0;INCHANGE;
+FabTho;Fabre;Thomas;Evry-Courcouronnes, 91000, 21 rue des Pyramides;9.0;1;0;INCHANGE;
+FauAda;Faure;Adam;Evry-Courcouronnes, 126 allée Pablo Neruda;2.0;1;0;INCHANGE;
+FauAdax;faure;Adam;Evry-Courcouronnes, 126 allée Pablo Neruda;2.0;1;0;INCHANGE;
+FauBil;Faure;Bilal;;99.0;1;0;INCHANGE;
+FauCam;Faure;Camille;Evry-Courcouronnes, 91000, 167 rue des Pyramides;3.0;1;0;INCHANGE;
+FauChl;Faure;Chloé;Evry-Courcouronnes, 91000, 302 Boulevard Aguado;99.0;1;0;INCHANGE;
+FauCla;Faure;Clara;Evry-Courcouronnes, 91000, 23 place George Washington;6.0;1;0;INCHANGE;
+FauInè;Faure;Inès;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;9.0;1;0;INCHANGE;
+FauIsa;Faure;Isabelle;Evry-Courcouronnes, 91000, 396 rue des Pyramides;9.0;1;0;INCHANGE;
+FauJul;Faure;Julien;;3.0;1;0;INCHANGE;
+FauJul1;Faure;Jules;Evry-Courcouronnes, 91000, 237 avenue du Lac;5.0;1;0;INCHANGE;
+FauJul2;Faure;Jules;;1.0;1;0;INCHANGE;
+FauJulx;faure;Julien;;3.0;1;0;INCHANGE;
+FauLau;Faure;Laura;Evry-Courcouronnes, 235 place George Washington;;1;0;INCHANGE;
+FauLen;Faure;Lena;Evry-Courcouronnes, 91000, 294 rue Pablo Picasso;9.0;1;0;INCHANGE;
+FauNad;Faure;Nadia;Evry;0.0;1;0;INCHANGE;
+FauSop;Faure;Sophie;Evry-Courcouronnes, 91000, 94 rue Pablo Picasso;6.0;1;0;INCHANGE;
+FauThé;Faure;Théo;;4.0;1;0;INCHANGE;
+FerAhm;Fernandez;Ahmed;Evry-Courcouronnes, 91000, 191 rue du Champtier;3.0;1;0;INCHANGE;
+FerAhm1;Fernandez;Ahmed;Evry-Courcouronnes, 91000, 293 place George Washington;2.0;1;0;INCHANGE;
+FerCam;Fernandez;Camille;Evry-Courcouronnes, 91000, 243 rue Voltaire;2.0;1;0;INCHANGE;
+FerCla;Fernandez;Clara;;0.0;1;0;INCHANGE;
+FerEnz;Fernandez;Enzo;Evry-Courcouronnes, 91000, 168 Rue Voltair;3.0;1;0;INCHANGE;
+FerHug;Fernandez;Hugo;Evry-Courcouronnes, 91000, 176 allée Pablo Neruda;99.0;1;0;INCHANGE;
+FerMeh;Fernandez;Mehdi;Evry;9.0;1;0;INCHANGE;
+FerNat;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 352 rue Pablo Picasso;4.0;1;0;INCHANGE;
+FerNat1;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 263 rue Pablo Picasso;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FerNat1x;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 263 rue Pablo Picasso;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FerPau;Fernandez;Paul;Evry-Courcouronnes, 91000, 259 rue du Champtier;4.0;1;0;INCHANGE;
+FerRos;Fernandez;Rose;;5.0;1;0;INCHANGE;
+FerSof;Fernandez;Sofia;EVRY-COURCOURONNES, 91000, 14 RUE DES PYRAMIDES;2.0;1;0;INCHANGE;
+FerYas;Fernandez;Yasmine;Evry-Courcouronnes, 91000, 73 rue du Champtier;;1;0;INCHANGE;
+FonAda;Fontaine;Adam;Evry-Courcouronnes, 91000, 263 rue des Pyramides;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FonAdax;Fontaine;Adam;Evry-Courcouronnes, 91000, 263 rue des Pyramides;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FonAmé;Fontaine;Amélie;;6.0;1;0;INCHANGE;
+FonCla;Fontaine;Clara;Evry-Courcouronnes, 91000, 405 rue des Pyramides;1.0;1;0;INCHANGE;
+FonEmm;Fontaine;Emma;Evry-Courcouronnes, 408 rue des Pyramides;2.0;1;0;INCHANGE;
+FonEmm1;Fontaine;Emma;;7.0;1;0;INCHANGE;
+FonHug;Fontaine;Hugo;Evry-Courcouronnes, 91000, 51 square Jacques Prévert;3.0;1;0;INCHANGE;
+FonIsa;Fontaine;Isabelle;Evry-Courcouronnes, 91000, 412 Square Gutenberg;5.0;1;0;INCHANGE;
+FonJul;Fontaine;Julie;Evry-Courcouronnes, 412 place George Washington;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FonJulx;Fontaine;Julie;Evry-Courcouronnes, 412 place George Washington;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FonKar;Fontaine;Karim;Evry-Courcouronnes, 91000, 352 rue Pablo Picasso;2.0;1;0;INCHANGE;
+FonLou;Fontaine;Louis;Evry-Courcouronnes, 91000, 190 rue Voltaire;3.0;1;0;INCHANGE;
+FonMay;Fontaine;Maya;Evry-Courcouronnes, 353 Allée des Champs Elysées;9.0;1;0;INCHANGE;
+FonOli;Fontaine;Olivier;;;1;0;INCHANGE;
+FonRay;Fontaine;Rayan;Evry-Courcouronnes, 91000, 344 Square Gutenberg;1.0;1;0;INCHANGE;
+FonRos;Fontaine;Rose;Evry-Courcouronnes, 307 rue Pablo Picasso;;1;0;INCHANGE;
+FonSof;Fontaine;Sofia;Evry-Courcouronnes, 91000, 242 Rue Du Champtie;2.0;1;0;INCHANGE;
+FonYas;Fontaine;Yasmine;Evry-Courcouronnes, 91000, 77 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FonYasx;Fontaine;Yasmine;Evry-Courcouronnes, 91000, 77 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FouAda;Fournier;Adam;Evry-Courcouronnes, 377 square La Bruyère;4.0;1;0;INCHANGE;
+FouAhm;Fournier;Ahmed;Evry-Courcouronnes, 91000, 303 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+FouAic;Fournier;Aicha;Evry-Courcouronnes, 91000, 350 allée Pablo Neruda;5.0;1;0;INCHANGE;
+FouAnn;Fournier;Anna;Evry;0.0;1;0;INCHANGE;
+FouArt;Fournier;Arthur;Evry-Courcouronnes, 91000, 12 Boulevard Aguado;5.0;1;0;INCHANGE;
+FouEnz;Fournier;Enzo;Evry-Courcouronnes, 91000, 412 place George Washington;0.0;1;0;INCHANGE;
+FouEva;Fournier;Eva;Evry-Courcouronnes, 91000, 290 rue Voltaire;3.0;1;0;INCHANGE;
+FouIsa;Fournier;Isabelle;;9.0;1;0;INCHANGE;
+FouIsa1;Fournier;Isabelle;EVRY-COURCOURONNES, 91000, 333 PLACE GEORGE WASHINGTON;;1;0;INCHANGE;
+FouJul;Fournier;Julie;Evry-Courcouronnes, 296 avenue du Lac;3.0;1;0;INCHANGE;
+FouJulx;fournier;Julie;Evry-Courcouronnes, 296 avenue du Lac;3.0;1;0;INCHANGE;
+FouLin;Fournier;Lina;;5.0;1;0;INCHANGE;
+FouMar;Fournier;Marc;Evry-Courcouronnes, 133 allée Pablo Neruda;6.0;1;0;INCHANGE;
+FouMar1;Fournier;Marion;Evry-Courcouronnes, 91000, 1 R. Voltaire;4.0;1;0;INCHANGE;
+FouMar2;Fournier;Marion;Evry-Courcouronnes, 91000, 192 square La Bruyère;1.0;1;0;INCHANGE;
+FouMar3;Fournier;Marc;Evry-Courcouronnes, 91000, 120 allée Pablo Neruda;2.0;1;0;INCHANGE;
+FouNas;Fournier;Nassim;Evry-Courcouronnes, 377 rue des Pyramides;1.0;1;0;INCHANGE;
+FouNat;Fournier;Nathalie;Evry-Courcouronnes, 91000, 227 square La Bruyère;;1;0;INCHANGE;
+FouOli;Fournier;Olivier;Evry-Courcouronnes, 91000, 77 allée Pablo Neruda;3.0;1;0;INCHANGE;
+FouYan;Fournier;Yanis;;7.0;1;0;INCHANGE;
+FouYas;Fournier;Yasmine;Evry-Courcouronnes, 207 Boulevard Aguado;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FouYas1;Fournier;Yasmine;Evry-Courcouronnes, 91000, 291 rue des Pyramides;7.0;1;0;INCHANGE;
+FouYasx;Fournier;Yasmine;Evry-Courcouronnes, 207 Boulevard Aguado;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraAda;Francois;Adam;EVRY-COURCOURONNES, 91000, 394 SQUARE LA BRUYÈRE;0.0;1;0;INCHANGE;
+FraAli;Francois;Alice;;0.0;1;0;INCHANGE;
+FraAnt;Francois;Antoine;;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraAntx;Francois;Antoine;;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraArt;Francois;Arthur;Evry-Courcouronnes, 91000, 218 rue du Champtier;0.0;1;0;INCHANGE;
+FraArt1;Francois;Arthur;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+FraArt2;Francois;Arthur;;6.0;1;0;INCHANGE;
+FraCam;Francois;Camille;Evry-Courcouronnes, 91000, 412 rue Voltaire;7.0;1;0;INCHANGE;
+FraCla;Francois;Claire;Evry-Courcouronnes, 91000, 40 rue Pablo Picasso;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraClax;Francois;Claire;Evry-Courcouronnes, 91000, 40 rue Pablo Picasso;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraIsa;Francois;Isabelle;Evry;2.0;1;0;INCHANGE;
+FraJul;Francois;Julien;Evry-Courcouronnes, 91000, 126 allée Pablo Neruda;5.0;1;0;INCHANGE;
+FraJul1;Francois;Julie;Evry-Courcouronnes, 91000, 241 allée Pablo Neruda;1.0;1;0;INCHANGE;
+FraLou;Francois;Louise;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraLoux;Francois;Louise;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraLéa;Francois;Léa;Evry-Courcouronnes, 91000, 46 rue Voltaire;0.0;1;0;INCHANGE;
+FraMar;Francois;Marion;EVRY-COURCOURONNES, 91000, 219 ALLÉE PABLO NERUDA;5.0;1;0;INCHANGE;
+FraRos;Francois;Rose;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraRosx;Francois;Rose;Evry;1.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraTho;Francois;Thomas;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraThox;Francois;Thomas;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraThé;Francois;Théo;Evry-Courcouronnes, 91000, 71 rue des Pyramides;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+FraThéx;Francois;Théo;Evry-Courcouronnes, 91000, 71 rue des Pyramides;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GaiAli;Gaillard;Alice;Evry-Courcouronnes, 91000, 355 rue Voltaire;5.0;1;0;INCHANGE;
+GaiAlix;gaillard;Alice;Evry-Courcouronnes, 91000, 355 rue Voltaire;5.0;1;0;INCHANGE;
+GaiArt;Gaillard;Arthur;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GaiArtx;Gaillard;Arthur;;3.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GaiAxe;Gaillard;Axel;;1.0;1;0;INCHANGE;
+GaiBil;Gaillard;Bilal;;6.0;1;0;INCHANGE;
+GaiChl;Gaillard;Chloé;Evry-Courcouronnes, 91000, 353 rue Pablo Picasso;1.0;1;0;INCHANGE;
+GaiEnz;Gaillard;Enzo;EVRY-COURCOURONNES, 91000, 232 ALLÉE DES CHAMPS ELYSÉES;9.0;1;0;INCHANGE;
+GaiIsa;Gaillard;Isabelle;Evry-Courcouronnes, 91000, 142 allée Pablo Neruda;7.0;1;0;INCHANGE;
+GaiJul;Gaillard;Julien;Evry;6.0;1;0;INCHANGE;
+GaiJul1;Gaillard;Julien;Evry-Courcouronnes, 91000, 131 square La Bruyère;99.0;1;0;INCHANGE;
+GaiJul2;Gaillard;Jules;Evry-Courcouronnes, 91000, 252 allée Pablo Neruda;6.0;1;0;INCHANGE;
+GaiJul3;Gaillard;Julie;Evry-Courcouronnes, 91000, 260 rue Pablo Picasso;3.0;1;0;INCHANGE;
+GaiKar;Gaillard;Karim;EVRY-COURCOURONNES, 91000, 14 RUE DES PYRAMIDES;6.0;1;0;INCHANGE;
+GaiLen;Gaillard;Lena;Evry-Courcouronnes, 91000, 137 Boulevard Aguado;2.0;1;0;INCHANGE;
+GaiLou;Gaillard;Louise;;9.0;1;0;INCHANGE;
+GaiNat;Gaillard;Nathalie;EVRY-COURCOURONNES, 91000, 268 SQUARE JACQUES PRÉVERT;2.0;1;0;INCHANGE;
+GaiRos;Gaillard;Rose;;3.0;1;0;INCHANGE;
+GaiSam;Gaillard;Samir;Evry;9.0;1;0;INCHANGE;
+GaiYan;Gaillard;Yanis;Evry-Courcouronnes, 91000, 311 allée Pablo Neruda;9.0;1;0;INCHANGE;
+GarAhm;Garnier;Ahmed;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarAhmx;Garnier;Ahmed;Evry;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarAmé;Garnier;Amélie;Evry-Courcouronnes, 91000, 242 square Jacques Prévert;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarAméx;Garnier;Amélie;Evry-Courcouronnes, 91000, 242 square Jacques Prévert;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarAnn;Garcia;Anna;Evry;0.0;1;0;INCHANGE;
+GarAnt;Garcia;Antoine;EVRY-COURCOURONNES, 91000, 244 BOULEVARD AGUADO;4.0;1;0;INCHANGE;
+GarAnt1;Garcia;Antoine;Evry-Courcouronnes, 88 place George Washington;99.0;1;0;INCHANGE;
+GarArt;Garcia;Arthur;Evry;5.0;1;0;INCHANGE;
+GarAxe;Garnier;Axel;Evry-Courcouronnes, 91000, 321 Square Gutenberg;0.0;1;0;INCHANGE;
+GarAxe1;Garnier;Axel;Evry-Courcouronnes, 91000, 188 place George Washington;9.0;1;0;INCHANGE;
+GarEnz;Garnier;Enzo;Evry;2.0;1;0;INCHANGE;
+GarGab;Garcia;Gabriel;Evry-Courcouronnes, 91000, 417 square Jacques Prévert;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarGabx;Garcia;Gabriel;Evry-Courcouronnes, 91000, 417 square Jacques Prévert;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarHug;Garnier;Hugo;Evry-Courcouronnes, 91000, 142 allée Pablo Neruda;4.0;1;0;INCHANGE;
+GarHug1;Garnier;Hugo;Evry-Courcouronnes, 91000, 168 place George Washington;3.0;1;0;INCHANGE;
+GarIna;Garcia;Inaya;;7.0;1;0;INCHANGE;
+GarIna1;Garnier;Inaya;Evry-Courcouronnes, 91000, 202 Square Gutenberg;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarIna1x;Garnier;Inaya;Evry-Courcouronnes, 91000, 202 Square Gutenberg;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarLau;Garcia;Laura;EVRY-COURCOURONNES, 91000, 215 SQUARE GUTENBERG;7.0;1;0;INCHANGE;
+GarLin;Garnier;Lina;;2.0;1;0;INCHANGE;
+GarMay;Garcia;Maya;Evry-Courcouronnes, 91000, 254 rue Voltaire;7.0;1;0;INCHANGE;
+GarMay1;Garnier;Maya;Evry-Courcouronnes, 91000, 343 allée Pablo Neruda;7.0;1;0;INCHANGE;
+GarNat;Garcia;Nathan;EVRY-COURCOURONNES, 91000, 76 ALLÉE PABLO NERUDA;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarNat1;Garnier;Nathalie;Evry-Courcouronnes, 91000, 151 Square Gutenberg;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarNat1x;Garnier;Nathalie;Evry-Courcouronnes, 91000, 151 Square Gutenberg;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarNatx;Garcia;Nathan;EVRY-COURCOURONNES, 91000, 76 ALLÉE PABLO NERUDA;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarOli;Garnier;Olivier;Evry-Courcouronnes, 91000, 331 rue Voltaire;5.0;1;0;INCHANGE;
+GarRay;Garnier;Rayan;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarRay1;Garnier;Rayan;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GarSam;Garnier;Samir;Evry-Courcouronnes, 91000, 379 rue du Champtier;0.0;1;0;INCHANGE;
+GarSam1;Garnier;Samir;Evry-Courcouronnes, 91000, 348 rue Voltaire;3.0;1;0;INCHANGE;
+GarSar;Garcia;Sarah;Evry-Courcouronnes, 91000, 81 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+GarSof;Garcia;Sofia;Evry-Courcouronnes, 291 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+GarSof1;Garcia;Sofia;;;1;0;INCHANGE;
+GarSof2;Garnier;Sofia;Evry-Courcouronnes, 91000, 307 square Jacques Prévert;2.0;1;0;INCHANGE;
+GarSof3;Garcia;Sofia;Evry-Courcouronnes, 91000, 122 rue du Champtier;2.0;1;0;INCHANGE;
+GarSéb;Garnier;Sébastien;;1.0;1;0;INCHANGE;
+GarThé;Garnier;Théo;Evry-Courcouronnes, 231 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+GauAda;Gautier;Adam;Evry-Courcouronnes, 91000, 29 Boulevard Aguado;2.0;1;0;INCHANGE;
+GauAda1;Gautier;Adam;EVRY-COURCOURONNES, 91000, 94 RUE PABLO PICASSO;3.0;1;0;INCHANGE;
+GauAli;Gautier;Alice;Evry-Courcouronnes, 91000, 178 Square Gutenberg;1.0;1;0;INCHANGE;
+GauAmé;Gautier;Amélie;;1.0;1;0;INCHANGE;
+GauAmé1;Gauthier;Amélie;Evry;9.0;1;0;INCHANGE;
+GauAméx;gautier;Amélie;;1.0;1;0;INCHANGE;
+GauArt;Gautier;Arthur;EVRY-COURCOURONNES, 91000, 125 ALLEE DES CHAMPS ELYSEE;9.0;1;0;INCHANGE;
+GauArt1;Gauthier;Arthur;Evry-Courcouronnes, 91000, 158 square Jacques Prévert;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauArt1x;Gauthier;Arthur;Evry-Courcouronnes, 91000, 158 square Jacques Prévert;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauEmm;Gautier;Emma;Evry;4.0;1;0;INCHANGE;
+GauEmm1;Gauthier;Emma;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;;1;0;INCHANGE;
+GauEmm1x;gauthier;Emma;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;;1;0;INCHANGE;
+GauEmm2;Gautier;Emma;;3.0;1;0;INCHANGE;
+GauInè;Gauthier;Inès;Evry-Courcouronnes, 166 rue des Pyramides;5.0;1;0;INCHANGE;
+GauJad;Gautier;Jade;Evry-Courcouronnes, 91000, 403 rue du Champtier;9.0;1;0;INCHANGE;
+GauLen;Gautier;Lena;Evry-Courcouronnes, 91000, 103 avenue du Lac;5.0;1;0;INCHANGE;
+GauLin;Gauthier;Lina;Evry-Courcouronnes, 91000, 419 allée Pablo Neruda;0.0;1;0;INCHANGE;
+GauLin1;Gautier;Lina;Evry-Courcouronnes, 91000, 285 rue Voltaire;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauLin1x;Gautier;Lina;Evry-Courcouronnes, 91000, 285 rue Voltaire;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauLou;Gautier;Louis;;5.0;1;0;INCHANGE;
+GauLou1;Gautier;Louise;;5.0;1;0;INCHANGE;
+GauLuc;Gautier;Lucas;Evry-Courcouronnes, 91000, 319 square Jacques Prévert;;1;0;INCHANGE;
+GauMar;Gautier;Marc;Evry-Courcouronnes, 91000, 272 place George Washington;1.0;1;0;INCHANGE;
+GauMar1;Gautier;Marion;Evry-Courcouronnes, 91000, 174 rue Voltaire;99.0;1;0;INCHANGE;
+GauMay;Gautier;Maya;Evry-Courcouronnes, 391 place George Washington;9.0;1;0;INCHANGE;
+GauMay1;Gautier;Maya;Evry-Courcouronnes, 91000, 160 avenue du Lac;6.0;1;0;INCHANGE;
+GauNat;Gautier;Nathan;Evry;99.0;1;0;INCHANGE;
+GauPau;Gauthier;Paul;Evry-Courcouronnes, 224 square La Bruyère;1.0;1;0;INCHANGE;
+GauPau1;Gautier;Paul;Evry-Courcouronnes, 91000, 8 square La Bruyère;2.0;1;0;INCHANGE;
+GauPie;Gauthier;Pierre;Evry-Courcouronnes, 91000, 254 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+GauRom;Gauthier;Romain;Evry-Courcouronnes, 91000, 237 square La Bruyère;7.0;1;0;INCHANGE;
+GauRos;Gautier;Rose;Evry-Courcouronnes, 150 square La Bruyère;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauRosx;Gautier;Rose;Evry-Courcouronnes, 150 square La Bruyère;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GauSar;Gauthier;Sarah;Evry-Courcouronnes, 91000, 132 avenue du Lac;3.0;1;0;INCHANGE;
+GauSar1;Gautier;Sarah;EVRY-COURCOURONNES, 91000, 348 RUE DES PYRAMIDES;2.0;1;0;INCHANGE;
+GauSar1x;gautier;Sarah;EVRY-COURCOURONNES, 91000, 348 RUE DES PYRAMIDES;2.0;1;0;INCHANGE;
+GauSop;Gautier;Sophie;Evry-Courcouronnes, 91000, 198 rue Pablo Picasso;0.0;1;0;INCHANGE;
+GauSop1;Gautier;Sophie;Evry-Courcouronnes, 91000, 208 square La Bruyère;6.0;1;0;INCHANGE;
+GauYan;Gauthier;Yanis;EVRY-COURCOURONNES, 91000, 180 RUE DES PYRAMIDES;2.0;1;0;INCHANGE;
+GauYas;Gauthier;Yasmine;Evry-Courcouronnes, 91000, 364 Boulevard Aguado;3.0;1;0;INCHANGE;
+GauYas1;Gauthier;Yasmine;;5.0;1;0;INCHANGE;
+GauYas2;Gautier;Yasmine;Evry-Courcouronnes, 91000, 385 rue Pablo Picasso;5.0;1;0;INCHANGE;
+GerEmm;Gerard;Emma;Evry;4.0;1;0;INCHANGE;
+GerLou;Gerard;Louis;Evry-Courcouronnes, 91000, 295 Square Gutenber;5.0;1;0;INCHANGE;
+GerLuc;Gerard;Lucas;Evry;7.0;1;0;INCHANGE;
+GerOli;Gerard;Olivier;Evry-Courcouronnes, 91000, 285 rue du Champtier;6.0;1;0;INCHANGE;
+GerPau;Gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GerPaux;Gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+GerPaux;gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+GerSam;Gerard;Samir;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GerSamx;Gerard;Samir;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GerSar;Gerard;Sarah;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+GerSar1;Gerard;Sarah;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+GerSar2;Gerard;Sarah;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 3 lignes distinctes conservees
+GerSéb;Gerard;Sébastien;EVRY-COURCOURONNES, 91000, 259 BOULEVARD AGUADO;3.0;1;0;INCHANGE;
+GirAic;Giraud;Aicha;Evry-Courcouronnes, 91000, 285 allée Pablo Neruda;1.0;1;0;INCHANGE;
+GirAic1;Girard;Aicha;Evry-Courcouronnes, 91000, 29 Boulevard Aguado;;1;0;INCHANGE;
+GirAli;Giraud;Alice;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;3.0;1;0;INCHANGE;
+GirAnn;Girard;Anna;;5.0;1;0;INCHANGE;
+GirChl;Girard;Chloé;Evry-Courcouronnes, 91000, 290 rue Voltaire;4.0;1;0;INCHANGE;
+GirCla;Giraud;Claire;Evry-Courcouronnes, 91000, 25 place George Washington;5.0;1;0;INCHANGE;
+GirEmm;Giraud;Emma;Evry-Courcouronnes, 91000, 75 Rue Pablo Picass;6.0;1;0;INCHANGE;
+GirEva;Giraud;Eva;Evry-Courcouronnes, 272 place George Washington;7.0;1;0;INCHANGE;
+GirHug;Girard;Hugo;;0.0;1;0;INCHANGE;
+GirIdi;Girard;Idir;Evry;2.0;1;0;INCHANGE;
+GirInè;Giraud;Inès;Evry-Courcouronnes, 91000, 247 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+GirInè1;Giraud;Inès;;9.0;1;0;INCHANGE;
+GirLol;Giraud;Lola;Evry-Courcouronnes, 91000, 330 square Jacques Prévert;4.0;1;0;INCHANGE;
+GirLou;Giraud;Louise;Evry-Courcouronnes, 91000, 332 allée Pablo Neruda;9.0;1;0;INCHANGE;
+GirLou1;Girard;Louis;Evry-Courcouronnes, 91000, 255 square La Bruyère;5.0;1;0;INCHANGE;
+GirLuc;Giraud;Lucas;Evry-Courcouronnes, 91000, 186 rue du Champtier;0.0;1;0;INCHANGE;
+GirLuc1;Giraud;Lucas;Evry-Courcouronnes, 164 rue Voltaire;9.0;1;0;INCHANGE;
+GirMan;Giraud;Manon;Evry-Courcouronnes, 45 rue Pablo Picasso;;1;0;INCHANGE;
+GirMan1;Girard;Manon;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GirMan1x;Girard;Manon;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GirMar;Girard;Marion;EVRY-COURCOURONNES, 91000, 209 SQUARE JACQUES PRÉVERT;0.0;1;0;INCHANGE;
+GirNad;Girard;Nadia;Evry;99.0;1;0;INCHANGE;
+GirNas;Girard;Nassim;EVRY-COURCOURONNES, 91000, 58 ALLÉE PABLO NERUDA;4.0;1;0;INCHANGE;
+GirNas1;Girard;Nassim;;;1;0;INCHANGE;
+GirOli;Girard;Olivier;Evry-Courcouronnes, 91000, 386 rue des Pyramides;1.0;1;0;INCHANGE;
+GirPau;Girard;Paul;Evry-Courcouronnes, 91000, 171 Rue Du Champtie;99.0;1;0;INCHANGE;
+GirPau1;Giraud;Paul;Evry-Courcouronnes, 91000, 310 rue des Pyramides;;1;0;INCHANGE;
+GirPie;Giraud;Pierre;;9.0;1;0;INCHANGE;
+GirRom;Giraud;Romain;Evry-Courcouronnes, 91000, 172 allée Pablo Neruda;1.0;1;0;INCHANGE;
+GirSam;Girard;Samir;Evry-Courcouronnes, 318 Rue Voltair;0.0;1;0;INCHANGE;
+GirSar;Giraud;Sarah;Evry-Courcouronnes, 157 rue Voltaire;6.0;1;0;INCHANGE;
+GirSop;Giraud;Sophie;;4.0;1;0;INCHANGE;
+GirYas;Giraud;Yasmine;Evry-Courcouronnes, 91000, 360 allée Pablo Neruda;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GirYasx;Giraud;Yasmine;Evry-Courcouronnes, 91000, 360 allée Pablo Neruda;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+GueAli;Guerin;Alice;Evry-Courcouronnes, 91000, 104 allée Pablo Neruda;2.0;1;0;INCHANGE;
+GueAli1;Guerin;Alice;Evry-Courcouronnes, 91000, 244 rue Voltaire;5.0;1;0;INCHANGE;
+GueJul;Guerin;Jules;EVRY-COURCOURONNES, 91000, 120 BOULEVARD AGUADO;99.0;1;0;INCHANGE;
+GueJul1;Guerin;Jules;Evry-Courcouronnes, 91000, 341 avenue du Lac;0.0;1;0;INCHANGE;
+GueKar;Guerin;Karim;Evry;;1;0;INCHANGE;
+GueMan;Guerin;Manon;Evry;2.0;1;0;INCHANGE;
+GueNat;Guerin;Nathalie;Evry-Courcouronnes, 91000, 26 Square Gutenberg;3.0;1;0;INCHANGE;
+GueNat1;Guerin;Nathalie;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;6.0;1;0;INCHANGE;
+GuePie;Guerin;Pierre;EVRY-COURCOURONNES, 91000, 415 SQUARE LA BRUYÈRE;;1;0;INCHANGE;
+GueSam;Guerin;Samir;Evry-Courcouronnes, 112 allée Pablo Neruda;5.0;1;0;INCHANGE;
+GueTho;Guerin;Thomas;;3.0;1;0;INCHANGE;
+GueYas;Guerin;Yasmine;Evry-Courcouronnes, 91000, 241 square Jacques Prévert;5.0;1;0;INCHANGE;
+GueZoé;Guerin;Zoé;;6.0;1;0;INCHANGE;
+HenAic;Henry;Aicha;Evry;7.0;1;0;INCHANGE;
+HenAnn;Henry;Anna;Evry-Courcouronnes, 91000, 296 avenue du Lac;1.0;1;0;INCHANGE;
+HenAxe;Henry;Axel;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+HenAxex;Henry;Axel;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+HenEnz;Henry;Enzo;Evry-Courcouronnes, 91000, 415 square Jacques Prévert;9.0;1;0;INCHANGE;
+HenIna;Henry;Inaya;EVRY-COURCOURONNES, 91000, 177 RUE PABLO PICASSO;3.0;1;0;INCHANGE;
+HenInè;Henry;Inès;;;1;0;INCHANGE;
+HenIsa;Henry;Isabelle;Evry-Courcouronnes, 91000, 23 Boulevard Aguado;99.0;1;0;INCHANGE;
+HenLou;Henry;Louise;;3.0;1;0;INCHANGE;
+HenMeh;Henry;Mehdi;Evry;7.0;1;0;INCHANGE;
+HenNad;Henry;Nadia;;6.0;1;0;INCHANGE;
+HenPau;Henry;Paul;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2.0;1;0;INCHANGE;
+HenPaux;henry;Paul;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2.0;1;0;INCHANGE;
+HenPie;Henry;Pierre;;4.0;1;0;INCHANGE;
+HenRay;Henry;Rayan;Evry-Courcouronnes, 91000, 192 rue des Pyramides;9.0;1;0;INCHANGE;
+HenSam;Henry;Samir;Evry-Courcouronnes, 91000, 49 rue du Champtier;2.0;1;0;INCHANGE;
+HenSar;Henry;Sarah;Evry-Courcouronnes, 312 rue Pablo Picasso;4.0;1;0;INCHANGE;
+HenThé;Henry;Théo;Evry-Courcouronnes, 91000, 202 Boulevard Aguado;;1;0;INCHANGE;
+HenThé1;Henry;Théo;;9.0;1;0;INCHANGE;
+HenThé1x;henry;Théo;;9.0;1;0;INCHANGE;
+HenYas;Henry;Yasmine;Evry-Courcouronnes, 91000, 219 Boulevard Aguado;5.0;1;0;INCHANGE;
+HubAic;Hubert;Aicha;Evry-Courcouronnes, 91000, 204 rue Pablo Picasso;99.0;1;0;INCHANGE;
+HubAli;Hubert;Alice;Evry-Courcouronnes, 91000, 49 rue Pablo Picasso;99.0;1;0;INCHANGE;
+HubAmé;Hubert;Amélie;Evry;4.0;1;0;INCHANGE;
+HubArt;Hubert;Arthur;Evry-Courcouronnes, 91000, 203 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+HubEmm;Hubert;Emma;EVRY-COURCOURONNES, 91000, 139 RUE VOLTAIRE;9.0;1;0;INCHANGE;
+HubEnz;Hubert;Enzo;Evry-Courcouronnes, 91000, 139 rue Voltaire;3.0;1;0;INCHANGE;
+HubInè;Hubert;Inès;Evry-Courcouronnes, 91000, 144 rue du Champtier;6.0;1;0;INCHANGE;
+HubJul;Hubert;Jules;Evry;1.0;1;0;INCHANGE;
+HubLau;Hubert;Laura;Evry-Courcouronnes, 91000, 257 avenue du Lac;7.0;1;0;INCHANGE;
+HubMar;Hubert;Marion;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+HubMar1;Hubert;Marion;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+HubNat;Hubert;Nathan;;2.0;1;0;INCHANGE;
+HubSof;Hubert;Sofia;Evry-Courcouronnes, 91000, 306 rue du Champtier;5.0;1;0;INCHANGE;
+HubSofx;hubert;Sofia;Evry-Courcouronnes, 91000, 306 rue du Champtier;5.0;1;0;INCHANGE;
+JeaAda;Jean;Adam;Evry-Courcouronnes, 218 square Jacques Prévert;2.0;1;0;INCHANGE;
+JeaAmé;Jean;Amélie;Evry;7.0;1;0;INCHANGE;
+JeaAxe;Jean;Axel;Evry-Courcouronnes, 153 place George Washington;6.0;1;0;INCHANGE;
+JeaChl;Jean;Chloé;Evry;4.0;1;0;INCHANGE;
+JeaCla;Jean;Clara;Evry-Courcouronnes, 91000, 322 rue des Pyramides;6.0;1;0;INCHANGE;
+JeaEmm;Jean;Emma;Evry-Courcouronnes, 282 rue des Pyramides;3.0;1;0;INCHANGE;
+JeaEnz;Jean;Enzo;Evry-Courcouronnes, 91000, 228 avenue du Lac;0.0;1;0;INCHANGE;
+JeaEva;Jean;Eva;Evry-Courcouronnes, 91000, 58 allée Pablo Neruda;0.0;1;0;INCHANGE;
+JeaIsa;Jean;Isabelle;Evry-Courcouronnes, 91000, 361 square La Bruyère;6.0;1;0;INCHANGE;
+JeaJul;Jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+JeaJulx;Jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+JeaJulx;jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+JeaPie;Jean;Pierre;Evry-Courcouronnes, 91000, 46 rue Voltaire;0.0;1;0;INCHANGE;
+JeaTho;Jean;Thomas;Evry-Courcouronnes, 91000, 26 rue Voltaire;7.0;1;0;INCHANGE;
+JeaThé;Jean;Théo;Evry-Courcouronnes, 91000, 374 rue du Champtier;2.0;1;0;INCHANGE;
+JolAmé;Joly;Amélie;Evry-Courcouronnes, 91000, 76 place George Washington;4.0;1;0;INCHANGE;
+JolBil;Joly;Bilal;Evry-Courcouronnes, 91000, 34 rue Pablo Picasso;99.0;1;0;INCHANGE;
+JolGab;Joly;Gabriel;Evry-Courcouronnes, 243 rue Voltaire;4.0;1;0;INCHANGE;
+JolJul;Joly;Jules;;6.0;1;0;INCHANGE;
+JolJul1;Joly;Julien;;1.0;1;0;INCHANGE;
+JolLin;Joly;Lina;Evry-Courcouronnes, 91000, 331 rue Pablo Picasso;4.0;1;0;INCHANGE;
+JolLol;Joly;Lola;Evry-Courcouronnes, 91000, 207 Square Gutenberg;2.0;1;0;INCHANGE;
+JolLéa;Joly;Léa;Evry-Courcouronnes, 91000, 207 Square Gutenberg;7.0;1;0;INCHANGE;
+JolMar;Joly;Marc;Evry-Courcouronnes, 236 Boulevard Aguado;5.0;1;0;INCHANGE;
+JolMar1;Joly;Marion;Evry-Courcouronnes, 91000, 322 rue des Pyramides;4.0;1;0;INCHANGE;
+JolMay;Joly;Maya;Evry;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+JolMayx;Joly;Maya;Evry;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+JolMeh;Joly;Mehdi;Evry-Courcouronnes, 318 Allée des Champs Elysées;;1;0;INCHANGE;
+JolOli;Joly;Olivier;Evry-Courcouronnes, 91000, 412 rue Voltaire;3.0;1;0;INCHANGE;
+JolPau;Joly;Paul;EVRY-COURCOURONNES, 91000, 224 RUE PABLO PICASSO;3.0;1;0;INCHANGE;
+JolPie;Joly;Pierre;;3.0;1;0;INCHANGE;
+JolZoé;Joly;Zoé;EVRY-COURCOURONNES, 91000, 153 PLACE GEORGE WASHINGTON;2.0;1;0;INCHANGE;
+LacGab;Lacroix;Gabriel;Evry-Courcouronnes, 91000, 34 rue Pablo Picasso;4.0;1;0;INCHANGE;
+LacGab1;Lacroix;Gabriel;Evry;0.0;1;0;INCHANGE;
+LacMar;Lacroix;Marion;Evry-Courcouronnes, 91000, 133 allée Pablo Neruda;9.0;1;0;INCHANGE;
+LacMay;Lacroix;Maya;;5.0;1;0;INCHANGE;
+LacNad;Lacroix;Nadia;;2.0;1;0;INCHANGE;
+LacPau;Lacroix;Paul;;4.0;1;0;INCHANGE;
+LacPie;Lacroix;Pierre;Evry;3.0;1;0;INCHANGE;
+LacRos;Lacroix;Rose;Evry-Courcouronnes, 91000, 91 square La Bruyère;9.0;1;0;INCHANGE;
+LacYan;Lacroix;Yanis;;1.0;1;0;INCHANGE;
+LacYas;Lacroix;Yasmine;Evry-Courcouronnes, 91000, 277 square La Bruyère;5.0;1;0;INCHANGE;
+LamCam;Lambert;Camille;Evry-Courcouronnes, 91000, 41 square La Bruyère;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LamCam1;Lambert;Camille;;3.0;1;0;INCHANGE;
+LamCamx;Lambert;Camille;Evry-Courcouronnes, 91000, 41 square La Bruyère;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LamEnz;Lambert;Enzo;Evry;7.0;1;0;INCHANGE;
+LamGab;Lambert;Gabriel;Evry-Courcouronnes, 91000, 368 rue du Champtier;1.0;1;0;INCHANGE;
+LamIna;Lambert;Inaya;Evry-Courcouronnes, 254 rue des Pyramides;3.0;1;0;INCHANGE;
+LamJul;Lambert;Jules;Evry;6.0;1;0;INCHANGE;
+LamJul1;Lambert;Julien;Evry-Courcouronnes, 91000, 127 rue Voltaire;3.0;1;0;INCHANGE;
+LamJul2;Lambert;Julie;Evry-Courcouronnes, 91000, 130 square La Bruyère;2.0;1;0;INCHANGE;
+LamLin;Lambert;Lina;;0.0;1;0;INCHANGE;
+LamLuc;Lambert;Lucas;Evry-Courcouronnes, 91000, 45 R. Voltaire;3.0;1;0;INCHANGE;
+LamLéa;Lambert;Léa;;4.0;1;0;INCHANGE;
+LamMar;Lambert;Marion;Evry-Courcouronnes, 91000, 320 rue Pablo Picasso;5.0;1;0;INCHANGE;
+LamNad;Lambert;Nadia;Evry-Courcouronnes, 91000, 198 rue des Pyramides;;1;0;INCHANGE;
+LamRay;Lambert;Rayan;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2.0;1;0;INCHANGE;
+LamRay1;Lambert;Rayan;Evry-Courcouronnes, 91000, 122 rue du Champtier;9.0;1;0;INCHANGE;
+LamRos;Lambert;Rose;;1.0;1;0;INCHANGE;
+LamRos1;Lambert;Rose;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+LamSam;Lambert;Samir;;99.0;1;0;INCHANGE;
+LamSof;Lambert;Sofia;Evry-Courcouronnes, 91000, 379 allée Pablo Neruda;2.0;1;0;INCHANGE;
+LamSop;Lambert;Sophie;Evry-Courcouronnes, 91000, 222 allée Pablo Neruda;6.0;1;0;INCHANGE;
+LauAmé;Laurent;Amélie;Evry-Courcouronnes, 91000, 283 square Jacques Prévert;;1;0;INCHANGE;
+LauAnn;Laurent;Anna;Evry-Courcouronnes, 91000, 237 rue Voltaire;4.0;1;0;INCHANGE;
+LauCla;Laurent;Clara;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LauClax;Laurent;Clara;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LauEmm;Laurent;Emma;;4.0;1;0;INCHANGE;
+LauGab;Laurent;Gabriel;;6.0;1;0;INCHANGE;
+LauJul;Laurent;Julie;Evry-Courcouronnes, 241 place George Washington;0.0;1;0;INCHANGE;
+LauLou;Laurent;Louis;Evry-Courcouronnes, 91000, 197 avenue du Lac;6.0;1;0;INCHANGE;
+LauLou1;Laurent;Louise;Evry-Courcouronnes, 91000, 238 square Jacques Prévert;3.0;1;0;INCHANGE;
+LauLuc;Laurent;Lucas;Evry-Courcouronnes, 91000, 375 square La Bruyère;3.0;1;0;INCHANGE;
+LauMan;Laurent;Manon;Evry-Courcouronnes, 91000, 253 avenue du Lac;3.0;1;0;INCHANGE;
+LauRom;Laurent;Romain;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LauRomx;Laurent;Romain;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;7.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LauRos;Laurent;Rose;Evry-Courcouronnes, 91000, 244 rue des Pyramides;9.0;1;0;INCHANGE;
+LauSof;Laurent;Sofia;Evry-Courcouronnes, 91000, 190 Square Gutenberg;9.0;1;0;INCHANGE;
+LauSéb;Laurent;Sébastien;;4.0;1;0;INCHANGE;
+LecAda;Leclercq;Adam;Evry-Courcouronnes, 23 rue Voltaire;6.0;1;0;INCHANGE;
+LecAic;Leclercq;Aicha;Evry-Courcouronnes, 91000, 293 rue Pablo Picasso;9.0;1;0;INCHANGE;
+LecAmé;Leclercq;Amélie;;99.0;1;0;INCHANGE;
+LecAnn;Leclercq;Anna;Evry-Courcouronnes, 91000, 238 avenue du Lac;9.0;1;0;INCHANGE;
+LecAnt;Leclercq;Antoine;Evry-Courcouronnes, 91000, 290 place George Washington;99.0;1;0;INCHANGE;
+LecBil;Leclercq;Bilal;;7.0;1;0;INCHANGE;
+LecCam;Leclerc;Camille;Evry-Courcouronnes, 227 rue des Pyramides;2.0;1;0;INCHANGE;
+LecCam1;Leclercq;Camille;Evry-Courcouronnes, 91000, 366 place George Washington;3.0;1;0;INCHANGE;
+LecChl;Leclerc;Chloé;EVRY-COURCOURONNES, 91000, 260 BOULEVARD AGUADO;4.0;1;0;INCHANGE;
+LecChl1;Leclerc;Chloé;EVRY-COURCOURONNES, 91000, 110 SQUARE GUTENBERG;;1;0;INCHANGE;
+LecChl2;Leclercq;Chloé;Evry;2.0;1;0;INCHANGE;
+LecCla;Leclerc;Claire;Evry;6.0;1;0;INCHANGE;
+LecEmm;Leclerc;Emma;EVRY-COURCOURONNES, 91000, 357 AVENUE DU LAC;7.0;1;0;INCHANGE;
+LecEmm1;Leclercq;Emma;Evry-Courcouronnes, 91000, 208 place George Washington;;1;0;INCHANGE;
+LecEnz;Leclercq;Enzo;EVRY-COURCOURONNES, 91000, 147 SQUARE LA BRUYÈRE;99.0;1;0;INCHANGE;
+LecEnz1;Leclerc;Enzo;;99.0;1;0;INCHANGE;
+LecIna;Leclercq;Inaya;;6.0;1;0;INCHANGE;
+LecIsa;Leclercq;Isabelle;Evry-Courcouronnes, 91000, 96 place George Washington;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecIsa1;Leclerc;Isabelle;EVRY-COURCOURONNES, 91000, 396 SQUARE JACQUES PREVER;6.0;1;0;INCHANGE;
+LecIsax;Leclercq;Isabelle;Evry-Courcouronnes, 91000, 96 place George Washington;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecJad;Leclerc;Jade;Evry-Courcouronnes, 91000, 196 rue des Pyramides;1.0;1;0;INCHANGE;
+LecJul;Leclerc;Julie;Evry-Courcouronnes, 91000, 236 Boulevard Aguado;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecJulx;Leclerc;Julie;Evry-Courcouronnes, 91000, 236 Boulevard Aguado;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecLau;Leclerc;Laura;Evry;9.0;1;0;INCHANGE;
+LecLin;Leclerc;Lina;Evry-Courcouronnes, 393 allée Pablo Neruda;0.0;1;0;INCHANGE;
+LecLol;Leclerc;Lola;Evry;6.0;1;0;INCHANGE;
+LecLou;Leclerc;Louis;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecLou1;Leclerc;Louise;Evry-Courcouronnes, 91000, 161 Rue Voltair;;1;0;INCHANGE;
+LecLoux;Leclerc;Louis;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecLéa;Leclercq;Léa;Evry-Courcouronnes, 91000, 256 square Jacques Prévert;5.0;1;0;INCHANGE;
+LecMar;Leclerc;Marc;Evry-Courcouronnes, 89 avenue du Lac;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecMar1;Leclercq;Marion;;5.0;1;0;INCHANGE;
+LecMarx;Leclerc;Marc;Evry-Courcouronnes, 89 avenue du Lac;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecMeh;Leclercq;Mehdi;Evry-Courcouronnes, 91000, 198 allée Pablo Neruda;5.0;1;0;INCHANGE;
+LecNat;Leclerc;Nathan;Evry-Courcouronnes, 91000, 188 square La Bruyère;1.0;1;0;INCHANGE;
+LecNatx;leclerc;Nathan;Evry-Courcouronnes, 91000, 188 square La Bruyère;1.0;1;0;INCHANGE;
+LecOli;Leclercq;Olivier;Evry-Courcouronnes, 140 place George Washington;2.0;1;0;INCHANGE;
+LecPau;Leclerc;Paul;Evry;7.0;1;0;INCHANGE;
+LecPau1;Leclercq;Paul;;1.0;1;0;INCHANGE;
+LecPie;Leclercq;Pierre;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecPiex;Leclercq;Pierre;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecRom;Leclercq;Romain;Evry-Courcouronnes, 91000, 3 rue Voltaire;5.0;1;0;INCHANGE;
+LecSar;Leclercq;Sarah;Evry-Courcouronnes, 91000, 189 square La Bruyère;0.0;1;0;INCHANGE;
+LecSop;Leclercq;Sophie;;7.0;1;0;INCHANGE;
+LecTho;Leclercq;Thomas;;4.0;1;0;INCHANGE;
+LecTho1;Leclercq;Thomas;Evry-Courcouronnes, 91000, 47 rue Voltaire;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecTho1x;Leclercq;Thomas;Evry-Courcouronnes, 91000, 47 rue Voltaire;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LecTho2;Leclerc;Thomas;Evry-Courcouronnes, 403 rue Voltaire;2.0;1;0;INCHANGE;
+LecThé;Leclerc;Théo;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;1.0;1;0;INCHANGE;
+LecThé1;Leclercq;Théo;;4.0;1;0;INCHANGE;
+LecZoé;Leclercq;Zoé;Evry-Courcouronnes, 91000, 359 square La Bruyère;;1;0;INCHANGE;
+LefAda;Lefebvre;Adam;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefAdax;Lefebvre;Adam;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefAhm;Lefevre;Ahmed;Evry-Courcouronnes, 91000, 235 place George Washington;;1;0;INCHANGE;
+LefAmé;Lefevre;Amélie;Evry-Courcouronnes, 91000, 27 avenue du Lac;0.0;1;0;INCHANGE;
+LefAmé1;Lefevre;Amélie;Evry;6.0;1;0;INCHANGE;
+LefAnn;Lefevre;Anna;Evry-Courcouronnes, 91000, 245 Allée des Champs Elysées;7.0;1;0;INCHANGE;
+LefArt;Lefevre;Arthur;EVRY-COURCOURONNES, 91000, 201 SQUARE JACQUES PRÉVERT;4.0;1;0;INCHANGE;
+LefCam;Lefebvre;Camille;Evry;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefCamx;Lefebvre;Camille;Evry;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefCla;Lefebvre;Clara;Evry-Courcouronnes, 91000, 103 Square Gutenberg;4.0;1;0;INCHANGE;
+LefEmm;Lefebvre;Emma;Evry-Courcouronnes, 91000, 209 rue des Pyramides;;1;0;INCHANGE;
+LefIna;Lefevre;Inaya;EVRY-COURCOURONNES, 91000, 260 RUE PABLO PICASSO;5.0;1;0;INCHANGE;
+LefIsa;Lefevre;Isabelle;EVRY-COURCOURONNES, 91000, 404 PLACE GEORGE WASHINGTO;5.0;1;0;INCHANGE;
+LefJul;Lefebvre;Julie;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefJulx;Lefebvre;Julie;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefMar;Lefebvre;Marc;Evry-Courcouronnes, 91000, 16 Square Gutenberg;99.0;1;0;INCHANGE;
+LefNat;Lefebvre;Nathan;Evry;3.0;1;0;INCHANGE;
+LefPau;Lefevre;Paul;EVRY-COURCOURONNES, 91000, 256 ALLÉE DES CHAMPS ELYSÉES;3.0;1;0;INCHANGE;
+LefPau1;Lefevre;Paul;EVRY-COURCOURONNES, 91000, 23 AVENUE DU LAC;1.0;1;0;INCHANGE;
+LefPie;Lefebvre;Pierre;Evry-Courcouronnes, 91000, 158 square La Bruyère;9.0;1;0;INCHANGE;
+LefRos;Lefevre;Rose;Evry-Courcouronnes, 91000, 110 Square Gutenberg;5.0;1;0;INCHANGE;
+LefSar;Lefebvre;Sarah;Evry-Courcouronnes, 91000, 376 rue du Champtier;7.0;1;0;INCHANGE;
+LefSop;Lefevre;Sophie;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefSopx;Lefevre;Sophie;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LefSéb;Lefevre;Sébastien;Evry;6.0;1;0;INCHANGE;
+LefSéb1;Lefebvre;Sébastien;Evry;1.0;1;0;INCHANGE;
+LefYan;Lefevre;Yanis;;5.0;1;0;INCHANGE;
+LefYas;Lefebvre;Yasmine;Evry-Courcouronnes, 91000, 241 rue du Champtier;99.0;1;0;INCHANGE;
+LegAic;Legrand;Aicha;Evry-Courcouronnes, 91000, 195 avenue du Lac;2.0;1;0;INCHANGE;
+LegAli;Legrand;Alice;EVRY-COURCOURONNES, 91000, 295 RUE DES PYRAMIDES;;1;0;INCHANGE;
+LegAnn;Legrand;Anna;;7.0;1;0;INCHANGE;
+LegAxe;Legrand;Axel;Evry-Courcouronnes, 91000, 297 square La Bruyère;4.0;1;0;INCHANGE;
+LegAxe1;Legrand;Axel;Evry-Courcouronnes, 91000, 257 Square Gutenberg;0.0;1;0;INCHANGE;
+LegChl;Legrand;Chloé;Evry-Courcouronnes, 295 rue du Champtier;1.0;1;0;INCHANGE;
+LegChl1;Legrand;Chloé;Evry-Courcouronnes, 91000, 342 Square Gutenberg;0.0;1;0;INCHANGE;
+LegEnz;Legrand;Enzo;Evry;0.0;1;0;INCHANGE;
+LegEva;Legrand;Eva;;1.0;1;0;INCHANGE;
+LegGab;Legrand;Gabriel;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;0.0;1;0;INCHANGE;
+LegHug;Legrand;Hugo;;5.0;1;0;INCHANGE;
+LegInè;Legrand;Inès;Evry-Courcouronnes, 176 allée Pablo Neruda;99.0;1;0;INCHANGE;
+LegIsa;Legrand;Isabelle;Evry-Courcouronnes, 252 allée Pablo Neruda;;1;0;INCHANGE;
+LegJad;Legrand;Jade;EVRY-COURCOURONNES, 91000, 233 PLACE GEORGE WASHINGTON;0.0;1;0;INCHANGE;
+LegJul;Legrand;Julien;Evry;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LegJulx;Legrand;Julien;Evry;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LegLau;Legrand;Laura;;4.0;1;0;INCHANGE;
+LegLau1;Legrand;Laura;Evry;9.0;1;0;INCHANGE;
+LegLau2;Legrand;Laura;Evry-Courcouronnes, 91000, 399 rue du Champtier;3.0;1;0;INCHANGE;
+LegLau2x;legrand;Laura;Evry-Courcouronnes, 91000, 399 rue du Champtier;3.0;1;0;INCHANGE;
+LegLen;Legrand;Lena;Evry-Courcouronnes, 91000, 64 place George Washington;6.0;1;0;INCHANGE;
+LegLuc;Legrand;Lucas;Evry-Courcouronnes, 91000, 132 Square Gutenberg;1.0;1;0;INCHANGE;
+LegLucx;legrand;Lucas;Evry-Courcouronnes, 91000, 132 Square Gutenberg;1.0;1;0;INCHANGE;
+LegLéa;Legrand;Léa;;1.0;1;0;INCHANGE;
+LegMar;Legrand;Marc;;;1;0;INCHANGE;
+LegPie;Legrand;Pierre;EVRY-COURCOURONNES, 91000, 59 RUE VOLTAIRE;5.0;1;0;INCHANGE;
+LegPie1;Legrand;Pierre;;2.0;1;0;INCHANGE;
+LegRom;Legrand;Romain;Evry-Courcouronnes, 81 square Jacques Prévert;7.0;1;0;INCHANGE;
+LegSam;Legrand;Samir;EVRY-COURCOURONNES, 91000, 276 RUE DU CHAMPTIER;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LegSamx;Legrand;Samir;EVRY-COURCOURONNES, 91000, 276 RUE DU CHAMPTIER;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LegZoé;Legrand;Zoé;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;1.0;1;0;INCHANGE;
+LemAda;Lemoine;Adam;;3.0;1;0;INCHANGE;
+LemAhm;Lemaire;Ahmed;EVRY-COURCOURONNES, 91000, 163 BOULEVARD AGUADO;4.0;1;0;INCHANGE;
+LemAic;Lemoine;Aicha;Evry-Courcouronnes, 380 allée Pablo Neruda;7.0;1;0;INCHANGE;
+LemAnt;Lemaire;Antoine;Evry-Courcouronnes, 91000, 150 rue du Champtier;99.0;1;0;INCHANGE;
+LemBil;Lemaire;Bilal;Evry-Courcouronnes, 91000, 266 avenue du Lac;4.0;1;0;INCHANGE;
+LemEnz;Lemoine;Enzo;Evry-Courcouronnes, 91000, 357 allée Pablo Neruda;99.0;1;0;INCHANGE;
+LemEnz1;Lemaire;Enzo;Evry-Courcouronnes, 39 allée Pablo Neruda;0.0;1;0;INCHANGE;
+LemIdi;Lemoine;Idir;Evry-Courcouronnes, 91000, 331 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+LemIsa;Lemoine;Isabelle;Evry-Courcouronnes, 334 rue des Pyramides;2.0;1;0;INCHANGE;
+LemJul;Lemoine;Julien;Evry-Courcouronnes, 91000, 338 square Jacques Prévert;5.0;1;0;INCHANGE;
+LemLou;Lemoine;Louis;Evry-Courcouronnes, 91000, 247 rue Voltaire;1.0;1;0;INCHANGE;
+LemLou1;Lemoine;Louis;EVRY-COURCOURONNES, 91000, 63 ALLÉE PABLO NERUDA;1.0;1;0;INCHANGE;
+LemLou2;Lemoine;Louise;Evry;1.0;1;0;INCHANGE;
+LemLéa;Lemoine;Léa;Evry-Courcouronnes, 91000, 151 place George Washington;1.0;1;0;INCHANGE;
+LemMay;Lemoine;Maya;Evry-Courcouronnes, 403 Allee Pablo Nerud;5.0;1;0;INCHANGE;
+LemMeh;Lemoine;Mehdi;Evry-Courcouronnes, 225 Square Gutenberg;0.0;1;0;INCHANGE;
+LemMeh1;Lemaire;Mehdi;EVRY-COURCOURONNES, 91000, 81 AVENUE DU LA;7.0;1;0;INCHANGE;
+LemMeh2;Lemoine;Mehdi;Evry;99.0;1;0;INCHANGE;
+LemMehx;lemoine;Mehdi;Evry-Courcouronnes, 225 Square Gutenberg;0.0;1;0;INCHANGE;
+LemNad;Lemaire;Nadia;;99.0;1;0;INCHANGE;
+LemNad1;Lemaire;Nadia;Evry-Courcouronnes, 91000, 219 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+LemNas;Lemoine;Nassim;;7.0;1;0;INCHANGE;
+LemNat;Lemoine;Nathalie;Evry;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LemNatx;Lemoine;Nathalie;Evry;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LemPau;Lemaire;Paul;Evry-Courcouronnes, 91000, 115 avenue du Lac;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LemPaux;Lemaire;Paul;Evry-Courcouronnes, 91000, 115 avenue du Lac;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LemRay;Lemaire;Rayan;Evry-Courcouronnes, 91000, 358 rue du Champtier;9.0;1;0;INCHANGE;
+LemRom;Lemaire;Romain;Evry-Courcouronnes, 91000, 363 rue des Pyramides;1.0;1;0;INCHANGE;
+LemRom1;Lemoine;Romain;EVRY-COURCOURONNES, 91000, 314 SQUARE GUTENBERG;1.0;1;0;INCHANGE;
+LemRom2;Lemaire;Romain;Evry-Courcouronnes, 91000, 54 avenue du Lac;9.0;1;0;INCHANGE;
+LemRom3;Lemaire;Romain;Evry-Courcouronnes, 91000, 197 avenue du Lac;7.0;1;0;INCHANGE;
+LemRos;Lemoine;Rose;;1.0;1;0;INCHANGE;
+LemSop;Lemaire;Sophie;;9.0;1;0;INCHANGE;
+LemSop1;Lemaire;Sophie;EVRY-COURCOURONNES, 91000, 113 AVENUE DU LAC;;1;0;INCHANGE;
+LemYas;Lemaire;Yasmine;Evry-Courcouronnes, 84 rue Voltaire;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LemYasx;Lemaire;Yasmine;Evry-Courcouronnes, 84 rue Voltaire;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerAda;Leroux;Adam;Evry-Courcouronnes, 91000, 94 rue des Pyramides;6.0;1;0;INCHANGE;
+LerAda1;Leroux;Adam;;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerAda2;Leroux;Adam;;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerAic;Leroux;Aicha;Evry-Courcouronnes, 91000, 108 Square Gutenberg;0.0;1;0;INCHANGE;
+LerAmé;Leroux;Amélie;Evry-Courcouronnes, 27 Allée des Champs Elysées;7.0;1;0;INCHANGE;
+LerAmé1;Leroy;Amélie;Evry-Courcouronnes, 91000, 110 square La Bruyère;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerAmé1x;Leroy;Amélie;Evry-Courcouronnes, 91000, 110 square La Bruyère;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerArt;Leroy;Arthur;Evry-Courcouronnes, 91000, 290 rue des Pyramides;4.0;1;0;INCHANGE;
+LerAxe;Leroux;Axel;EVRY-COURCOURONNES, 91000, 137 RUE PABLO PICASSO;7.0;1;0;INCHANGE;
+LerAxex;leroux;Axel;EVRY-COURCOURONNES, 91000, 137 RUE PABLO PICASSO;7.0;1;0;INCHANGE;
+LerCam;Leroux;Camille;Evry-Courcouronnes, 119 square Jacques Prévert;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerCamx;Leroux;Camille;Evry-Courcouronnes, 119 square Jacques Prévert;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerChl;Leroux;Chloé;;;1;0;INCHANGE;
+LerCla;Leroy;Claire;Evry-Courcouronnes, 91000, 164 square La Bruyère;99.0;1;0;INCHANGE;
+LerEmm;Leroux;Emma;Evry-Courcouronnes, 91000, 151 place George Washington;4.0;1;0;INCHANGE;
+LerEmm1;Leroy;Emma;Evry-Courcouronnes, 91000, 151 place George Washington;3.0;1;0;INCHANGE;
+LerEva;Leroy;Eva;;6.0;1;0;INCHANGE;
+LerGab;Leroy;Gabriel;Evry;9.0;1;0;INCHANGE;
+LerIna;Leroy;Inaya;Evry-Courcouronnes, 408 rue des Pyramides;4.0;1;0;INCHANGE;
+LerIsa;Leroux;Isabelle;EVRY-COURCOURONNES, 91000, 249 ALLÉE DES CHAMPS ELYSÉES;5.0;1;0;INCHANGE;
+LerLen;Leroy;Lena;EVRY-COURCOURONNES, 91000, 100 RUE VOLTAIRE;3.0;1;0;INCHANGE;
+LerMar;Leroy;Marion;Evry-Courcouronnes, 91000, 187 avenue du Lac;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerMarx;Leroy;Marion;Evry-Courcouronnes, 91000, 187 avenue du Lac;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LerMeh;Leroy;Mehdi;Evry-Courcouronnes, 91000, 46 place George Washington;0.0;1;0;INCHANGE;
+LerNat;Leroux;Nathan;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;2.0;1;0;INCHANGE;
+LerNat1;Leroy;Nathalie;;9.0;1;0;INCHANGE;
+LerNat2;Leroy;Nathan;Evry-Courcouronnes, 38 avenue du Lac;3.0;1;0;INCHANGE;
+LerNatx;leroux;Nathan;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;2.0;1;0;INCHANGE;
+LerPau;Leroy;Paul;Evry-Courcouronnes, 91000, 334 square Jacques Prévert;6.0;1;0;INCHANGE;
+LerRay;Leroy;Rayan;;6.0;1;0;INCHANGE;
+LerRom;Leroux;Romain;Evry;3.0;1;0;INCHANGE;
+LerRos;Leroux;Rose;;99.0;1;0;INCHANGE;
+LerSam;Leroux;Samir;EVRY-COURCOURONNES, 91000, 235 ALLÉE DES CHAMPS ELYSÉES;9.0;1;0;INCHANGE;
+LerSam1;Leroy;Samir;EVRY-COURCOURONNES, 91000, 294 RUE PABLO PICASSO;2.0;1;0;INCHANGE;
+LopCam;Lopez;Camille;Evry-Courcouronnes, 195 rue Pablo Picasso;9.0;1;0;INCHANGE;
+LopEnz;Lopez;Enzo;;0.0;1;0;INCHANGE;
+LopHug;Lopez;Hugo;Evry-Courcouronnes, 91000, 360 avenue du Lac;99.0;1;0;INCHANGE;
+LopIdi;Lopez;Idir;Evry;4.0;1;0;INCHANGE;
+LopJad;Lopez;Jade;EVRY-COURCOURONNES, 91000, 364 AVENUE DU LAC;0.0;1;0;INCHANGE;
+LopJul;Lopez;Julien;Evry-Courcouronnes, 91000, 259 Boulevard Aguado;2.0;1;0;INCHANGE;
+LopJul1;Lopez;Julien;EVRY-COURCOURONNES, 91000, 115 AVENUE DU LAC;2.0;1;0;INCHANGE;
+LopLau;Lopez;Laura;Evry-Courcouronnes, 91000, 207 place George Washington;5.0;1;0;INCHANGE;
+LopLol;Lopez;Lola;Evry;99.0;1;0;INCHANGE;
+LopLou;Lopez;Louise;Evry;;1;0;INCHANGE;
+LopMan;Lopez;Manon;Evry-Courcouronnes, 91000, 247 allée Pablo Neruda;7.0;1;0;INCHANGE;
+LopOli;Lopez;Olivier;Evry-Courcouronnes, 170 rue Voltaire;7.0;1;0;INCHANGE;
+LopSop;Lopez;Sophie;EVRY-COURCOURONNES, 91000, 405 RUE VOLTAIRE;9.0;1;0;INCHANGE;
+LopSéb;Lopez;Sébastien;Evry-Courcouronnes, 91000, 109 square Jacques Prévert;99.0;1;0;INCHANGE;
+LopThé;Lopez;Théo;Evry-Courcouronnes, 91000, 352 rue des Pyramides;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LopThéx;Lopez;Théo;Evry-Courcouronnes, 91000, 352 rue des Pyramides;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LopZoé;Lopez;Zoé;Evry-Courcouronnes, 91000, 94 Boulevard Aguado;7.0;1;0;INCHANGE;
+LopZoéx;lopez;Zoé;Evry-Courcouronnes, 91000, 94 Boulevard Aguado;7.0;1;0;INCHANGE;
+LucAhm;Lucas;Ahmed;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LucAhmx;Lucas;Ahmed;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LucBil;Lucas;Bilal;Evry;6.0;1;0;INCHANGE;
+LucCam;Lucas;Camille;EVRY-COURCOURONNES, 91000, 367 PLACE GEORGE WASHINGTON;3.0;1;0;INCHANGE;
+LucIsa;Lucas;Isabelle;Evry-Courcouronnes, 91000, 127 place George Washington;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LucIsax;Lucas;Isabelle;Evry-Courcouronnes, 91000, 127 place George Washington;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+LucPie;Lucas;Pierre;Evry-Courcouronnes, 91000, 81 Avenue Du La;5.0;1;0;INCHANGE;
+LucSam;Lucas;Samir;Evry;6.0;1;0;INCHANGE;
+LucThé;Lucas;Théo;Evry-Courcouronnes, 137 rue Voltaire;99.0;1;0;INCHANGE;
+MarAda;Marie;Adam;Evry-Courcouronnes, 91000, 101 Boulevard Aguado;9.0;1;0;INCHANGE;
+MarAda1;Martin;Adam;EVRY-COURCOURONNES, 91000, 294 ALLÉE DES CHAMPS ELYSÉES;7.0;1;0;INCHANGE;
+MarAhm;Marie;Ahmed;Evry;1.0;1;0;INCHANGE;
+MarAhm1;Martinez;Ahmed;Evry-Courcouronnes, 91000, 249 place George Washington;0.0;1;0;INCHANGE;
+MarAli;Marie;Alice;Evry-Courcouronnes, 91000, 189 Allée des Champs Elysées;6.0;1;0;INCHANGE;
+MarAnn;Marchand;Anna;Evry-Courcouronnes, 91000, 256 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+MarAnn1;Marchand;Anna;Evry-Courcouronnes, 91000, 18 Boulevard Aguado;0.0;1;0;INCHANGE;
+MarAnn2;Marchand;Anna;Evry-Courcouronnes, 91000, 367 place George Washington;5.0;1;0;INCHANGE;
+MarAnt;Marchand;Antoine;Evry-Courcouronnes, 201 square Jacques Prévert;6.0;1;0;INCHANGE;
+MarArt;Marie;Arthur;Evry-Courcouronnes, 91000, 174 rue Voltaire;1.0;1;0;INCHANGE;
+MarAxe;Martinez;Axel;Evry-Courcouronnes, 224 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MarAxex;martinez;Axel;Evry-Courcouronnes, 224 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MarBil;Martin;Bilal;EVRY-COURCOURONNES, 91000, 117 RUE VOLTAIRE;0.0;1;0;INCHANGE;
+MarChl;Marie;Chloé;;99.0;1;0;INCHANGE;
+MarCla;Martinez;Clara;Evry-Courcouronnes, 91000, 257 Boulevard Aguado;2.0;1;0;INCHANGE;
+MarCla1;Marchand;Claire;Evry-Courcouronnes, 91000, 302 avenue du Lac;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarCla1x;Marchand;Claire;Evry-Courcouronnes, 91000, 302 avenue du Lac;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarCla2;Martin;Clara;Evry-Courcouronnes, 91000, 276 rue du Champtier;0.0;1;0;INCHANGE;
+MarCla3;Marie;Clara;;;1;0;INCHANGE;
+MarCla4;Martinez;Claire;Evry;;1;0;INCHANGE;
+MarCla5;Martin;Claire;EVRY-COURCOURONNES, 91000, 79 ALLÉE DES CHAMPS ELYSÉES;9.0;1;0;INCHANGE;
+MarCla6;Martin;Clara;Evry-Courcouronnes, 338 rue du Champtier;1.0;1;0;INCHANGE;
+MarEmm;Marchand;Emma;EVRY-COURCOURONNES, 91000, 50 RUE DU CHAMPTIER;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarEmm1;Martin;Emma;;4.0;1;0;INCHANGE;
+MarEmm2;Martinez;Emma;Evry-Courcouronnes, 91000, 33 Square Gutenberg;4.0;1;0;INCHANGE;
+MarEmm3;Marie;Emma;Evry-Courcouronnes, 39 allée Pablo Neruda;6.0;1;0;INCHANGE;
+MarEmmx;Marchand;Emma;EVRY-COURCOURONNES, 91000, 50 RUE DU CHAMPTIER;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarEnz;Martinez;Enzo;Evry-Courcouronnes, 91000, 232 rue des Pyramides;2.0;1;0;INCHANGE;
+MarEnz1;Marchand;Enzo;;4.0;1;0;INCHANGE;
+MarIdi;Marchand;Idir;Evry;1.0;1;0;INCHANGE;
+MarIna;Martinez;Inaya;Evry-Courcouronnes, 105 Square Gutenberg;;1;0;INCHANGE;
+MarIna1;Marchand;Inaya;Evry-Courcouronnes, 91000, 330 rue Voltaire;4.0;1;0;INCHANGE;
+MarInè;Marie;Inès;Evry-Courcouronnes, 84 square Jacques Prévert;5.0;1;0;INCHANGE;
+MarInè1;Martinez;Inès;Evry-Courcouronnes, 91000, 391 allée Pablo Neruda;7.0;1;0;INCHANGE;
+MarJad;Marie;Jade;Evry-Courcouronnes, 414 rue Voltaire;2.0;1;0;INCHANGE;
+MarJad1;Martin;Jade;Evry;99.0;1;0;INCHANGE;
+MarJul;Marie;Julie;Evry;7.0;1;0;INCHANGE;
+MarJul1;Martin;Julie;Evry-Courcouronnes, 91000, 402 square La Bruyère;3.0;1;0;INCHANGE;
+MarJulx;marie;Julie;Evry;7.0;1;0;INCHANGE;
+MarKar;Martinez;Karim;;;1;0;INCHANGE;
+MarLau;Martinez;Laura;Evry-Courcouronnes, 91000, 88 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+MarLau1;Martin;Laura;EVRY-COURCOURONNES, 91000, 355 R. VOLTAIRE;4.0;1;0;INCHANGE;
+MarLen;Marie;Lena;Evry-Courcouronnes, 231 square Jacques Prévert;7.0;1;0;INCHANGE;
+MarLen1;Marie;Lena;Evry;0.0;1;0;INCHANGE;
+MarLen2;Marie;Lena;;9.0;1;0;INCHANGE;
+MarLuc;Marchand;Lucas;EVRY-COURCOURONNES, 91000, 332 AVENUE DU LAC;2.0;1;0;INCHANGE;
+MarLéa;Marie;Léa;Evry;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarLéax;Marie;Léa;Evry;6.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarMan;Marie;Manon;EVRY-COURCOURONNES, 91000, 145 ALLÉE PABLO NERUDA;4.0;1;0;INCHANGE;
+MarMar;Marie;Marc;;5.0;1;0;INCHANGE;
+MarMar1;Marchand;Marc;Evry;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarMar1x;Marchand;Marc;Evry;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarMay;Marie;Maya;;1.0;1;0;INCHANGE;
+MarMayx;marie;Maya;;1.0;1;0;INCHANGE;
+MarMeh;Martin;Mehdi;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarMeh1;Martin;Mehdi;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarNas;Marchand;Nassim;Evry-Courcouronnes, 91000, 336 rue des Pyramides;2.0;1;0;INCHANGE;
+MarNas1;Martinez;Nassim;Evry-Courcouronnes, 91000, 151 rue Voltaire;6.0;1;0;INCHANGE;
+MarNas2;Marchand;Nassim;Evry;3.0;1;0;INCHANGE;
+MarNat;Marchand;Nathan;Evry-Courcouronnes, 91000, 251 Square Gutenberg;6.0;1;0;INCHANGE;
+MarNat1;Marie;Nathan;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;3.0;1;0;INCHANGE;
+MarRay;Martinez;Rayan;Evry-Courcouronnes, 150 rue du Champtier;2.0;1;0;INCHANGE;
+MarRay1;Marchand;Rayan;Evry-Courcouronnes, 91000, 109 square Jacques Prévert;7.0;1;0;INCHANGE;
+MarRom;Martinez;Romain;Evry-Courcouronnes, 91000, 386 rue des Pyramides;7.0;1;0;INCHANGE;
+MarRos;Martinez;Rose;Evry-Courcouronnes, 63 allée Pablo Neruda;3.0;1;0;INCHANGE;
+MarSéb;Martinez;Sébastien;EVRY-COURCOURONNES, 91000, 318 ALLÉE DES CHAMPS ELYSÉES;;1;0;INCHANGE;
+MarThé;Marchand;Théo;;2.0;1;0;INCHANGE;
+MarThé1;Martinez;Théo;Evry-Courcouronnes, 91000, 232 place George Washington;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarThé1x;Martinez;Théo;Evry-Courcouronnes, 91000, 232 place George Washington;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MarThéx;marchand;Théo;;2.0;1;0;INCHANGE;
+MarYan;Marie;Yanis;Evry;7.0;1;0;INCHANGE;
+MarYan1;Martin;Yanis;;3.0;1;0;INCHANGE;
+MarZoé;Marie;Zoé;Evry-Courcouronnes, 91000, 91 Rue Des Pyramide;3.0;1;0;INCHANGE;
+MarZoé1;Marie;Zoé;;2.0;1;0;INCHANGE;
+MasArt;Masson;Arthur;Evry-Courcouronnes, 91000, 172 square La Bruyère;7.0;1;0;INCHANGE;
+MasGab;Masson;Gabriel;Evry-Courcouronnes, 91000, 270 rue Pablo Picasso;0.0;1;0;INCHANGE;
+MasIdi;Masson;Idir;;3.0;1;0;INCHANGE;
+MasJul;Masson;Julie;;1.0;1;0;INCHANGE;
+MasKar;Masson;Karim;EVRY-COURCOURONNES, 91000, 415 ALLÉE DES CHAMPS ELYSÉES;4.0;1;0;INCHANGE;
+MasLéa;Masson;Léa;;2.0;1;0;INCHANGE;
+MasMar;Masson;Marion;EVRY-COURCOURONNES, 91000, 367 ALLÉE DES CHAMPS ELYSÉES;4.0;1;0;INCHANGE;
+MasNas;Masson;Nassim;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MasNasx;Masson;Nassim;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MasNat;Masson;Nathalie;;9.0;1;0;INCHANGE;
+MasOli;Masson;Olivier;Evry-Courcouronnes, 91000, 135 Square Gutenberg;0.0;1;0;INCHANGE;
+MasSéb;Masson;Sébastien;Evry-Courcouronnes, 91000, 164 rue Voltaire;3.0;1;0;INCHANGE;
+MasZoé;Masson;Zoé;Evry-Courcouronnes, 297 square La Bruyère;99.0;1;0;INCHANGE;
+MatCam;Mathieu;Camille;Evry;7.0;1;0;INCHANGE;
+MatCam1;Mathieu;Camille;Evry-Courcouronnes, 376 rue du Champtier;9.0;1;0;INCHANGE;
+MatJad;Mathieu;Jade;EVRY-COURCOURONNES, 91000, 190 ALLÉE PABLO NERUDA;7.0;1;0;INCHANGE;
+MatJad1;Mathieu;Jade;;3.0;1;0;INCHANGE;
+MatKar;Mathieu;Karim;Evry-Courcouronnes, 91000, 249 place George Washington;6.0;1;0;INCHANGE;
+MatLou;Mathieu;Louise;Evry-Courcouronnes, 91000, 196 place George Washington;3.0;1;0;INCHANGE;
+MatMan;Mathieu;Manon;Evry-Courcouronnes, 91000, 75 rue des Pyramides;1.0;1;0;INCHANGE;
+MatMar;Mathieu;Marc;;3.0;1;0;INCHANGE;
+MatMay;Mathieu;Maya;Evry-Courcouronnes, 91000, 184 rue des Pyramides;4.0;1;0;INCHANGE;
+MatThé;Mathieu;Théo;Evry-Courcouronnes, 91000, 182 Boulevard Aguado;;1;0;INCHANGE;
+MatYan;Mathieu;Yanis;Evry;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MatYanx;Mathieu;Yanis;Evry;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MatZoé;Mathieu;Zoé;Evry-Courcouronnes, 91000, 171 Rue Du Champtie;9.0;1;0;INCHANGE;
+MerAhm;Mercier;Ahmed;;6.0;1;0;INCHANGE;
+MerAic;Mercier;Aicha;Evry-Courcouronnes, 91000, 174 square La Bruyère;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerAicx;Mercier;Aicha;Evry-Courcouronnes, 91000, 174 square La Bruyère;1.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerAnn;Mercier;Anna;;6.0;1;0;INCHANGE;
+MerBil;Mercier;Bilal;;7.0;1;0;INCHANGE;
+MerCla;Mercier;Clara;Evry-Courcouronnes, 91000, 385 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MerCla1;Mercier;Clara;Evry;2.0;1;0;INCHANGE;
+MerEmm;Mercier;Emma;Evry-Courcouronnes, 91000, 151 rue Voltaire;2.0;1;0;INCHANGE;
+MerEmmx;mercier;Emma;Evry-Courcouronnes, 91000, 151 rue Voltaire;2.0;1;0;INCHANGE;
+MerEva;Mercier;Eva;Evry-Courcouronnes, 223 rue Pablo Picasso;4.0;1;0;INCHANGE;
+MerIdi;Mercier;Idir;Evry-Courcouronnes, 91000, 122 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+MerIdi1;Mercier;Idir;Evry-Courcouronnes, 91000, 18 Square Gutenberg;99.0;1;0;INCHANGE;
+MerInè;Mercier;Inès;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerInèx;Mercier;Inès;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerIsa;Mercier;Isabelle;Evry-Courcouronnes, 91000, 271 allée Pablo Neruda;1.0;1;0;INCHANGE;
+MerJul;Mercier;Julie;Evry-Courcouronnes, 91000, 307 Boulevard Aguado;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerJulx;Mercier;Julie;Evry-Courcouronnes, 91000, 307 Boulevard Aguado;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MerNat;Mercier;Nathalie;Evry-Courcouronnes, 91000, 297 Allee Pablo Nerud;4.0;1;0;INCHANGE;
+MerOli;Mercier;Olivier;Evry-Courcouronnes, 91000, 292 Square Gutenberg;;1;0;INCHANGE;
+MerPau;Mercier;Paul;Evry-Courcouronnes, 35 Rue Pablo Picass;1.0;1;0;INCHANGE;
+MerPie;Mercier;Pierre;;0.0;1;0;INCHANGE;
+MerRom;Mercier;Romain;Evry-Courcouronnes, 91000, 239 Rue Pablo Picass;0.0;1;0;INCHANGE;
+MerSam;Mercier;Samir;Evry-Courcouronnes, 91000, 75 rue des Pyramides;3.0;1;0;INCHANGE;
+MerSéb;Mercier;Sébastien;Evry;2.0;1;0;INCHANGE;
+MerTho;Mercier;Thomas;Evry-Courcouronnes, 297 square La Bruyère;1.0;1;0;INCHANGE;
+MerZoé;Mercier;Zoé;Evry;;1;0;INCHANGE;
+MerZoé1;Mercier;Zoé;;9.0;1;0;INCHANGE;
+MeuAda;Meunier;Adam;EVRY-COURCOURONNES, 91000, 392 ALLEE PABLO NERUD;1.0;1;0;INCHANGE;
+MeuAli;Meunier;Alice;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuAlix;Meunier;Alice;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuGab;Meunier;Gabriel;Evry-Courcouronnes, 91000, 320 square Jacques Prévert;4.0;1;0;INCHANGE;
+MeuIna;Meunier;Inaya;;4.0;1;0;INCHANGE;
+MeuIsa;Meunier;Isabelle;Evry-Courcouronnes, 91000, 50 Rue Pablo Picass;3.0;1;0;INCHANGE;
+MeuIsa1;Meunier;Isabelle;Evry-Courcouronnes, 210 square Jacques Prévert;2.0;1;0;INCHANGE;
+MeuIsa2;Meunier;Isabelle;Evry-Courcouronnes, 91000, 256 square Jacques Prévert;2.0;1;0;INCHANGE;
+MeuJad;Meunier;Jade;Evry-Courcouronnes, 91000, 186 avenue du Lac;6.0;1;0;INCHANGE;
+MeuJad1;Meunier;Jade;;;1;0;INCHANGE;
+MeuLen;Meunier;Lena;Evry-Courcouronnes, 91000, 135 Boulevard Aguado;2.0;1;0;INCHANGE;
+MeuLou;Meunier;Louis;Evry-Courcouronnes, 91000, 165 Boulevard Aguado;3.0;1;0;INCHANGE;
+MeuLuc;Meunier;Lucas;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuLucx;Meunier;Lucas;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuLéa;Meunier;Léa;Evry-Courcouronnes, 91000, 326 Boulevard Aguado;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuLéax;Meunier;Léa;Evry-Courcouronnes, 91000, 326 Boulevard Aguado;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeuMay;Meunier;Maya;;4.0;1;0;INCHANGE;
+MeuMeh;Meunier;Mehdi;;5.0;1;0;INCHANGE;
+MeuSam;Meunier;Samir;Evry-Courcouronnes, 91000, 276 rue du Champtier;;1;0;INCHANGE;
+MeuSéb;Meunier;Sébastien;;2.0;1;0;INCHANGE;
+MeuYas;Meunier;Yasmine;Evry-Courcouronnes, 91000, 177 rue du Champtier;9.0;1;0;INCHANGE;
+MeuYasx;meunier;Yasmine;Evry-Courcouronnes, 91000, 177 rue du Champtier;9.0;1;0;INCHANGE;
+MeyAli;Meyer;Alice;EVRY-COURCOURONNES, 91000, 391 RUE PABLO PICASSO;7.0;1;0;INCHANGE;
+MeyAmé;Meyer;Amélie;Evry-Courcouronnes, 91000, 288 rue Voltaire;4.0;1;0;INCHANGE;
+MeyAxe;Meyer;Axel;Evry-Courcouronnes, 373 rue Pablo Picasso;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeyAxex;Meyer;Axel;Evry-Courcouronnes, 373 rue Pablo Picasso;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MeyEva;Meyer;Eva;Evry-Courcouronnes, 91000, 30 rue Voltaire;99.0;1;0;INCHANGE;
+MeyJul;Meyer;Julie;EVRY-COURCOURONNES, 91000, 224 SQUARE LA BRUYÈRE;;1;0;INCHANGE;
+MeyJul1;Meyer;Jules;Evry-Courcouronnes, 91000, 13 avenue du Lac;6.0;1;0;INCHANGE;
+MeyJul2;Meyer;Julie;Evry;1.0;1;0;INCHANGE;
+MeyLol;Meyer;Lola;;1.0;1;0;INCHANGE;
+MeyLou;Meyer;Louise;Evry-Courcouronnes, 91000, 408 rue des Pyramides;7.0;1;0;INCHANGE;
+MeyNat;Meyer;Nathalie;Evry-Courcouronnes, 91000, 125 rue du Champtier;2.0;1;0;INCHANGE;
+MeyPie;Meyer;Pierre;;0.0;1;0;INCHANGE;
+MeyRos;Meyer;Rose;;4.0;1;0;INCHANGE;
+MeyRos1;Meyer;Rose;EVRY-COURCOURONNES, 91000, 31 R. VOLTAIRE;1.0;1;0;INCHANGE;
+MeySéb;Meyer;Sébastien;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;2.0;1;0;INCHANGE;
+MicAda;Michel;Adam;;9.0;1;0;INCHANGE;
+MicAic;Michel;Aicha;Evry-Courcouronnes, 139 rue Voltaire;2.0;1;0;INCHANGE;
+MicAli;Michel;Alice;Evry-Courcouronnes, 91000, 119 allée Pablo Neruda;9.0;1;0;INCHANGE;
+MicAnn;Michel;Anna;Evry-Courcouronnes, 91000, 340 avenue du Lac;2.0;1;0;INCHANGE;
+MicAnt;Michel;Antoine;;6.0;1;0;INCHANGE;
+MicAnt1;Michel;Antoine;Evry;6.0;1;0;INCHANGE;
+MicArt;Michel;Arthur;Evry-Courcouronnes, 91000, 10 avenue du Lac;;1;0;INCHANGE;
+MicBil;Michel;Bilal;Evry-Courcouronnes, 91000, 34 avenue du Lac;;1;0;INCHANGE;
+MicCla;Michel;Clara;Evry-Courcouronnes, 91000, 105 Square Gutenberg;;1;0;INCHANGE;
+MicJul;Michel;Jules;Evry;5.0;1;0;INCHANGE;
+MicJul1;Michel;Julien;;99.0;1;0;INCHANGE;
+MicLou;Michel;Louise;;;1;0;INCHANGE;
+MicMan;Michel;Manon;Evry-Courcouronnes, 91000, 175 R. Pablo Picasso;2.0;1;0;INCHANGE;
+MicMeh;Michel;Mehdi;Evry-Courcouronnes, 91000, 230 square La Bruyère;2.0;1;0;INCHANGE;
+MicOli;Michel;Olivier;Evry-Courcouronnes, 91000, 55 rue Pablo Picasso;99.0;1;0;INCHANGE;
+MicRom;Michel;Romain;Evry;99.0;1;0;INCHANGE;
+MicRos;Michel;Rose;Evry-Courcouronnes, 352 rue des Pyramides;6.0;1;0;INCHANGE;
+MorAda;Moreau;Adam;;3.0;1;0;INCHANGE;
+MorAda1;Morel;Adam;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorAda1x;Morel;Adam;;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorAli;Morin;Alice;;2.0;1;0;INCHANGE;
+MorAli1;Moreau;Alice;Evry-Courcouronnes, 399 rue du Champtier;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorAli1x;Moreau;Alice;Evry-Courcouronnes, 399 rue du Champtier;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorAli2;Morel;Alice;;2.0;1;0;INCHANGE;
+MorAli3;Moreau;Alice;Evry-Courcouronnes, 78 place George Washington;4.0;1;0;INCHANGE;
+MorAnn;Morin;Anna;Evry-Courcouronnes, 91000, 29 rue Pablo Picasso;9.0;1;0;INCHANGE;
+MorAnn1;Morin;Anna;;1.0;1;0;INCHANGE;
+MorAnn1x;morin;Anna;;1.0;1;0;INCHANGE;
+MorAnt;Morin;Antoine;EVRY-COURCOURONNES, 91000, 131 RUE VOLTAIRE;7.0;1;0;INCHANGE;
+MorAnt1;Morin;Antoine;Evry-Courcouronnes, 91000, 333 rue du Champtier;99.0;1;0;INCHANGE;
+MorArt;Morin;Arthur;Evry-Courcouronnes, 91000, 251 square La Bruyère;3.0;1;0;INCHANGE;
+MorAxe;Moreau;Axel;Evry-Courcouronnes, 91000, 147 avenue du Lac;;1;0;INCHANGE;
+MorBil;Moreau;Bilal;Evry-Courcouronnes, 91000, 366 place George Washington;1.0;1;0;INCHANGE;
+MorChl;Morel;Chloé;;7.0;1;0;INCHANGE;
+MorChl1;Morel;Chloé;Evry;3.0;1;0;INCHANGE;
+MorChl1x;morel;Chloé;Evry;3.0;1;0;INCHANGE;
+MorChlx;morel;Chloé;;7.0;1;0;INCHANGE;
+MorCla;Morin;Claire;Evry-Courcouronnes, 91000, 47 rue Voltaire;99.0;1;0;INCHANGE;
+MorEmm;Morin;Emma;Evry-Courcouronnes, 91000, 355 rue Pablo Picasso;9.0;1;0;INCHANGE;
+MorEnz;Moreau;Enzo;Evry-Courcouronnes, 91000, 255 rue du Champtier;2.0;1;0;INCHANGE;
+MorGab;Moreau;Gabriel;Evry-Courcouronnes, 91000, 23 Boulevard Aguado;5.0;1;0;INCHANGE;
+MorHug;Morin;Hugo;Evry;9.0;1;0;INCHANGE;
+MorIdi;Moreau;Idir;EVRY-COURCOURONNES, 91000, 165 RUE PABLO PICASSO;2.0;1;0;INCHANGE;
+MorIna;Morel;Inaya;EVRY-COURCOURONNES, 91000, 162 SQUARE JACQUES PRÉVERT;1.0;1;0;INCHANGE;
+MorJad;Moreau;Jade;Evry-Courcouronnes, 91000, 149 rue Pablo Picasso;6.0;1;0;INCHANGE;
+MorJul;Morel;Jules;Evry;5.0;1;0;INCHANGE;
+MorJul1;Moreau;Julien;Evry-Courcouronnes, 91000, 412 rue Voltaire;99.0;1;0;INCHANGE;
+MorKar;Moreau;Karim;Evry-Courcouronnes, 105 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+MorLau;Morel;Laura;Evry-Courcouronnes, 91000, 22 rue Voltaire;5.0;1;0;INCHANGE;
+MorLen;Moreau;Lena;EVRY-COURCOURONNES, 91000, 295 PLACE GEORGE WASHINGTON;0.0;1;0;INCHANGE;
+MorLen1;Moreau;Lena;Evry-Courcouronnes, 91000, 208 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorLen1x;Moreau;Lena;Evry-Courcouronnes, 91000, 208 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorLen2;Moreau;Lena;Evry-Courcouronnes, 91000, 387 allée Pablo Neruda;3.0;1;0;INCHANGE;
+MorLin;Morel;Lina;Evry-Courcouronnes, 91000, 363 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MorLinx;morel;Lina;Evry-Courcouronnes, 91000, 363 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MorLol;Morin;Lola;Evry-Courcouronnes, 91000, 245 rue des Pyramides;6.0;1;0;INCHANGE;
+MorLuc;Morel;Lucas;Evry-Courcouronnes, 91000, 88 Allée des Champs Elysées;9.0;1;0;INCHANGE;
+MorLéa;Morel;Léa;EVRY-COURCOURONNES, 91000, 6 SQUARE GUTENBERG;3.0;1;0;INCHANGE;
+MorLéa1;Morin;Léa;;9.0;1;0;INCHANGE;
+MorLéax;morel;Léa;EVRY-COURCOURONNES, 91000, 6 SQUARE GUTENBERG;3.0;1;0;INCHANGE;
+MorMan;Morel;Manon;Evry-Courcouronnes, 91000, 123 Square Gutenberg;6.0;1;0;INCHANGE;
+MorManx;morel;Manon;Evry-Courcouronnes, 91000, 123 Square Gutenberg;6.0;1;0;INCHANGE;
+MorMar;Moreau;Marion;Evry-Courcouronnes, 91000, 315 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MorMar1;Moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MorMar1x;Moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+MorMar1x;moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+MorNat;Morel;Nathalie;Evry;2.0;1;0;INCHANGE;
+MorNat1;Morin;Nathalie;Evry-Courcouronnes, 91000, 99 Boulevard Aguado;0.0;1;0;INCHANGE;
+MorOli;Morel;Olivier;;9.0;1;0;INCHANGE;
+MorOli1;Morin;Olivier;Evry-Courcouronnes, 72 rue Pablo Picasso;;1;0;INCHANGE;
+MorOli2;Morin;Olivier;Evry-Courcouronnes, 91000, 331 Boulevard Aguado;1.0;1;0;INCHANGE;
+MorPie;Moreau;Pierre;Evry;2.0;1;0;INCHANGE;
+MorPie1;Morel;Pierre;Evry-Courcouronnes, 91000, 393 Allée des Champs Elysées;;1;0;INCHANGE;
+MorRom;Moreau;Romain;Evry-Courcouronnes, 91000, 335 place George Washington;6.0;1;0;INCHANGE;
+MorRos;Morel;Rose;EVRY-COURCOURONNES, 91000, 362 SQUARE GUTENBERG;3.0;1;0;INCHANGE;
+MorSam;Morin;Samir;Evry-Courcouronnes, 91000, 361 rue Voltaire;1.0;1;0;INCHANGE;
+MorSar;Morel;Sarah;Evry-Courcouronnes, 91000, 79 rue Pablo Picasso;99.0;1;0;INCHANGE;
+MorSar1;Morel;Sarah;Evry-Courcouronnes, 91000, 186 rue du Champtier;3.0;1;0;INCHANGE;
+MorSof;Morin;Sofia;EVRY-COURCOURONNES, 91000, 230 SQUARE LA BRUYÈRE;1.0;1;0;INCHANGE;
+MorSof1;Morin;Sofia;EVRY-COURCOURONNES, 91000, 281 BOULEVARD AGUADO;7.0;1;0;INCHANGE;
+MorSop;Moreau;Sophie;;7.0;1;0;INCHANGE;
+MorSopx;moreau;Sophie;;7.0;1;0;INCHANGE;
+MorSéb;Morin;Sébastien;Evry-Courcouronnes, 91000, 13 avenue du Lac;0.0;1;0;INCHANGE;
+MorTho;Morel;Thomas;EVRY-COURCOURONNES, 91000, 244 RUE DES PYRAMIDES;6.0;1;0;INCHANGE;
+MorThé;Morel;Théo;EVRY-COURCOURONNES, 91000, 249 PLACE GEORGE WASHINGTON;6.0;1;0;INCHANGE;
+MorZoé;Morin;Zoé;EVRY-COURCOURONNES, 91000, 112 SQUARE JACQUES PRÉVERT;3.0;1;0;INCHANGE;
+MorZoé1;Morin;Zoé;;5.0;1;0;INCHANGE;
+MulAhm;Muller;Ahmed;Evry-Courcouronnes, 91000, 253 Square Gutenberg;2.0;1;0;INCHANGE;
+MulAmé;Muller;Amélie;Evry-Courcouronnes, 91000, 289 avenue du Lac;1.0;1;0;INCHANGE;
+MulBil;Muller;Bilal;Evry;9.0;1;0;INCHANGE;
+MulCam;Muller;Camille;Evry-Courcouronnes, 91000, 243 place George Washington;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MulCam1;Muller;Camille;Evry-Courcouronnes, 91000, 243 place George Washington;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MulCla;Muller;Claire;EVRY-COURCOURONNES, 91000, 58 BOULEVARD AGUADO;3.0;1;0;INCHANGE;
+MulGab;Muller;Gabriel;Evry;6.0;1;0;INCHANGE;
+MulGabx;muller;Gabriel;Evry;6.0;1;0;INCHANGE;
+MulInè;Muller;Inès;EVRY-COURCOURONNES, 91000, 23 BOULEVARD AGUADO;4.0;1;0;INCHANGE;
+MulIsa;Muller;Isabelle;Evry-Courcouronnes, 91000, 108 place George Washington;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MulIsax;Muller;Isabelle;Evry-Courcouronnes, 91000, 108 place George Washington;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+MulLau;Muller;Laura;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;5.0;1;0;INCHANGE;
+MulLen;Muller;Lena;Evry-Courcouronnes, 403 rue Pablo Picasso;4.0;1;0;INCHANGE;
+MulLéa;Muller;Léa;Evry-Courcouronnes, 91000, 94 square Jacques Prévert;4.0;1;0;INCHANGE;
+MulMar;Muller;Marion;Evry-Courcouronnes, 91000, 174 square La Bruyère;1.0;1;0;INCHANGE;
+MulMeh;Muller;Mehdi;Evry-Courcouronnes, 91000, 388 Boulevard Aguado;3.0;1;0;INCHANGE;
+MulNat;Muller;Nathalie;;99.0;1;0;INCHANGE;
+MulOli;Muller;Olivier;;;1;0;INCHANGE;
+MulSof;Muller;Sofia;Evry-Courcouronnes, 91000, 290 allée Pablo Neruda;0.0;1;0;INCHANGE;
+MulSof1;Muller;Sofia;Evry-Courcouronnes, 91000, 108 square Jacques Prévert;0.0;1;0;INCHANGE;
+MulSof2;Muller;Sofia;;3.0;1;0;INCHANGE;
+MulSof3;Muller;Sofia;Evry-Courcouronnes, 6 Allée des Champs Elysées;0.0;1;0;INCHANGE;
+MulSop;Muller;Sophie;Evry;;1;0;INCHANGE;
+NguAda;Nguyen;Adam;Evry-Courcouronnes, 91000, 280 allée Pablo Neruda;7.0;1;0;INCHANGE;
+NguAdax;nguyen;Adam;Evry-Courcouronnes, 91000, 280 allée Pablo Neruda;7.0;1;0;INCHANGE;
+NguAmé;Nguyen;Amélie;Evry-Courcouronnes, 91000, 109 rue Pablo Picasso;5.0;1;0;INCHANGE;
+NguAxe;Nguyen;Axel;Evry-Courcouronnes, 91000, 199 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+NguAxex;nguyen;Axel;Evry-Courcouronnes, 91000, 199 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+NguCam;Nguyen;Camille;;0.0;1;0;INCHANGE;
+NguCamx;nguyen;Camille;;0.0;2;1;CORRIGE;1 copie(s) identique(s) supprimee(s)
+NguChl;Nguyen;Chloé;Evry-Courcouronnes, 307 rue Pablo Picasso;1.0;1;0;INCHANGE;
+NguCla;Nguyen;Claire;Evry-Courcouronnes, 91000, 310 rue Voltaire;9.0;1;0;INCHANGE;
+NguIdi;Nguyen;Idir;;4.0;1;0;INCHANGE;
+NguIna;Nguyen;Inaya;Evry-Courcouronnes, 91000, 405 rue Voltaire;99.0;1;0;INCHANGE;
+NguInè;Nguyen;Inès;Evry-Courcouronnes, 91000, 280 square Jacques Prévert;3.0;1;0;INCHANGE;
+NguJad;Nguyen;Jade;Evry-Courcouronnes, 91000, 25 allée Pablo Neruda;;1;0;INCHANGE;
+NguLau;Nguyen;Laura;Evry-Courcouronnes, 91000, 361 square La Bruyère;7.0;1;0;INCHANGE;
+NguOli;Nguyen;Olivier;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+NguOlix;Nguyen;Olivier;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+NguSop;Nguyen;Sophie;;99.0;1;0;INCHANGE;
+NicAhm;Nicolas;Ahmed;;;1;0;INCHANGE;
+NicAmé;Nicolas;Amélie;;3.0;1;0;INCHANGE;
+NicAnn;Nicolas;Anna;;7.0;1;0;INCHANGE;
+NicCam;Nicolas;Camille;Evry-Courcouronnes, 91000, 337 allée Pablo Neruda;3.0;1;0;INCHANGE;
+NicCla;Nicolas;Claire;Evry-Courcouronnes, 91000, 103 avenue du Lac;3.0;1;0;INCHANGE;
+NicCla1;Nicolas;Claire;Evry-Courcouronnes, 91000, 14 rue des Pyramides;0.0;1;0;INCHANGE;
+NicClax;nicolas;Claire;Evry-Courcouronnes, 91000, 103 avenue du Lac;3.0;1;0;INCHANGE;
+NicEmm;Nicolas;Emma;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+NicEnz;Nicolas;Enzo;EVRY-COURCOURONNES, 91000, 225 ALLÉE DES CHAMPS ELYSÉES;99.0;1;0;INCHANGE;
+NicEva;Nicolas;Eva;Evry-Courcouronnes, 91000, 137 rue des Pyramides;7.0;1;0;INCHANGE;
+NicGab;Nicolas;Gabriel;Evry-Courcouronnes, 91000, 405 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+NicGabx;Nicolas;Gabriel;Evry-Courcouronnes, 91000, 405 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+NicInè;Nicolas;Inès;Evry-Courcouronnes, 384 rue du Champtier;99.0;1;0;INCHANGE;
+NicIsa;Nicolas;Isabelle;;99.0;1;0;INCHANGE;
+NicJad;Nicolas;Jade;Evry-Courcouronnes, 91000, 166 rue Voltaire;7.0;1;0;INCHANGE;
+NicJadx;nicolas;Jade;Evry-Courcouronnes, 91000, 166 rue Voltaire;7.0;1;0;INCHANGE;
+NicJul;Nicolas;Julien;Evry-Courcouronnes, 91000, 165 rue Pablo Picasso;;1;0;INCHANGE;
+NicLol;Nicolas;Lola;EVRY-COURCOURONNES, 91000, 244 RUE DU CHAMPTIER;;1;0;INCHANGE;
+NicLolx;nicolas;Lola;EVRY-COURCOURONNES, 91000, 244 RUE DU CHAMPTIER;;1;0;INCHANGE;
+NicLou;Nicolas;Louis;Evry;5.0;1;0;INCHANGE;
+NicLou1;Nicolas;Louise;Evry-Courcouronnes, 91000, 236 Square Gutenberg;2.0;1;0;INCHANGE;
+NicLuc;Nicolas;Lucas;;3.0;1;0;INCHANGE;
+NicNad;Nicolas;Nadia;Evry-Courcouronnes, 91000, 7 square Jacques Prévert;4.0;1;0;INCHANGE;
+NicZoé;Nicolas;Zoé;Evry-Courcouronnes, 138 Boulevard Aguado;2.0;1;0;INCHANGE;
+NoeAda;Noel;Adam;Evry-Courcouronnes, 91000, 201 Place George Washingto;0.0;1;0;INCHANGE;
+NoeAic;Noel;Aicha;Evry-Courcouronnes, 91000, 64 rue des Pyramides;2.0;1;0;INCHANGE;
+NoeAli;Noel;Alice;Evry-Courcouronnes, 91000, 167 rue Voltaire;;1;0;INCHANGE;
+NoeAnt;Noel;Antoine;Evry-Courcouronnes, 91000, 373 square Jacques Prévert;6.0;1;0;INCHANGE;
+NoeBil;Noel;Bilal;;9.0;1;0;INCHANGE;
+NoeEnz;Noel;Enzo;Evry-Courcouronnes, 91000, 386 square La Bruyère;3.0;1;0;INCHANGE;
+NoeJul;Noel;Julie;Evry-Courcouronnes, 91000, 204 Square Gutenberg;4.0;1;0;INCHANGE;
+NoeLau;Noel;Laura;Evry-Courcouronnes, 91000, 78 allée Pablo Neruda;;1;0;INCHANGE;
+NoeLol;Noel;Lola;Evry-Courcouronnes, 91000, 258 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+NoeMar;Noel;Marc;Evry-Courcouronnes, 91000, 236 rue des Pyramides;2.0;1;0;INCHANGE;
+NoeRom;Noel;Romain;Evry-Courcouronnes, 91000, 98 R. Des Pyramides;7.0;1;0;INCHANGE;
+NoeSam;Noel;Samir;;4.0;1;0;INCHANGE;
+NoeSar;Noel;Sarah;Evry-Courcouronnes, 186 square La Bruyère;0.0;1;0;INCHANGE;
+NoeSop;Noel;Sophie;Evry-Courcouronnes, 91000, 225 rue Pablo Picasso;5.0;1;0;INCHANGE;
+OliAnn;Olivier;Anna;;7.0;1;0;INCHANGE;
+OliAnt;Olivier;Antoine;Evry-Courcouronnes, 91000, 412 rue Voltaire;0.0;1;0;INCHANGE;
+OliArt;Olivier;Arthur;;9.0;1;0;INCHANGE;
+OliEva;Olivier;Eva;Evry-Courcouronnes, 268 allée Pablo Neruda;;1;0;INCHANGE;
+OliGab;Olivier;Gabriel;;7.0;1;0;INCHANGE;
+OliHug;Olivier;Hugo;;5.0;1;0;INCHANGE;
+OliJul;Olivier;Julie;Evry-Courcouronnes, 91000, 342 Square Gutenberg;3.0;1;0;INCHANGE;
+OliJul1;Olivier;Julie;;9.0;1;0;INCHANGE;
+OliLau;Olivier;Laura;Evry-Courcouronnes, 121 rue des Pyramides;3.0;1;0;INCHANGE;
+OliLou;Olivier;Louis;;5.0;1;0;INCHANGE;
+OliLuc;Olivier;Lucas;Evry-Courcouronnes, 91000, 359 rue Voltaire;2.0;1;0;INCHANGE;
+OliLéa;Olivier;Léa;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;2.0;1;0;INCHANGE;
+OliOli;Olivier;Olivier;Evry-Courcouronnes, 91000, 355 R. Voltaire;99.0;1;0;INCHANGE;
+OliOlix;olivier;Olivier;Evry-Courcouronnes, 91000, 355 R. Voltaire;99.0;1;0;INCHANGE;
+OliThé;Olivier;Théo;;9.0;1;0;INCHANGE;
+OliYan;Olivier;Yanis;Evry-Courcouronnes, 91000, 9 Square Gutenber;7.0;1;0;INCHANGE;
+OliYas;Olivier;Yasmine;;5.0;1;0;INCHANGE;
+PerAli;Perez;Alice;Evry-Courcouronnes, 91000, 47 rue Pablo Picasso;1.0;1;0;INCHANGE;
+PerAli1;Perez;Alice;Evry-Courcouronnes, 91000, 142 Square Gutenberg;2.0;1;0;INCHANGE;
+PerAnn;Perez;Anna;;9.0;1;0;INCHANGE;
+PerAnnx;perez;Anna;;9.0;1;0;INCHANGE;
+PerAnt;Perrin;Antoine;Evry-Courcouronnes, 91000, 324 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+PerAxe;Perez;Axel;Evry-Courcouronnes, 91000, 208 rue du Champtier;9.0;1;0;INCHANGE;
+PerBil;Perez;Bilal;;4.0;1;0;INCHANGE;
+PerCam;Perrin;Camille;Evry-Courcouronnes, 91000, 133 allée Pablo Neruda;4.0;1;0;INCHANGE;
+PerCla;Perez;Clara;Evry-Courcouronnes, 91000, 14 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+PerGab;Perrin;Gabriel;EVRY-COURCOURONNES, 91000, 94 BOULEVARD AGUADO;5.0;1;0;INCHANGE;
+PerHug;Perrin;Hugo;EVRY-COURCOURONNES, 91000, 197 RUE VOLTAIRE;6.0;1;0;INCHANGE;
+PerIna;Perez;Inaya;Evry-Courcouronnes, 91000, 74 square La Bruyère;0.0;1;0;INCHANGE;
+PerInè;Perrin;Inès;Evry-Courcouronnes, 91000, 141 rue du Champtier;4.0;1;0;INCHANGE;
+PerJad;Perrin;Jade;Evry-Courcouronnes, 91000, 251 square La Bruyère;99.0;1;0;INCHANGE;
+PerJul;Perrin;Julie;Evry;3.0;1;0;INCHANGE;
+PerJul1;Perez;Julie;EVRY-COURCOURONNES, 91000, 294 SQUARE LA BRUYÈRE;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerJul1x;Perez;Julie;EVRY-COURCOURONNES, 91000, 294 SQUARE LA BRUYÈRE;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerKar;Perez;Karim;EVRY-COURCOURONNES, 91000, 108 ALLEE DES CHAMPS ELYSEE;2.0;1;0;INCHANGE;
+PerKar1;Perez;Karim;Evry-Courcouronnes, 91000, 353 rue Pablo Picasso;9.0;1;0;INCHANGE;
+PerLin;Perrin;Lina;Evry-Courcouronnes, 63 avenue du Lac;3.0;1;0;INCHANGE;
+PerLol;Perrin;Lola;Evry-Courcouronnes, 91000, 172 square La Bruyère;5.0;1;0;INCHANGE;
+PerLuc;Perez;Lucas;;4.0;1;0;INCHANGE;
+PerLéa;Perrin;Léa;EVRY-COURCOURONNES, 91000, 290 PLACE GEORGE WASHINGTON;1.0;1;0;INCHANGE;
+PerMan;Perez;Manon;Evry-Courcouronnes, 91000, 164 allée Pablo Neruda;;1;0;INCHANGE;
+PerMan1;Perez;Manon;Evry-Courcouronnes, 91000, 64 avenue du Lac;7.0;1;0;INCHANGE;
+PerMar;Perrin;Marc;Evry-Courcouronnes, 91000, 45 Square Gutenberg;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerMarx;Perrin;Marc;Evry-Courcouronnes, 91000, 45 Square Gutenberg;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerNad;Perez;Nadia;Evry-Courcouronnes, 91000, 408 place George Washington;2.0;1;0;INCHANGE;
+PerNad1;Perrin;Nadia;Evry;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerNad1x;Perrin;Nadia;Evry;3.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+PerNad1x;perrin;Nadia;Evry;3.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+PerNas;Perrin;Nassim;Evry-Courcouronnes, 91000, 296 square Jacques Prévert;6.0;1;0;INCHANGE;
+PerNas1;Perrin;Nassim;Evry;9.0;1;0;INCHANGE;
+PerNat;Perrin;Nathalie;Evry-Courcouronnes, 91000, 413 square Jacques Prévert;6.0;1;0;INCHANGE;
+PerNat1;Perrin;Nathan;EVRY-COURCOURONNES, 91000, 280 RUE DES PYRAMIDES;7.0;1;0;INCHANGE;
+PerOli;Perez;Olivier;Evry-Courcouronnes, 91000, 26 rue Voltaire;1.0;1;0;INCHANGE;
+PerOli1;Perez;Olivier;Evry-Courcouronnes, 91000, 247 place George Washington;2.0;1;0;INCHANGE;
+PerOli2;Perez;Olivier;Evry-Courcouronnes, 91000, 17 Square La Bruyer;6.0;1;0;INCHANGE;
+PerPie;Perez;Pierre;Evry-Courcouronnes, 91000, 128 Square La Bruyer;4.0;1;0;INCHANGE;
+PerSar;Perez;Sarah;;;1;0;INCHANGE;
+PerSéb;Perez;Sébastien;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerSébx;Perez;Sébastien;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PerTho;Perez;Thomas;Evry-Courcouronnes, 91000, 379 rue du Champtier;3.0;1;0;INCHANGE;
+PerThé;Perrin;Théo;Evry-Courcouronnes, 91000, 39 place George Washington;3.0;1;0;INCHANGE;
+PetAli;Petit;Alice;Evry-Courcouronnes, 91000, 397 rue Pablo Picasso;1.0;1;0;INCHANGE;
+PetMar;Petit;Marion;Evry-Courcouronnes, 91000, 243 place George Washington;;1;0;INCHANGE;
+PetMay;Petit;Maya;Evry-Courcouronnes, 14 Boulevard Aguado;0.0;1;0;INCHANGE;
+PetMay1;Petit;Maya;Evry-Courcouronnes, 82 square Jacques Prévert;6.0;1;0;INCHANGE;
+PetNat;Petit;Nathalie;;5.0;1;0;INCHANGE;
+PetSar;Petit;Sarah;;1.0;1;0;INCHANGE;
+PetSof;Petit;Sofia;;9.0;1;0;INCHANGE;
+PetSop;Petit;Sophie;EVRY-COURCOURONNES, 91000, 207 SQUARE GUTENBERG;4.0;1;0;INCHANGE;
+PetSéb;Petit;Sébastien;Evry;3.0;1;0;INCHANGE;
+PhiAhm;Philippe;Ahmed;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;2.0;1;0;INCHANGE;
+PhiAmé;Philippe;Amélie;EVRY-COURCOURONNES, 91000, 302 RUE VOLTAIRE;4.0;1;0;INCHANGE;
+PhiAnn;Philippe;Anna;Evry-Courcouronnes, 91000, 92 allée Pablo Neruda;6.0;1;0;INCHANGE;
+PhiAxe;Philippe;Axel;Evry-Courcouronnes, 91000, 14 rue des Pyramides;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiAxe1;Philippe;Axel;Evry-Courcouronnes, 234 place George Washington;6.0;1;0;INCHANGE;
+PhiAxex;Philippe;Axel;Evry-Courcouronnes, 91000, 14 rue des Pyramides;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiCam;Philippe;Camille;Evry-Courcouronnes, 91000, 81 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiCam1;Philippe;Camille;Evry;6.0;1;0;INCHANGE;
+PhiCam2;Philippe;Camille;;4.0;1;0;INCHANGE;
+PhiCamx;Philippe;Camille;Evry-Courcouronnes, 91000, 81 rue du Champtier;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiCla;Philippe;Clara;EVRY-COURCOURONNES, 91000, 61 ALLÉE PABLO NERUDA;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiClax;Philippe;Clara;EVRY-COURCOURONNES, 91000, 61 ALLÉE PABLO NERUDA;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PhiGab;Philippe;Gabriel;EVRY-COURCOURONNES, 91000, 267 AVENUE DU LAC;3.0;1;0;INCHANGE;
+PhiJul;Philippe;Julie;Evry;4.0;1;0;INCHANGE;
+PhiJul1;Philippe;Jules;Evry;5.0;1;0;INCHANGE;
+PhiLau;Philippe;Laura;Evry-Courcouronnes, 91000, 346 allée Pablo Neruda;5.0;1;0;INCHANGE;
+PhiLen;Philippe;Lena;Evry-Courcouronnes, 91000, 368 rue du Champtier;9.0;1;0;INCHANGE;
+PhiLol;Philippe;Lola;Evry-Courcouronnes, 91000, 74 allée Pablo Neruda;4.0;1;0;INCHANGE;
+PhiLuc;Philippe;Lucas;;2.0;1;0;INCHANGE;
+PhiLéa;Philippe;Léa;Evry-Courcouronnes, 91000, 406 rue Pablo Picasso;1.0;1;0;INCHANGE;
+PhiNas;Philippe;Nassim;Evry-Courcouronnes, 91000, 18 rue du Champtier;1.0;1;0;INCHANGE;
+PhiNat;Philippe;Nathan;Evry-Courcouronnes, 91000, 156 Boulevard Aguado;0.0;1;0;INCHANGE;
+PhiNat1;Philippe;Nathan;;2.0;1;0;INCHANGE;
+PhiPie;Philippe;Pierre;Evry-Courcouronnes, 91000, 322 rue des Pyramides;6.0;1;0;INCHANGE;
+PhiZoé;Philippe;Zoé;Evry-Courcouronnes, 150 square La Bruyère;1.0;1;0;INCHANGE;
+PicAic;Picard;Aicha;Evry-Courcouronnes, 91000, 36 rue des Pyramides;7.0;1;0;INCHANGE;
+PicAic1;Picard;Aicha;Evry-Courcouronnes, 91000, 317 rue du Champtier;;1;0;INCHANGE;
+PicBil;Picard;Bilal;Evry-Courcouronnes, 91000, 251 Square Gutenberg;5.0;1;0;INCHANGE;
+PicEnz;Picard;Enzo;Evry-Courcouronnes, 91000, 145 allée Pablo Neruda;2.0;1;0;INCHANGE;
+PicEva;Picard;Eva;;2.0;1;0;INCHANGE;
+PicGab;Picard;Gabriel;Evry-Courcouronnes, 91000, 157 rue des Pyramides;3.0;1;0;INCHANGE;
+PicInè;Picard;Inès;EVRY-COURCOURONNES, 91000, 310 SQUARE LA BRUYÈRE;9.0;1;0;INCHANGE;
+PicJul;Picard;Julien;Evry;9.0;1;0;INCHANGE;
+PicLou;Picard;Louis;Evry-Courcouronnes, 91000, 388 Boulevard Aguado;6.0;1;0;INCHANGE;
+PicMan;Picard;Manon;EVRY-COURCOURONNES, 91000, 110 SQUARE LA BRUYÈRE;3.0;1;0;INCHANGE;
+PicMar;Picard;Marc;Evry-Courcouronnes, 91000, 371 rue Pablo Picasso;;1;0;INCHANGE;
+PicMeh;Picard;Mehdi;EVRY-COURCOURONNES, 91000, 407 SQUARE LA BRUYÈRE;2.0;1;0;INCHANGE;
+PicOli;Picard;Olivier;Evry-Courcouronnes, 91000, 151 Square Gutenberg;7.0;1;0;INCHANGE;
+PicPie;Picard;Pierre;EVRY-COURCOURONNES, 91000, 97 ALLÉE PABLO NERUDA;6.0;1;0;INCHANGE;
+PicSam;Picard;Samir;Evry-Courcouronnes, 91000, 103 allée Pablo Neruda;1.0;1;0;INCHANGE;
+PieAmé;Pierre;Amélie;Evry-Courcouronnes, 91000, 320 rue du Champtier;3.0;1;0;INCHANGE;
+PieAméx;pierre;Amélie;Evry-Courcouronnes, 91000, 320 rue du Champtier;3.0;1;0;INCHANGE;
+PieAnn;Pierre;Anna;Evry-Courcouronnes, 91000, 61 rue Voltaire;99.0;1;0;INCHANGE;
+PieAnn1;Pierre;Anna;Evry;9.0;1;0;INCHANGE;
+PieAnt;Pierre;Antoine;Evry-Courcouronnes, 91000, 336 Square Gutenberg;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PieAntx;Pierre;Antoine;Evry-Courcouronnes, 91000, 336 Square Gutenberg;99.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PieEmm;Pierre;Emma;Evry-Courcouronnes, 91000, 14 allée Pablo Neruda;;1;0;INCHANGE;
+PieGab;Pierre;Gabriel;Evry-Courcouronnes, 91000, 379 rue Pablo Picasso;1.0;1;0;INCHANGE;
+PieGab1;Pierre;Gabriel;Evry-Courcouronnes, 339 Boulevard Aguado;5.0;1;0;INCHANGE;
+PieIdi;Pierre;Idir;Evry-Courcouronnes, 91000, 15 place George Washington;;1;0;INCHANGE;
+PieIna;Pierre;Inaya;Evry;4.0;1;0;INCHANGE;
+PieInax;pierre;Inaya;Evry;4.0;1;0;INCHANGE;
+PieJad;Pierre;Jade;;4.0;1;0;INCHANGE;
+PieLol;Pierre;Lola;Evry-Courcouronnes, 144 place George Washington;99.0;1;0;INCHANGE;
+PieLol1;Pierre;Lola;Evry-Courcouronnes, 95 square Jacques Prévert;;1;0;INCHANGE;
+PieRos;Pierre;Rose;Evry-Courcouronnes, 91000, 370 allée Pablo Neruda;2.0;1;0;INCHANGE;
+PieSam;Pierre;Samir;Evry-Courcouronnes, 91000, 344 rue du Champtier;99.0;1;0;INCHANGE;
+PieSar;Pierre;Sarah;Evry-Courcouronnes, 91000, 218 Rue Pablo Picass;7.0;1;0;INCHANGE;
+PieThé;Pierre;Théo;Evry-Courcouronnes, 91000, 370 Boulevard Aguado;2.0;1;0;INCHANGE;
+PieZoé;Pierre;Zoé;Evry-Courcouronnes, 91000, 322 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+PieZoéx;Pierre;Zoé;Evry-Courcouronnes, 91000, 322 rue Voltaire;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenAhm;Renard;Ahmed;Evry-Courcouronnes, 91000, 404 Square Gutenberg;6.0;1;0;INCHANGE;
+RenArt;Renard;Arthur;Evry-Courcouronnes, 91000, 268 Rue Voltair;99.0;1;0;INCHANGE;
+RenAxe;Renard;Axel;Evry-Courcouronnes, 91000, 393 rue du Champtier;2.0;1;0;INCHANGE;
+RenChl;Renard;Chloé;Evry-Courcouronnes, 91000, 239 place George Washington;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenChlx;Renard;Chloé;Evry-Courcouronnes, 91000, 239 place George Washington;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenCla;Renaud;Clara;;4.0;1;0;INCHANGE;
+RenCla1;Renaud;Claire;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;7.0;1;0;INCHANGE;
+RenCla2;Renard;Clara;EVRY-COURCOURONNES, 91000, 132 SQUARE GUTENBERG;;1;0;INCHANGE;
+RenCla3;Renaud;Clara;Evry-Courcouronnes, 91000, 332 rue Pablo Picasso;0.0;1;0;INCHANGE;
+RenEva;Renard;Eva;Evry-Courcouronnes, 18 Square Gutenberg;2.0;1;0;INCHANGE;
+RenIdi;Renaud;Idir;Evry-Courcouronnes, 91000, 274 rue des Pyramides;3.0;1;0;INCHANGE;
+RenIdi1;Renard;Idir;Evry-Courcouronnes, 91000, 409 Square Gutenberg;6.0;1;0;INCHANGE;
+RenIdi2;Renard;Idir;;6.0;1;0;INCHANGE;
+RenIsa;Renaud;Isabelle;Evry-Courcouronnes, 91000, 131 rue Pablo Picasso;;1;0;INCHANGE;
+RenIsa1;Renaud;Isabelle;Evry-Courcouronnes, 91000, 376 allée Pablo Neruda;5.0;1;0;INCHANGE;
+RenJul;Renard;Julie;EVRY-COURCOURONNES, 91000, 410 ALLÉE PABLO NERUDA;99.0;1;0;INCHANGE;
+RenJul1;Renaud;Julie;Evry-Courcouronnes, 84 rue Voltaire;4.0;1;0;INCHANGE;
+RenKar;Renaud;Karim;Evry-Courcouronnes, 91000, 186 square La Bruyère;1.0;1;0;INCHANGE;
+RenLau;Renard;Laura;Evry-Courcouronnes, 91000, 135 square La Bruyère;3.0;1;0;INCHANGE;
+RenLau1;Renaud;Laura;Evry-Courcouronnes, 91000, 301 avenue du Lac;1.0;1;0;INCHANGE;
+RenLen;Renard;Lena;Evry-Courcouronnes, 91000, 267 avenue du Lac;6.0;1;0;INCHANGE;
+RenLin;Renaud;Lina;;7.0;1;0;INCHANGE;
+RenLinx;renaud;Lina;;7.0;1;0;INCHANGE;
+RenLuc;Renard;Lucas;Evry-Courcouronnes, 91000, 32 square La Bruyère;6.0;1;0;INCHANGE;
+RenLuc1;Renaud;Lucas;Evry-Courcouronnes, 91000, 342 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+RenLuc2;Renard;Lucas;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;2.0;1;0;INCHANGE;
+RenMar;Renaud;Marion;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenMarx;Renaud;Marion;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenMay;Renaud;Maya;Evry-Courcouronnes, 91000, 364 Boulevard Aguado;3.0;1;0;INCHANGE;
+RenRay;Renard;Rayan;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;6.0;1;0;INCHANGE;
+RenRay1;Renaud;Rayan;;6.0;1;0;INCHANGE;
+RenRom;Renard;Romain;Evry-Courcouronnes, 91000, 324 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+RenSof;Renaud;Sofia;;2.0;1;0;INCHANGE;
+RenSop;Renaud;Sophie;Evry-Courcouronnes, 91000, 131 square La Bruyère;6.0;1;0;INCHANGE;
+RenSop1;Renaud;Sophie;Evry-Courcouronnes, 91000, 229 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RenSop1x;Renaud;Sophie;Evry-Courcouronnes, 91000, 229 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ReyArt;Rey;Arthur;EVRY-COURCOURONNES, 91000, 165 BOULEVARD AGUADO;1.0;1;0;INCHANGE;
+ReyBil;Rey;Bilal;Evry;5.0;1;0;INCHANGE;
+ReyBil1;Rey;Bilal;Evry-Courcouronnes, 91000, 385 Allée des Champs Elysées;2.0;1;0;INCHANGE;
+ReyBil2;Rey;Bilal;;3.0;1;0;INCHANGE;
+ReyHug;Rey;Hugo;Evry-Courcouronnes, 188 place George Washington;6.0;1;0;INCHANGE;
+ReyInè;Rey;Inès;;0.0;1;0;INCHANGE;
+ReyJad;Rey;Jade;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;4.0;1;0;INCHANGE;
+ReyJul;Rey;Julien;Evry-Courcouronnes, 91000, 410 rue du Champtier;99.0;1;0;INCHANGE;
+ReyLol;Rey;Lola;Evry-Courcouronnes, 91000, 339 Boulevard Aguado;5.0;1;0;INCHANGE;
+ReyNat;Rey;Nathalie;Evry-Courcouronnes, 51 square Jacques Prévert;5.0;1;0;INCHANGE;
+ReyRos;Rey;Rose;Evry-Courcouronnes, 91000, 141 rue du Champtier;3.0;1;0;INCHANGE;
+RicAnn;Richard;Anna;Evry-Courcouronnes, 91000, 358 rue du Champtier;6.0;1;0;INCHANGE;
+RicBil;Richard;Bilal;EVRY-COURCOURONNES, 91000, 385 ALLÉE DES CHAMPS ELYSÉES;6.0;1;0;INCHANGE;
+RicCla;Richard;Clara;EVRY-COURCOURONNES, 91000, 330 BOULEVARD AGUADO;2.0;1;0;INCHANGE;
+RicInè;Richard;Inès;EVRY-COURCOURONNES, 91000, 119 SQUARE JACQUES PRÉVERT;0.0;1;0;INCHANGE;
+RicJul;Richard;Julien;EVRY-COURCOURONNES, 91000, 363 RUE PABLO PICASSO;0.0;1;0;INCHANGE;
+RicJul1;Richard;Julien;;6.0;1;0;INCHANGE;
+RicLau;Richard;Laura;Evry-Courcouronnes, 91000, 43 square Jacques Prévert;5.0;1;0;INCHANGE;
+RicLau1;Richard;Laura;Evry-Courcouronnes, 91000, 97 square Jacques Prévert;;1;0;INCHANGE;
+RicLou;Richard;Louise;;;1;0;INCHANGE;
+RicMay;Richard;Maya;Evry;9.0;1;0;INCHANGE;
+RicMeh;Richard;Mehdi;Evry;5.0;1;0;INCHANGE;
+RicPau;Richard;Paul;Evry-Courcouronnes, 91000, 46 rue des Pyramides;7.0;1;0;INCHANGE;
+RicPaux;richard;Paul;Evry-Courcouronnes, 91000, 46 rue des Pyramides;7.0;1;0;INCHANGE;
+RicRos;Richard;Rose;Evry-Courcouronnes, 91000, 408 place George Washington;;1;0;INCHANGE;
+RicSéb;Richard;Sébastien;;6.0;1;0;INCHANGE;
+RicTho;Richard;Thomas;Evry-Courcouronnes, 91000, 135 rue des Pyramides;99.0;1;0;INCHANGE;
+RicTho1;Richard;Thomas;;2.0;1;0;INCHANGE;
+RicThé;Richard;Théo;;9.0;1;0;INCHANGE;
+RicYan;Richard;Yanis;;99.0;1;0;INCHANGE;
+RicYan1;Richard;Yanis;EVRY-COURCOURONNES, 91000, 93 SQUARE GUTENBERG;0.0;1;0;INCHANGE;
+RobAda;Robin;Adam;Evry-Courcouronnes, 73 square Jacques Prévert;;1;0;INCHANGE;
+RobAnn;Robin;Anna;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;0.0;1;0;INCHANGE;
+RobAnn1;Robert;Anna;;6.0;1;0;INCHANGE;
+RobAnt;Robin;Antoine;EVRY-COURCOURONNES, 91000, 204 RUE DU CHAMPTIER;6.0;1;0;INCHANGE;
+RobAxe;Robin;Axel;;99.0;1;0;INCHANGE;
+RobAxex;robin;Axel;;99.0;1;0;INCHANGE;
+RobEnz;Robin;Enzo;Evry-Courcouronnes, 91000, 186 R. Voltaire;1.0;1;0;INCHANGE;
+RobEnz1;Robert;Enzo;Evry-Courcouronnes, 91000, 294 allée Pablo Neruda;5.0;1;0;INCHANGE;
+RobIdi;Robert;Idir;Evry-Courcouronnes, 91000, 301 rue Voltaire;3.0;1;0;INCHANGE;
+RobIdi1;Robert;Idir;Evry-Courcouronnes, 178 rue du Champtier;7.0;1;0;INCHANGE;
+RobIna;Robert;Inaya;Evry-Courcouronnes, 310 rue des Pyramides;9.0;1;0;INCHANGE;
+RobInè;Robin;Inès;Evry-Courcouronnes, 91000, 187 square Jacques Prévert;9.0;1;0;INCHANGE;
+RobInè1;Robin;Inès;Evry-Courcouronnes, 91000, 247 Square Gutenberg;;1;0;INCHANGE;
+RobJul;Robin;Julie;;0.0;1;0;INCHANGE;
+RobLen;Robin;Lena;Evry;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RobLenx;Robin;Lena;Evry;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RobLol;Robert;Lola;Evry;4.0;1;0;INCHANGE;
+RobLou;Robert;Louis;Evry-Courcouronnes, 155 rue Pablo Picasso;99.0;1;0;INCHANGE;
+RobLou1;Robin;Louis;Evry-Courcouronnes, 91000, 220 Square Gutenberg;99.0;1;0;INCHANGE;
+RobLou2;Robin;Louise;Evry-Courcouronnes, 91000, 95 square La Bruyère;1.0;1;0;INCHANGE;
+RobLuc;Robin;Lucas;;0.0;1;0;INCHANGE;
+RobLéa;Robert;Léa;EVRY-COURCOURONNES, 91000, 91 SQUARE LA BRUYÈRE;4.0;1;0;INCHANGE;
+RobMan;Robert;Manon;Evry-Courcouronnes, 91000, 76 allée Pablo Neruda;1.0;1;0;INCHANGE;
+RobMar;Robin;Marion;Evry-Courcouronnes, 91000, 47 rue Voltaire;6.0;1;0;INCHANGE;
+RobMar1;Robin;Marion;;3.0;1;0;INCHANGE;
+RobMeh;Robert;Mehdi;Evry-Courcouronnes, 53 allée Pablo Neruda;;1;0;INCHANGE;
+RobNad;Robin;Nadia;;4.0;1;0;INCHANGE;
+RobNad1;Robert;Nadia;Evry-Courcouronnes, 91000, 95 allée Pablo Neruda;99.0;1;0;INCHANGE;
+RobNas;Robin;Nassim;;3.0;1;0;INCHANGE;
+RobNas1;Robert;Nassim;Evry-Courcouronnes, 91000, 162 square Jacques Prévert;4.0;1;0;INCHANGE;
+RobOli;Robin;Olivier;;3.0;1;0;INCHANGE;
+RobOli1;Robert;Olivier;;4.0;1;0;INCHANGE;
+RobPau;Robert;Paul;Evry-Courcouronnes, 91000, 257 avenue du Lac;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RobPau1;Robin;Paul;Evry-Courcouronnes, 91000, 341 allée Pablo Neruda;3.0;1;0;INCHANGE;
+RobPaux;Robert;Paul;Evry-Courcouronnes, 91000, 257 avenue du Lac;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RobPie;Robert;Pierre;Evry-Courcouronnes, 91000, 57 rue Voltaire;5.0;1;0;INCHANGE;
+RobRom;Robert;Romain;Evry-Courcouronnes, 91000, 419 Square Gutenberg;6.0;1;0;INCHANGE;
+RobSar;Robert;Sarah;Evry-Courcouronnes, 91000, 403 rue du Champtier;6.0;1;0;INCHANGE;
+RobSop;Robin;Sophie;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;5.0;1;0;INCHANGE;
+RobSéb;Robin;Sébastien;EVRY-COURCOURONNES, 91000, 109 RUE DES PYRAMIDES;6.0;1;0;INCHANGE;
+RobYan;Robert;Yanis;;9.0;1;0;INCHANGE;
+RocAnt;Roche;Antoine;Evry-Courcouronnes, 91000, 125 square Jacques Prévert;6.0;1;0;INCHANGE;
+RocArt;Roche;Arthur;Evry-Courcouronnes, 91000, 192 R. Du Champtier;6.0;1;0;INCHANGE;
+RocAxe;Roche;Axel;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocAxex;Roche;Axel;;5.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocEnz;Roche;Enzo;;0.0;1;0;INCHANGE;
+RocGab;Roche;Gabriel;Evry-Courcouronnes, 16 Square Gutenberg;6.0;1;0;INCHANGE;
+RocGabx;roche;Gabriel;Evry-Courcouronnes, 16 Square Gutenberg;6.0;1;0;INCHANGE;
+RocHug;Roche;Hugo;EVRY-COURCOURONNES, 91000, 405 RUE DES PYRAMIDES;7.0;1;0;INCHANGE;
+RocIdi;Roche;Idir;Evry-Courcouronnes, 91000, 182 avenue du Lac;;1;0;INCHANGE;
+RocIsa;Roche;Isabelle;Evry-Courcouronnes, 91000, 202 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocIsa1;Roche;Isabelle;Evry-Courcouronnes, 91000, 17 Square La Bruyer;2.0;1;0;INCHANGE;
+RocIsax;Roche;Isabelle;Evry-Courcouronnes, 91000, 202 Square Gutenberg;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocJul;Roche;Julien;Evry;5.0;1;0;INCHANGE;
+RocKar;Roche;Karim;;1.0;1;0;INCHANGE;
+RocLen;Roche;Lena;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocLenx;Roche;Lena;;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RocLol;Roche;Lola;Evry-Courcouronnes, 91000, 362 rue des Pyramides;7.0;1;0;INCHANGE;
+RocMar;Roche;Marc;;99.0;1;0;INCHANGE;
+RocMay;Roche;Maya;EVRY-COURCOURONNES, 91000, 31 R. VOLTAIRE;;1;0;INCHANGE;
+RocNas;Roche;Nassim;Evry-Courcouronnes, 156 place George Washington;2.0;1;0;INCHANGE;
+RocSof;Roche;Sofia;Evry-Courcouronnes, 204 place George Washington;6.0;1;0;INCHANGE;
+RocSof1;Roche;Sofia;Evry-Courcouronnes, 91000, 152 place George Washington;6.0;1;0;INCHANGE;
+RocTho;Roche;Thomas;;0.0;1;0;INCHANGE;
+RocYan;Roche;Yanis;EVRY-COURCOURONNES, 91000, 266 RUE VOLTAIRE;99.0;1;0;INCHANGE;
+RogAic;Roger;Aicha;Evry-Courcouronnes, 91000, 356 place George Washington;5.0;1;0;INCHANGE;
+RogAmé;Roger;Amélie;Evry-Courcouronnes, 91000, 221 rue Pablo Picasso;9.0;1;0;INCHANGE;
+RogAnt;Roger;Antoine;Evry-Courcouronnes, 91000, 77 avenue du Lac;;1;0;INCHANGE;
+RogAnt1;Roger;Antoine;Evry-Courcouronnes, 226 Avenue Du La;4.0;1;0;INCHANGE;
+RogAxe;Roger;Axel;Evry-Courcouronnes, 91000, 117 rue des Pyramides;4.0;1;0;INCHANGE;
+RogAxe1;Roger;Axel;;9.0;1;0;INCHANGE;
+RogCam;Roger;Camille;Evry;7.0;1;0;INCHANGE;
+RogCam1;Roger;Camille;Evry-Courcouronnes, 91000, 209 square Jacques Prévert;7.0;1;0;INCHANGE;
+RogEva;Roger;Eva;Evry-Courcouronnes, 153 place George Washington;4.0;1;0;INCHANGE;
+RogJad;Roger;Jade;Evry;4.0;1;0;INCHANGE;
+RogJul;Roger;Julien;Evry;1.0;1;0;INCHANGE;
+RogKar;Roger;Karim;Evry-Courcouronnes, 91000, 149 place George Washington;0.0;1;0;INCHANGE;
+RogLuc;Roger;Lucas;Evry-Courcouronnes, 91000, 21 rue du Champtier;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RogLucx;Roger;Lucas;Evry-Courcouronnes, 91000, 21 rue du Champtier;7.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RogMar;Roger;Marion;EVRY-COURCOURONNES, 91000, 107 ALLÉE PABLO NERUDA;6.0;1;0;INCHANGE;
+RogMay;Roger;Maya;EVRY-COURCOURONNES, 91000, 112 SQUARE JACQUES PRÉVERT;4.0;1;0;INCHANGE;
+RogMeh;Roger;Mehdi;Evry-Courcouronnes, 91000, 216 square La Bruyère;7.0;1;0;INCHANGE;
+RogMehx;roger;Mehdi;Evry-Courcouronnes, 91000, 216 square La Bruyère;7.0;1;0;INCHANGE;
+RogNad;Roger;Nadia;Evry-Courcouronnes, 91000, 10 Square Gutenberg;2.0;1;0;INCHANGE;
+RogSop;Roger;Sophie;Evry-Courcouronnes, 241 square La Bruyère;9.0;1;0;INCHANGE;
+RogTho;Roger;Thomas;Evry-Courcouronnes, 91000, 367 place George Washington;5.0;1;0;INCHANGE;
+RogZoé;Roger;Zoé;Evry-Courcouronnes, 175 Place George Washingto;4.0;1;0;INCHANGE;
+RolAli;Rolland;Alice;;1.0;1;0;INCHANGE;
+RolAxe;Rolland;Axel;EVRY-COURCOURONNES, 91000, 203 AVENUE DU LAC;7.0;1;0;INCHANGE;
+RolChl;Rolland;Chloé;Evry-Courcouronnes, 91000, 258 rue des Pyramides;4.0;1;0;INCHANGE;
+RolCla;Rolland;Claire;;;1;0;INCHANGE;
+RolCla1;Rolland;Clara;Evry-Courcouronnes, 91000, 7 square Jacques Prévert;5.0;1;0;INCHANGE;
+RolEmm;Rolland;Emma;EVRY-COURCOURONNES, 91000, 79 ALLÉE DES CHAMPS ELYSÉES;1.0;1;0;INCHANGE;
+RolEnz;Rolland;Enzo;;99.0;1;0;INCHANGE;
+RolIsa;Rolland;Isabelle;;5.0;1;0;INCHANGE;
+RolLin;Rolland;Lina;EVRY-COURCOURONNES, 91000, 222 RUE DES PYRAMIDES;9.0;1;0;INCHANGE;
+RolMan;Rolland;Manon;;99.0;1;0;INCHANGE;
+RolMay;Rolland;Maya;Evry-Courcouronnes, 91000, 152 place George Washington;6.0;1;0;INCHANGE;
+RolMay1;Rolland;Maya;;2.0;1;0;INCHANGE;
+RolPau;Rolland;Paul;Evry-Courcouronnes, 91000, 105 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+RolYan;Rolland;Yanis;Evry-Courcouronnes, 91000, 299 square La Bruyère;5.0;1;0;INCHANGE;
+RouAda;Roussel;Adam;Evry;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouAda1;Roux;Adam;Evry-Courcouronnes, 199 rue des Pyramides;3.0;1;0;INCHANGE;
+RouAdax;Roussel;Adam;Evry;2.0;2;1;A_VERIFIER;1 copie(s) identique(s) supprimee(s) | Fusion impossible : Nom | Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+RouAdax;roussel;Adam;Evry;2.0;1;0;A_VERIFIER;Fusion impossible : Nom | Cle repetee (ID_Personne) : 2 lignes distinctes conservees
+RouAhm;Roussel;Ahmed;EVRY-COURCOURONNES, 91000, 288 RUE VOLTAIRE;;1;0;INCHANGE;
+RouAhm1;Roux;Ahmed;;4.0;1;0;INCHANGE;
+RouAic;Roux;Aicha;Evry;5.0;1;0;INCHANGE;
+RouAli;Rousseau;Alice;Evry-Courcouronnes, 91000, 357 allée Pablo Neruda;1.0;1;0;INCHANGE;
+RouAli1;Roussel;Alice;EVRY-COURCOURONNES, 91000, 408 SQUARE JACQUES PRÉVERT;6.0;1;0;INCHANGE;
+RouCam;Roux;Camille;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouCam1;Rousseau;Camille;;99.0;1;0;INCHANGE;
+RouCam1x;rousseau;Camille;;99.0;1;0;INCHANGE;
+RouCamx;Roux;Camille;;2.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouChl;Roux;Chloé;;;1;0;INCHANGE;
+RouChl1;Rousseau;Chloé;Evry-Courcouronnes, 91000, 110 allée Pablo Neruda;9.0;1;0;INCHANGE;
+RouChl2;Rousseau;Chloé;Evry;3.0;1;0;INCHANGE;
+RouCla;Rousseau;Claire;;7.0;1;0;INCHANGE;
+RouEmm;Roux;Emma;Evry-Courcouronnes, 124 avenue du Lac;1.0;1;0;INCHANGE;
+RouEnz;Roux;Enzo;;1.0;1;0;INCHANGE;
+RouEnz1;Roussel;Enzo;;1.0;1;0;INCHANGE;
+RouGab;Rousseau;Gabriel;Evry-Courcouronnes, 2 rue Voltaire;5.0;1;0;INCHANGE;
+RouGab1;Roux;Gabriel;Evry-Courcouronnes, 91000, 201 Place George Washingto;1.0;1;0;INCHANGE;
+RouGab2;Roux;Gabriel;Evry-Courcouronnes, 91000, 15 square Jacques Prévert;4.0;1;0;INCHANGE;
+RouGab2x;roux;Gabriel;Evry-Courcouronnes, 91000, 15 square Jacques Prévert;4.0;1;0;INCHANGE;
+RouInè;Rousseau;Inès;Evry-Courcouronnes, 91000, 94 rue du Champtier;99.0;1;0;INCHANGE;
+RouInè1;Roussel;Inès;Evry-Courcouronnes, 91000, 275 square La Bruyère;4.0;1;0;INCHANGE;
+RouJul;Roux;Julie;Evry-Courcouronnes, 91000, 330 square Jacques Prévert;9.0;1;0;INCHANGE;
+RouJul1;Rousseau;Julie;Evry;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouJul1x;Rousseau;Julie;Evry;9.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouJul2;Roux;Julien;Evry-Courcouronnes, 91000, 323 rue du Champtier;1.0;1;0;INCHANGE;
+RouJul3;Roussel;Julie;Evry-Courcouronnes, 91000, 384 allée Pablo Neruda;99.0;1;0;INCHANGE;
+RouJul4;Roussel;Julien;Evry-Courcouronnes, 91000, 49 square Jacques Prévert;4.0;1;0;INCHANGE;
+RouLau;Roussel;Laura;EVRY-COURCOURONNES, 91000, 119 SQUARE LA BRUYÈRE;99.0;1;0;INCHANGE;
+RouLin;Rousseau;Lina;Evry-Courcouronnes, 91000, 117 square Jacques Prévert;3.0;1;0;INCHANGE;
+RouLéa;Rousseau;Léa;;7.0;1;0;INCHANGE;
+RouLéa1;Rousseau;Léa;EVRY-COURCOURONNES, 91000, 311 ALLÉE PABLO NERUDA;;1;0;INCHANGE;
+RouMar;Roux;Marc;Evry-Courcouronnes, 91000, 230 square Jacques Prévert;0.0;1;0;INCHANGE;
+RouMarx;roux;Marc;Evry-Courcouronnes, 91000, 230 square Jacques Prévert;0.0;1;0;INCHANGE;
+RouMeh;Roux;Mehdi;Evry;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouMehx;Roux;Mehdi;Evry;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouOli;Roussel;Olivier;Evry-Courcouronnes, 91000, 158 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+RouPau;Roussel;Paul;Evry-Courcouronnes, 91000, 8 rue des Pyramides;;1;0;INCHANGE;
+RouPau1;Rousseau;Paul;Evry-Courcouronnes, 91000, 64 Boulevard Aguado;7.0;1;0;INCHANGE;
+RouPie;Rousseau;Pierre;;4.0;1;0;INCHANGE;
+RouPie1;Roux;Pierre;Evry-Courcouronnes, 91000, 30 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+RouRay;Roussel;Rayan;;99.0;1;0;INCHANGE;
+RouRay1;Rousseau;Rayan;EVRY-COURCOURONNES, 91000, 309 ALLÉE PABLO NERUDA;9.0;1;0;INCHANGE;
+RouRay2;Rousseau;Rayan;Evry-Courcouronnes, 71 rue des Pyramides;7.0;1;0;INCHANGE;
+RouRos;Rousseau;Rose;EVRY-COURCOURONNES, 91000, 404 ALLÉE PABLO NERUDA;99.0;1;0;INCHANGE;
+RouSam;Rousseau;Samir;Evry-Courcouronnes, 332 avenue du Lac;7.0;1;0;INCHANGE;
+RouSar;Roux;Sarah;Evry;7.0;1;0;INCHANGE;
+RouSar1;Rousseau;Sarah;;6.0;1;0;INCHANGE;
+RouSof;Roux;Sofia;;6.0;1;0;INCHANGE;
+RouSéb;Rousseau;Sébastien;Evry-Courcouronnes, 91000, 103 Boulevard Aguado;3.0;1;0;INCHANGE;
+RouYas;Roussel;Yasmine;Evry-Courcouronnes, 91000, 181 rue Voltaire;3.0;1;0;INCHANGE;
+RouZoé;Roux;Zoé;Evry-Courcouronnes, 91000, 81 square Jacques Prévert;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RouZoéx;Roux;Zoé;Evry-Courcouronnes, 91000, 81 square Jacques Prévert;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+RoyAda;Roy;Adam;Evry-Courcouronnes, 367 rue du Champtier;2.0;1;0;INCHANGE;
+RoyAic;Roy;Aicha;Evry;5.0;1;0;INCHANGE;
+RoyAnt;Roy;Antoine;Evry-Courcouronnes, 91000, 85 square Jacques Prévert;99.0;1;0;INCHANGE;
+RoyBil;Roy;Bilal;;1.0;1;0;INCHANGE;
+RoyCla;Roy;Clara;Evry-Courcouronnes, 91000, 346 Allée des Champs Elysées;99.0;1;0;INCHANGE;
+RoyInè;Roy;Inès;Evry-Courcouronnes, 91000, 252 allée Pablo Neruda;2.0;1;0;INCHANGE;
+RoyJul;Roy;Julie;Evry-Courcouronnes, 91000, 224 rue Pablo Picasso;4.0;1;0;INCHANGE;
+RoyLou;Roy;Louis;Evry-Courcouronnes, 91000, 96 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+RoyLou1;Roy;Louis;Evry-Courcouronnes, 91000, 84 square Jacques Prévert;99.0;1;0;INCHANGE;
+RoyRay;Roy;Rayan;Evry-Courcouronnes, 91000, 189 square Jacques Prévert;2.0;1;0;INCHANGE;
+RoySam;Roy;Samir;Evry-Courcouronnes, 91000, 202 avenue du Lac;9.0;1;0;INCHANGE;
+RoySamx;roy;Samir;Evry-Courcouronnes, 91000, 202 avenue du Lac;9.0;1;0;INCHANGE;
+RoyTho;Roy;Thomas;;7.0;1;0;INCHANGE;
+RoyTho1;Roy;Thomas;Evry-Courcouronnes, 121 place George Washington;3.0;1;0;INCHANGE;
+RoyZoé;Roy;Zoé;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;6.0;1;0;INCHANGE;
+SanAic;Sanchez;Aicha;Evry-Courcouronnes, 233 Square Gutenberg;5.0;1;0;INCHANGE;
+SanAicx;sanchez;Aicha;Evry-Courcouronnes, 233 Square Gutenberg;5.0;1;0;INCHANGE;
+SanAnn;Sanchez;Anna;Evry-Courcouronnes, 91000, 294 square La Bruyère;7.0;1;0;INCHANGE;
+SanAxe;Sanchez;Axel;Evry-Courcouronnes, 129 rue du Champtier;3.0;1;0;INCHANGE;
+SanCam;Sanchez;Camille;Evry-Courcouronnes, 91000, 40 Allée des Champs Elysées;5.0;1;0;INCHANGE;
+SanChl;Sanchez;Chloé;Evry-Courcouronnes, 221 place George Washington;4.0;1;0;INCHANGE;
+SanJul;Sanchez;Jules;;3.0;1;0;INCHANGE;
+SanJul1;Sanchez;Julie;;1.0;1;0;INCHANGE;
+SanJulx;sanchez;Jules;;3.0;1;0;INCHANGE;
+SanLou;Sanchez;Louise;Evry-Courcouronnes, 91000, 37 rue Pablo Picasso;99.0;1;0;INCHANGE;
+SanMar;Sanchez;Marc;Evry-Courcouronnes, 91000, 298 square La Bruyère;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SanMarx;Sanchez;Marc;Evry-Courcouronnes, 91000, 298 square La Bruyère;;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SanNat;Sanchez;Nathalie;Evry-Courcouronnes, 91000, 190 rue Voltaire;1.0;1;0;INCHANGE;
+SanSop;Sanchez;Sophie;Evry-Courcouronnes, 85 Allée des Champs Elysées;4.0;1;0;INCHANGE;
+SanSéb;Sanchez;Sébastien;EVRY-COURCOURONNES, 91000, 390 BOULEVARD AGUADO;4.0;1;0;INCHANGE;
+SanSéb1;Sanchez;Sébastien;;9.0;1;0;INCHANGE;
+SchAli;Schmitt;Alice;EVRY-COURCOURONNES, 91000, 47 AVENUE DU LAC;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SchAlix;Schmitt;Alice;EVRY-COURCOURONNES, 91000, 47 AVENUE DU LAC;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SchAmé;Schmitt;Amélie;Evry-Courcouronnes, 167 rue Voltaire;9.0;1;0;INCHANGE;
+SchAmé1;Schmitt;Amélie;;9.0;1;0;INCHANGE;
+SchAmé1x;schmitt;Amélie;;9.0;1;0;INCHANGE;
+SchAnn;Schmitt;Anna;Evry-Courcouronnes, 339 Boulevard Aguado;99.0;1;0;INCHANGE;
+SchArt;Schmitt;Arthur;Evry-Courcouronnes, 91000, 296 avenue du Lac;2.0;1;0;INCHANGE;
+SchJul;Schmitt;Julie;Evry-Courcouronnes, 91000, 2 rue Voltaire;2.0;1;0;INCHANGE;
+SchLen;Schmitt;Lena;Evry-Courcouronnes, 91000, 388 Square Gutenberg;5.0;1;0;INCHANGE;
+SchLou;Schmitt;Louis;Evry-Courcouronnes, 91000, 399 rue du Champtier;99.0;1;0;INCHANGE;
+SchLou1;Schmitt;Louise;EVRY-COURCOURONNES, 91000, 78 PLACE GEORGE WASHINGTON;4.0;1;0;INCHANGE;
+SchMan;Schmitt;Manon;Evry-Courcouronnes, 91000, 77 avenue du Lac;5.0;1;0;INCHANGE;
+SchMar;Schmitt;Marc;;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SchMarx;Schmitt;Marc;;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SchNat;Schmitt;Nathalie;Evry-Courcouronnes, 91000, 351 square Jacques Prévert;1.0;1;0;INCHANGE;
+SchSam;Schmitt;Samir;EVRY-COURCOURONNES, 91000, 88 PLACE GEORGE WASHINGTON;0.0;1;0;INCHANGE;
+SchSar;Schmitt;Sarah;Evry-Courcouronnes, 91000, 74 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+SchSof;Schmitt;Sofia;Evry-Courcouronnes, 91000, 160 allée Pablo Neruda;;1;0;INCHANGE;
+SchThé;Schmitt;Théo;EVRY-COURCOURONNES, 91000, 23 RUE VOLTAIRE;9.0;1;0;INCHANGE;
+SchThé1;Schmitt;Théo;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;99.0;1;0;INCHANGE;
+SimAhm;Simon;Ahmed;Evry-Courcouronnes, 82 rue Voltaire;3.0;1;0;INCHANGE;
+SimAhm1;Simon;Ahmed;Evry;2.0;1;0;INCHANGE;
+SimAnn;Simon;Anna;;4.0;1;0;INCHANGE;
+SimAnnx;simon;Anna;;4.0;1;0;INCHANGE;
+SimArt;Simon;Arthur;Evry-Courcouronnes, 91000, 103 avenue du Lac;2.0;1;0;INCHANGE;
+SimAxe;Simon;Axel;EVRY-COURCOURONNES, 91000, 302 RUE VOLTAIRE;4.0;1;0;INCHANGE;
+SimCla;Simon;Clara;Evry-Courcouronnes, 359 square La Bruyère;6.0;1;0;INCHANGE;
+SimIdi;Simon;Idir;EVRY-COURCOURONNES, 91000, 238 SQUARE JACQUES PRÉVERT;99.0;1;0;INCHANGE;
+SimIna;Simon;Inaya;;6.0;1;0;INCHANGE;
+SimIsa;Simon;Isabelle;EVRY-COURCOURONNES, 91000, 248 ALLÉE DES CHAMPS ELYSÉES;7.0;1;0;INCHANGE;
+SimJad;Simon;Jade;Evry-Courcouronnes, 91000, 76 rue du Champtier;99.0;1;0;INCHANGE;
+SimJul;Simon;Julien;Evry-Courcouronnes, 91000, 175 Place George Washingto;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SimJul1;Simon;Jules;;5.0;1;0;INCHANGE;
+SimJul2;Simon;Jules;Evry-Courcouronnes, 66 Boulevard Aguado;9.0;1;0;INCHANGE;
+SimJulx;Simon;Julien;Evry-Courcouronnes, 91000, 175 Place George Washingto;3.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+SimLen;Simon;Lena;Evry-Courcouronnes, 91000, 20 allée Pablo Neruda;1.0;1;0;INCHANGE;
+SimMar;Simon;Marc;;1.0;1;0;INCHANGE;
+SimSar;Simon;Sarah;Evry-Courcouronnes, 91000, 327 Rue Pablo Picass;4.0;1;0;INCHANGE;
+SimTho;Simon;Thomas;Evry;0.0;1;0;INCHANGE;
+SimYan;Simon;Yanis;;0.0;1;0;INCHANGE;
+ThoEva;Thomas;Eva;Evry-Courcouronnes, 91000, 29 place George Washington;;1;0;INCHANGE;
+ThoJad;Thomas;Jade;EVRY-COURCOURONNES, 91000, 93 BOULEVARD AGUADO;0.0;1;0;INCHANGE;
+ThoJul;Thomas;Jules;Evry-Courcouronnes, 82 rue du Champtier;2.0;1;0;INCHANGE;
+ThoMar;Thomas;Marc;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;5.0;1;0;INCHANGE;
+ThoMay;Thomas;Maya;;;1;0;INCHANGE;
+ThoMay1;Thomas;Maya;Evry-Courcouronnes, 91000, 334 Boulevard Aguado;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ThoMay1x;Thomas;Maya;Evry-Courcouronnes, 91000, 334 Boulevard Aguado;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+ThoMayx;thomas;Maya;;;1;0;INCHANGE;
+ThoSam;Thomas;Samir;Evry-Courcouronnes, 91000, 200 rue Voltaire;2.0;1;0;INCHANGE;
+ThoTho;Thomas;Thomas;Evry-Courcouronnes, 91000, 254 rue Voltaire;4.0;1;0;INCHANGE;
+ThoYas;Thomas;Yasmine;Evry-Courcouronnes, 91000, 145 rue du Champtier;99.0;1;0;INCHANGE;
+VidAli;Vidal;Alice;Evry-Courcouronnes, 91000, 97 rue Pablo Picasso;7.0;1;0;INCHANGE;
+VidChl;Vidal;Chloé;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;7.0;1;0;INCHANGE;
+VidEmm;Vidal;Emma;Evry;9.0;1;0;INCHANGE;
+VidEva;Vidal;Eva;;2.0;1;0;INCHANGE;
+VidHug;Vidal;Hugo;Evry-Courcouronnes, 91000, 179 rue des Pyramides;9.0;1;0;INCHANGE;
+VidIdi;Vidal;Idir;EVRY-COURCOURONNES, 91000, 39 PLACE GEORGE WASHINGTON;4.0;1;0;INCHANGE;
+VidIsa;Vidal;Isabelle;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;9.0;1;0;INCHANGE;
+VidKar;Vidal;Karim;EVRY-COURCOURONNES, 91000, 223 RUE PABLO PICASSO;3.0;1;0;INCHANGE;
+VidLou;Vidal;Louise;;2.0;1;0;INCHANGE;
+VidMar;Vidal;Marion;Evry-Courcouronnes, 91000, 150 rue Pablo Picasso;7.0;1;0;INCHANGE;
+VidMar1;Vidal;Marion;EVRY-COURCOURONNES, 91000, 336 RUE DU CHAMPTIER;;1;0;INCHANGE;
+VidMeh;Vidal;Mehdi;;4.0;1;0;INCHANGE;
+VidOli;Vidal;Olivier;Evry-Courcouronnes, 91000, 198 Allée des Champs Elysées;1.0;1;0;INCHANGE;
+VidPie;Vidal;Pierre;Evry-Courcouronnes, 91000, 154 Allée des Champs Elysées;3.0;1;0;INCHANGE;
+VidSof;Vidal;Sofia;Evry-Courcouronnes, 91000, 352 place George Washington;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VidSofx;Vidal;Sofia;Evry-Courcouronnes, 91000, 352 place George Washington;4.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VidTho;Vidal;Thomas;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VidThox;Vidal;Thomas;;0.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VidThé;Vidal;Théo;EVRY-COURCOURONNES, 91000, 124 SQUARE GUTENBERG;99.0;1;0;INCHANGE;
+VinAda;Vincent;Adam;EVRY-COURCOURONNES, 91000, 147 AVENUE DU LAC;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VinAdax;Vincent;Adam;EVRY-COURCOURONNES, 91000, 147 AVENUE DU LAC;6.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VinAli;Vincent;Alice;Evry-Courcouronnes, 91000, 113 avenue du Lac;6.0;1;0;INCHANGE;
+VinAlix;vincent;Alice;Evry-Courcouronnes, 91000, 113 avenue du Lac;6.0;1;0;INCHANGE;
+VinCam;Vincent;Camille;Evry-Courcouronnes, 91000, 153 place George Washington;0.0;1;0;INCHANGE;
+VinGab;Vincent;Gabriel;;7.0;1;0;INCHANGE;
+VinIna;Vincent;Inaya;Evry-Courcouronnes, 91000, 53 rue Pablo Picasso;7.0;1;0;INCHANGE;
+VinJul;Vincent;Jules;Evry-Courcouronnes, 91000, 101 square La Bruyère;99.0;1;0;INCHANGE;
+VinJul1;Vincent;Jules;EVRY-COURCOURONNES, 91000, 190 SQUARE GUTENBERG;3.0;1;0;INCHANGE;
+VinJul2;Vincent;Jules;Evry-Courcouronnes, 91000, 165 Square Gutenberg;0.0;1;0;INCHANGE;
+VinLau;Vincent;Laura;EVRY-COURCOURONNES, 91000, 171 SQUARE LA BRUYÈRE;;1;0;INCHANGE;
+VinPau;Vincent;Paul;;;1;0;INCHANGE;
+VinPie;Vincent;Pierre;Evry-Courcouronnes, 91000, 236 Square Gutenberg;3.0;1;0;INCHANGE;
+VinSam;Vincent;Samir;;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VinSamx;Vincent;Samir;;99.0;1;0;A_VERIFIER;Cle repetee (Nom, Prénom, Adresse) : 2 lignes distinctes conservees
+VinSop;Vincent;Sophie;Evry-Courcouronnes, 91000, 152 place George Washington;1.0;1;0;INCHANGE;
+VinSéb;Vincent;Sébastien;Evry;99.0;1;0;INCHANGE;
+VinYas;Vincent;Yasmine;Evry-Courcouronnes, 91000, 258 place George Washington;0.0;1;0;INCHANGE;
+VinZoé;Vincent;Zoé;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;;1;0;INCHANGE;
+VinZoéx;vincent;Zoé;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;;1;0;INCHANGE;

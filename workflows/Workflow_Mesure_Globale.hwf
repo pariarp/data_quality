@@ -6,7 +6,9 @@
   <modified_user>-</modified_user>
   <created_date>2026/10/31 12:29:12.949</created_date>
   <modified_date>2026/10/31 12:29:12.949</modified_date>
-  <parameters />
+  <parameters>
+    <parameter><name>JEU_DONNEES</name><default_value>non_renseigne</default_value><description>Nom du jeu de donnees mesure (ex. Data_bulk1)</description></parameter>
+  </parameters>
   <actions>
     <action>
       <repeat>N</repeat>
@@ -189,9 +191,23 @@
       <parallel>N</parallel>
       <attributes_hac />
     </action>
-  </actions>
+    <action>
+      <name>Vider les anciennes mesures</name>
+      <type>DELETE_FILES</type>
+      <arg_from_previous>N</arg_from_previous>
+      <include_subfolders>Y</include_subfolders>
+      <fields>
+        <field><name>${PROJECT_HOME}/output/mesures</name><filemask>.*\.csv</filemask></field>
+      </fields>
+      <parallel>N</parallel>
+      <xloc>144</xloc>
+      <yloc>160</yloc>
+      <attributes_hac />
+    </action>
+    </actions>
   <hops>
-    <hop><from>Start</from><to>Workflow_Mesure_Completude</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Completude</from><to>Workflow_Mesure_Conformite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Conformite</from><to>Workflow_Mesure_Coherence</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Coherence</from><to>Workflow_Mesure_Unicite_Exacte</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Unicite_Exacte</from><to>Workflow_Mesure_Unicite_Approchee</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Unicite_Approchee</from><to>Historiser</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Historiser</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
+    <hop><from>Start</from><to>Vider les anciennes mesures</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop>
+    <hop><from>Vider les anciennes mesures</from><to>Workflow_Mesure_Completude</to><evaluation>Y</evaluation><unconditional>Y</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Completude</from><to>Workflow_Mesure_Conformite</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Conformite</from><to>Workflow_Mesure_Coherence</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Coherence</from><to>Workflow_Mesure_Unicite_Exacte</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Unicite_Exacte</from><to>Workflow_Mesure_Unicite_Approchee</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Workflow_Mesure_Unicite_Approchee</from><to>Historiser</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop><hop><from>Historiser</from><to>Success</to><evaluation>Y</evaluation><unconditional>N</unconditional><enabled>Y</enabled></hop></hops>
   <notepads />
   <attributes />
 </workflow>

@@ -1,0 +1,1938 @@
+ID_Personne;Nom;Prénom;Adresse;CSP;CSP_code;statut;detail
+DupTho;Dupont;Thomas;Evry-Courcouronnes, 91000, 131 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+MorLau;Morel;Laura;Evry-Courcouronnes, 91000, 22 rue Voltaire;5;5;INCHANGE;
+RoyInè;Roy;Inès;Evry-Courcouronnes, 91000, 252 allée Pablo Neruda;2;2;INCHANGE;
+VinSop;Vincent;Sophie;Evry-Courcouronnes, 91000, 152 place George Washington;1;1;INCHANGE;
+AubGab;Aubert;Gabriel;;2;2;INCHANGE;
+MeuMeh;Meunier;Mehdi;;5;5;INCHANGE;
+DumMar;Dumas;Marion;Evry-Courcouronnes, 91000, 302 rue Voltaire;4;4;INCHANGE;
+GueTho;Guerin;Thomas;;3;3;INCHANGE;
+RenLin;Renaud;Lina;;7;7;INCHANGE;
+BruLuc;Brun;Lucas;Evry-Courcouronnes, 91000, 167 Square La Bruyer;99;;A_VERIFIER;CSP non reconnue
+LegZoé;Legrand;Zoé;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;1;1;INCHANGE;
+LegMar;Legrand;Marc;;;;INCHANGE;
+RenCla;Renaud;Clara;;4;4;INCHANGE;
+MarRom;Martinez;Romain;Evry-Courcouronnes, 91000, 386 rue des Pyramides;7;7;INCHANGE;
+LamCam;Lambert;Camille;Evry-Courcouronnes, 91000, 41 square La Bruyère;2;2;INCHANGE;
+DubPau;Dubois;Paul;;9;;A_VERIFIER;CSP non reconnue
+PhiAxe;Philippe;Axel;Evry-Courcouronnes, 91000, 14 rue des Pyramides;;;INCHANGE;
+DufRos;Dufour;Rose;Evry;9;;A_VERIFIER;CSP non reconnue
+PerAnn;Perez;Anna;;9;;A_VERIFIER;CSP non reconnue
+VinAda;Vincent;Adam;EVRY-COURCOURONNES, 91000, 147 AVENUE DU LAC;6;6;INCHANGE;
+BarJad;Barbier;Jade;;4;4;INCHANGE;
+MeuLou;Meunier;Louis;Evry-Courcouronnes, 91000, 165 Boulevard Aguado;3;3;INCHANGE;
+MorJul;Morel;Jules;Evry;5;5;INCHANGE;
+RouChl;Roux;Chloé;;;;INCHANGE;
+RocJul;Roche;Julien;Evry;5;5;INCHANGE;
+BarLéa;Barbier;Léa;Evry-Courcouronnes, 91000, 269 place George Washington;5;5;INCHANGE;
+MeyLol;Meyer;Lola;;1;1;INCHANGE;
+MorAnn;Morin;Anna;Evry-Courcouronnes, 91000, 29 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+AndLin;Andre;Lina;Evry-Courcouronnes, 91000, 330 place George Washington;99;;A_VERIFIER;CSP non reconnue
+RoyZoé;Roy;Zoé;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;6;6;INCHANGE;
+DurLuc;Durand;Lucas;Evry-Courcouronnes, 91000, 306 rue du Champtier;1;1;INCHANGE;
+SimMar;Simon;Marc;;1;1;INCHANGE;
+MeyPie;Meyer;Pierre;;0;;A_VERIFIER;CSP non reconnue
+GaiSam;Gaillard;Samir;Evry;9;;A_VERIFIER;CSP non reconnue
+LefAhm;Lefevre;Ahmed;Evry-Courcouronnes, 91000, 235 place George Washington;;;INCHANGE;
+CleRom;Clement;Romain;Evry-Courcouronnes, 91000, 355 square Jacques Prévert;7;7;INCHANGE;
+LegLéa;Legrand;Léa;;1;1;INCHANGE;
+NoeAnt;Noel;Antoine;Evry-Courcouronnes, 91000, 373 square Jacques Prévert;6;6;INCHANGE;
+PhiNat;Philippe;Nathan;Evry-Courcouronnes, 91000, 156 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+GauEmm;Gautier;Emma;Evry;4;4;INCHANGE;
+MarLuc;Marchand;Lucas;EVRY-COURCOURONNES, 91000, 332 AVENUE DU LAC;2;2;INCHANGE;
+RogMay;Roger;Maya;EVRY-COURCOURONNES, 91000, 112 SQUARE JACQUES PRÉVERT;4;4;INCHANGE;
+RouAhm;Roussel;Ahmed;EVRY-COURCOURONNES, 91000, 288 RUE VOLTAIRE;;;INCHANGE;
+AndOli;Andre;Olivier;Evry-Courcouronnes, 391 rue Pablo Picasso;5;5;INCHANGE;
+HubJul;Hubert;Jules;Evry;1;1;INCHANGE;
+DumRom;Dumont;Romain;Evry-Courcouronnes, 91000, 53 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+LamMar;Lambert;Marion;Evry-Courcouronnes, 91000, 320 rue Pablo Picasso;5;5;INCHANGE;
+DurCla;Durand;Clara;Evry-Courcouronnes, 91000, 21 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+MarAda;Marie;Adam;Evry-Courcouronnes, 91000, 101 Boulevard Aguado;9;;A_VERIFIER;CSP non reconnue
+BruRom;Brun;Romain;EVRY-COURCOURONNES, 91000, 379 SQUARE JACQUES PRÉVERT;0;;A_VERIFIER;CSP non reconnue
+HenRay;Henry;Rayan;Evry-Courcouronnes, 91000, 192 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+MarLen;Marie;Lena;Evry-Courcouronnes, 231 square Jacques Prévert;7;7;INCHANGE;
+LefEmm;Lefebvre;Emma;Evry-Courcouronnes, 91000, 209 rue des Pyramides;;;INCHANGE;
+GerSéb;Gerard;Sébastien;EVRY-COURCOURONNES, 91000, 259 BOULEVARD AGUADO;3;3;INCHANGE;
+DupSéb;Dupuis;Sébastien;EVRY-COURCOURONNES, 91000, 221 SQUARE LA BRUYÈRE;3;3;INCHANGE;
+LerRom;Leroux;Romain;Evry;3;3;INCHANGE;
+JolLol;Joly;Lola;Evry-Courcouronnes, 91000, 207 Square Gutenberg;2;2;INCHANGE;
+HenSar;Henry;Sarah;Evry-Courcouronnes, 312 rue Pablo Picasso;4;4;INCHANGE;
+FabIdi;Fabre;Idir;Evry-Courcouronnes, 91000, 120 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+LegPie;Legrand;Pierre;EVRY-COURCOURONNES, 91000, 59 RUE VOLTAIRE;5;5;INCHANGE;
+OliGab;Olivier;Gabriel;;7;7;INCHANGE;
+BerNat;Bernard;Nathalie;;2;2;INCHANGE;
+MorEnz;Moreau;Enzo;Evry-Courcouronnes, 91000, 255 rue du Champtier;2;2;INCHANGE;
+RenJul;Renard;Julie;EVRY-COURCOURONNES, 91000, 410 ALLÉE PABLO NERUDA;99;;A_VERIFIER;CSP non reconnue
+MorEmm;Morin;Emma;Evry-Courcouronnes, 91000, 355 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+NoeEnz;Noel;Enzo;Evry-Courcouronnes, 91000, 386 square La Bruyère;3;3;INCHANGE;
+GueJul;Guerin;Jules;EVRY-COURCOURONNES, 91000, 120 BOULEVARD AGUADO;99;;A_VERIFIER;CSP non reconnue
+GirAic;Giraud;Aicha;Evry-Courcouronnes, 91000, 285 allée Pablo Neruda;1;1;INCHANGE;
+DufIsa;Dufour;Isabelle;EVRY-COURCOURONNES, 91000, 280 RUE PABLO PICASSO;99;;A_VERIFIER;CSP non reconnue
+RobMan;Robert;Manon;Evry-Courcouronnes, 91000, 76 allée Pablo Neruda;1;1;INCHANGE;
+ColLau;Colin;Laura;;2;2;INCHANGE;
+LegJul;Legrand;Julien;Evry;6;6;INCHANGE;
+RenEva;Renard;Eva;Evry-Courcouronnes, 18 Square Gutenberg;2;2;INCHANGE;
+LauSéb;Laurent;Sébastien;;4;4;INCHANGE;
+FerNat;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 352 rue Pablo Picasso;4;4;INCHANGE;
+LefCam;Lefebvre;Camille;Evry;3;3;INCHANGE;
+MicJul;Michel;Jules;Evry;5;5;INCHANGE;
+BruIdi;Brun;Idir;EVRY-COURCOURONNES, 91000, 61 SQUARE GUTENBERG;7;7;INCHANGE;
+BonAxe;Bonnet;Axel;;7;7;INCHANGE;
+OliHug;Olivier;Hugo;;5;5;INCHANGE;
+BruHug;Brun;Hugo;Evry-Courcouronnes, 91000, 419 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+GirHug;Girard;Hugo;;0;;A_VERIFIER;CSP non reconnue
+LerIna;Leroy;Inaya;Evry-Courcouronnes, 408 rue des Pyramides;4;4;INCHANGE;
+MerAhm;Mercier;Ahmed;;6;6;INCHANGE;
+LopMan;Lopez;Manon;Evry-Courcouronnes, 91000, 247 allée Pablo Neruda;7;7;INCHANGE;
+MeuLuc;Meunier;Lucas;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;6;6;INCHANGE;
+MicJul1;Michel;Julien;;99;;A_VERIFIER;CSP non reconnue
+DufMeh;Dufour;Mehdi;;6;6;INCHANGE;
+AubChl;Aubert;Chloé;;;;INCHANGE;
+LegJad;Legrand;Jade;EVRY-COURCOURONNES, 91000, 233 PLACE GEORGE WASHINGTON;0;;A_VERIFIER;CSP non reconnue
+DupLau;Dupont;Laura;Evry-Courcouronnes, 91000, 401 Square Gutenberg;2;2;INCHANGE;
+DufAhm;Dufour;Ahmed;Evry-Courcouronnes, 91000, 396 Square Jacques Prever;4;4;INCHANGE;
+MarNas;Marchand;Nassim;Evry-Courcouronnes, 91000, 336 rue des Pyramides;2;2;INCHANGE;
+LauSof;Laurent;Sofia;Evry-Courcouronnes, 91000, 190 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+FerAhm;Fernandez;Ahmed;Evry-Courcouronnes, 91000, 191 rue du Champtier;3;3;INCHANGE;
+MarInè;Marie;Inès;Evry-Courcouronnes, 84 square Jacques Prévert;5;5;INCHANGE;
+DufEmm;Dufour;Emma;;1;1;INCHANGE;
+GueZoé;Guerin;Zoé;;6;6;INCHANGE;
+DubAnt;Dubois;Antoine;Evry-Courcouronnes, 91000, 344 rue du Champtier;1;1;INCHANGE;
+GauMay;Gautier;Maya;Evry-Courcouronnes, 391 place George Washington;9;;A_VERIFIER;CSP non reconnue
+RogAnt;Roger;Antoine;Evry-Courcouronnes, 91000, 77 avenue du Lac;;;INCHANGE;
+ArnEmm;Arnaud;Emma;EVRY-COURCOURONNES, 91000, 355 RUE VOLTAIRE;7;7;INCHANGE;
+PerTho;Perez;Thomas;Evry-Courcouronnes, 91000, 379 rue du Champtier;3;3;INCHANGE;
+BonCla;Bonnet;Clara;;7;7;INCHANGE;
+RogNad;Roger;Nadia;Evry-Courcouronnes, 91000, 10 Square Gutenberg;2;2;INCHANGE;
+GirSar;Giraud;Sarah;Evry-Courcouronnes, 157 rue Voltaire;6;6;INCHANGE;
+MorLéa;Morel;Léa;EVRY-COURCOURONNES, 91000, 6 SQUARE GUTENBERG;3;3;INCHANGE;
+MorIdi;Moreau;Idir;EVRY-COURCOURONNES, 91000, 165 RUE PABLO PICASSO;2;2;INCHANGE;
+BruMay;Brun;Maya;;2;2;INCHANGE;
+LefNat;Lefebvre;Nathan;Evry;3;3;INCHANGE;
+BlaMar;Blanchard;Marion;Evry-Courcouronnes, 91000, 8 square La Bruyère;3;3;INCHANGE;
+CheSof;Chevalier;Sofia;EVRY-COURCOURONNES, 91000, 367 RUE DU CHAMPTIER;99;;A_VERIFIER;CSP non reconnue
+BlaHug;Blanchard;Hugo;Evry-Courcouronnes, 91000, 204 rue du Champtier;4;4;INCHANGE;
+RouLau;Roussel;Laura;EVRY-COURCOURONNES, 91000, 119 SQUARE LA BRUYÈRE;99;;A_VERIFIER;CSP non reconnue
+CheGab;Chevalier;Gabriel;Evry-Courcouronnes, 91000, 358 Boulevard Aguado;3;3;INCHANGE;
+AubMar;Aubert;Marc;;;;INCHANGE;
+CleHug;Clement;Hugo;Evry-Courcouronnes, 36 avenue du Lac;5;5;INCHANGE;
+DubLéa;Dubois;Léa;;9;;A_VERIFIER;CSP non reconnue
+PieIdi;Pierre;Idir;Evry-Courcouronnes, 91000, 15 place George Washington;;;INCHANGE;
+PerMar;Perrin;Marc;Evry-Courcouronnes, 91000, 45 Square Gutenberg;4;4;INCHANGE;
+RenCla1;Renaud;Claire;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;7;7;INCHANGE;
+MatZoé;Mathieu;Zoé;Evry-Courcouronnes, 91000, 171 Rue Du Champtie;9;;A_VERIFIER;CSP non reconnue
+DubYan;Dubois;Yanis;Evry-Courcouronnes, 17 rue des Pyramides;;;INCHANGE;
+NoeLau;Noel;Laura;Evry-Courcouronnes, 91000, 78 allée Pablo Neruda;;;INCHANGE;
+MeuJad;Meunier;Jade;Evry-Courcouronnes, 91000, 186 avenue du Lac;6;6;INCHANGE;
+ThoMay;Thomas;Maya;;;;INCHANGE;
+LerCam;Leroux;Camille;Evry-Courcouronnes, 119 square Jacques Prévert;3;3;INCHANGE;
+MeuIna;Meunier;Inaya;;4;4;INCHANGE;
+MulAhm;Muller;Ahmed;Evry-Courcouronnes, 91000, 253 Square Gutenberg;2;2;INCHANGE;
+VinAli;Vincent;Alice;Evry-Courcouronnes, 91000, 113 avenue du Lac;6;6;INCHANGE;
+GauAmé;Gautier;Amélie;;1;1;INCHANGE;
+DubInè;Dubois;Inès;Evry-Courcouronnes, 91000, 244 Boulevard Aguado;;;INCHANGE;
+ArnCla;Arnaud;Claire;Evry-Courcouronnes, 91000, 309 square La Bruyère;;;INCHANGE;
+LauRos;Laurent;Rose;Evry-Courcouronnes, 91000, 244 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+LamRos;Lambert;Rose;;1;1;INCHANGE;
+BerHug;Bernard;Hugo;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;;;INCHANGE;
+BoyZoé;Boyer;Zoé;;3;3;INCHANGE;
+GarAxe;Garnier;Axel;Evry-Courcouronnes, 91000, 321 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+NicInè;Nicolas;Inès;Evry-Courcouronnes, 384 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+RicMay;Richard;Maya;Evry;9;;A_VERIFIER;CSP non reconnue
+RobPau;Robert;Paul;Evry-Courcouronnes, 91000, 257 avenue du Lac;2;2;INCHANGE;
+MasOli;Masson;Olivier;Evry-Courcouronnes, 91000, 135 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+LegAic;Legrand;Aicha;Evry-Courcouronnes, 91000, 195 avenue du Lac;2;2;INCHANGE;
+MorAli;Morin;Alice;;2;2;INCHANGE;
+NicNad;Nicolas;Nadia;Evry-Courcouronnes, 91000, 7 square Jacques Prévert;4;4;INCHANGE;
+LamSop;Lambert;Sophie;Evry-Courcouronnes, 91000, 222 allée Pablo Neruda;6;6;INCHANGE;
+MorJad;Moreau;Jade;Evry-Courcouronnes, 91000, 149 rue Pablo Picasso;6;6;INCHANGE;
+LecIsa;Leclercq;Isabelle;Evry-Courcouronnes, 91000, 96 place George Washington;2;2;INCHANGE;
+AndNat;Andre;Nathan;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+LegAli;Legrand;Alice;EVRY-COURCOURONNES, 91000, 295 RUE DES PYRAMIDES;;;INCHANGE;
+ColLou;Colin;Louis;;6;6;INCHANGE;
+JolGab;Joly;Gabriel;Evry-Courcouronnes, 243 rue Voltaire;4;4;INCHANGE;
+BruIdi1;Brun;Idir;;2;2;INCHANGE;
+DumLou;Dumas;Louise;Evry-Courcouronnes, 91000, 50 Rue Pablo Picass;0;;A_VERIFIER;CSP non reconnue
+RouRos;Rousseau;Rose;EVRY-COURCOURONNES, 91000, 404 ALLÉE PABLO NERUDA;99;;A_VERIFIER;CSP non reconnue
+GirIdi;Girard;Idir;Evry;2;2;INCHANGE;
+GirYas;Giraud;Yasmine;Evry-Courcouronnes, 91000, 360 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+GauEmm1;Gauthier;Emma;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;;;INCHANGE;
+DuvCam;Duval;Camille;Evry-Courcouronnes, 91000, 257 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+HenAic;Henry;Aicha;Evry;7;7;INCHANGE;
+MarEmm;Marchand;Emma;EVRY-COURCOURONNES, 91000, 50 RUE DU CHAMPTIER;1;1;INCHANGE;
+DurIdi;Durand;Idir;;7;7;INCHANGE;
+RocLol;Roche;Lola;Evry-Courcouronnes, 91000, 362 rue des Pyramides;7;7;INCHANGE;
+BruYan;Brun;Yanis;Evry-Courcouronnes, 91000, 86 square La Bruyère;5;5;INCHANGE;
+CarAnt;Caron;Antoine;;4;4;INCHANGE;
+GirSop;Giraud;Sophie;;4;4;INCHANGE;
+MulAmé;Muller;Amélie;Evry-Courcouronnes, 91000, 289 avenue du Lac;1;1;INCHANGE;
+SimIna;Simon;Inaya;;6;6;INCHANGE;
+DubOli;Dubois;Olivier;Evry-Courcouronnes, 91000, 161 square La Bruyère;6;6;INCHANGE;
+DupSop;Dupont;Sophie;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+RicInè;Richard;Inès;EVRY-COURCOURONNES, 91000, 119 SQUARE JACQUES PRÉVERT;0;;A_VERIFIER;CSP non reconnue
+MatJad;Mathieu;Jade;EVRY-COURCOURONNES, 91000, 190 ALLÉE PABLO NERUDA;7;7;INCHANGE;
+RicJul;Richard;Julien;EVRY-COURCOURONNES, 91000, 363 RUE PABLO PICASSO;0;;A_VERIFIER;CSP non reconnue
+MarCla;Martinez;Clara;Evry-Courcouronnes, 91000, 257 Boulevard Aguado;2;2;INCHANGE;
+GarLin;Garnier;Lina;;2;2;INCHANGE;
+SimTho;Simon;Thomas;Evry;0;;A_VERIFIER;CSP non reconnue
+LopZoé;Lopez;Zoé;Evry-Courcouronnes, 91000, 94 Boulevard Aguado;7;7;INCHANGE;
+VidThé;Vidal;Théo;EVRY-COURCOURONNES, 91000, 124 SQUARE GUTENBERG;99;;A_VERIFIER;CSP non reconnue
+RogCam;Roger;Camille;Evry;7;7;INCHANGE;
+RocLen;Roche;Lena;;3;3;INCHANGE;
+BarLuc;Barbier;Lucas;Evry-Courcouronnes, 91000, 89 rue du Champtier;2;2;INCHANGE;
+BoyZoé1;Boyer;Zoé;Evry-Courcouronnes, 91000, 133 avenue du Lac;99;;A_VERIFIER;CSP non reconnue
+ReyInè;Rey;Inès;;0;;A_VERIFIER;CSP non reconnue
+OliLou;Olivier;Louis;;5;5;INCHANGE;
+VinIna;Vincent;Inaya;Evry-Courcouronnes, 91000, 53 rue Pablo Picasso;7;7;INCHANGE;
+MorAli1;Moreau;Alice;Evry-Courcouronnes, 399 rue du Champtier;7;7;INCHANGE;
+MorChl;Morel;Chloé;;7;7;INCHANGE;
+PerMan;Perez;Manon;Evry-Courcouronnes, 91000, 164 allée Pablo Neruda;;;INCHANGE;
+NguSop;Nguyen;Sophie;;99;;A_VERIFIER;CSP non reconnue
+LegPie1;Legrand;Pierre;;2;2;INCHANGE;
+SchJul;Schmitt;Julie;Evry-Courcouronnes, 91000, 2 rue Voltaire;2;2;INCHANGE;
+RobAnn;Robin;Anna;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+DurIsa;Durand;Isabelle;Evry-Courcouronnes, 91000, 415 rue des Pyramides;2;2;INCHANGE;
+BerJad;Bertrand;Jade;Evry;0;;A_VERIFIER;CSP non reconnue
+RenSop;Renaud;Sophie;Evry-Courcouronnes, 91000, 131 square La Bruyère;6;6;INCHANGE;
+DufLou;Dufour;Louise;;0;;A_VERIFIER;CSP non reconnue
+GauInè;Gauthier;Inès;Evry-Courcouronnes, 166 rue des Pyramides;5;5;INCHANGE;
+JeaJul;Jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1;1;INCHANGE;
+ColSam;Colin;Samir;EVRY-COURCOURONNES, 91000, 220 SQUARE GUTENBERG;0;;A_VERIFIER;CSP non reconnue
+GirNad;Girard;Nadia;Evry;99;;A_VERIFIER;CSP non reconnue
+DupRos;Dupont;Rose;Evry-Courcouronnes, 91000, 404 Square Gutenberg;6;6;INCHANGE;
+GaiBil;Gaillard;Bilal;;6;6;INCHANGE;
+RouLéa;Rousseau;Léa;;7;7;INCHANGE;
+GarSof;Garcia;Sofia;Evry-Courcouronnes, 291 Allée des Champs Elysées;4;4;INCHANGE;
+MarInè1;Martinez;Inès;Evry-Courcouronnes, 91000, 391 allée Pablo Neruda;7;7;INCHANGE;
+BlaSar;Blanchard;Sarah;Evry-Courcouronnes, 91000, 157 rue Voltaire;6;6;INCHANGE;
+AubZoé;Aubert;Zoé;Evry-Courcouronnes, 91000, 330 Boulevard Aguado;1;1;INCHANGE;
+OliJul;Olivier;Julie;Evry-Courcouronnes, 91000, 342 Square Gutenberg;3;3;INCHANGE;
+FonAmé;Fontaine;Amélie;;6;6;INCHANGE;
+LacPau;Lacroix;Paul;;4;4;INCHANGE;
+GauMar;Gautier;Marc;Evry-Courcouronnes, 91000, 272 place George Washington;1;1;INCHANGE;
+ColInè;Colin;Inès;Evry;0;;A_VERIFIER;CSP non reconnue
+BruTho;Brunet;Thomas;Evry-Courcouronnes, 91000, 124 allée Pablo Neruda;;;INCHANGE;
+PhiAmé;Philippe;Amélie;EVRY-COURCOURONNES, 91000, 302 RUE VOLTAIRE;4;4;INCHANGE;
+RobAda;Robin;Adam;Evry-Courcouronnes, 73 square Jacques Prévert;;;INCHANGE;
+MarChl;Marie;Chloé;;99;;A_VERIFIER;CSP non reconnue
+DurNad;Durand;Nadia;Evry-Courcouronnes, 91000, 323 rue du Champtier;7;7;INCHANGE;
+HenInè;Henry;Inès;;;;INCHANGE;
+GauAli;Gautier;Alice;Evry-Courcouronnes, 91000, 178 Square Gutenberg;1;1;INCHANGE;
+SanCam;Sanchez;Camille;Evry-Courcouronnes, 91000, 40 Allée des Champs Elysées;5;5;INCHANGE;
+DumLéa;Dumont;Léa;Evry-Courcouronnes, 91000, 222 allée Pablo Neruda;2;2;INCHANGE;
+FerPau;Fernandez;Paul;Evry-Courcouronnes, 91000, 259 rue du Champtier;4;4;INCHANGE;
+FonAda;Fontaine;Adam;Evry-Courcouronnes, 91000, 263 rue des Pyramides;7;7;INCHANGE;
+RolMay;Rolland;Maya;Evry-Courcouronnes, 91000, 152 place George Washington;6;6;INCHANGE;
+PieThé;Pierre;Théo;Evry-Courcouronnes, 91000, 370 Boulevard Aguado;2;2;INCHANGE;
+FabSop;Fabre;Sophie;Evry-Courcouronnes, 91000, 258 place George Washington;99;;A_VERIFIER;CSP non reconnue
+RobOli;Robin;Olivier;;3;3;INCHANGE;
+MerCla;Mercier;Clara;Evry-Courcouronnes, 91000, 385 rue Pablo Picasso;5;5;INCHANGE;
+GaiJul;Gaillard;Julien;Evry;6;6;INCHANGE;
+RocIdi;Roche;Idir;Evry-Courcouronnes, 91000, 182 avenue du Lac;;;INCHANGE;
+RouLin;Rousseau;Lina;Evry-Courcouronnes, 91000, 117 square Jacques Prévert;3;3;INCHANGE;
+DupLen;Dupuis;Lena;Evry-Courcouronnes, 91000, 133 place George Washington;3;3;INCHANGE;
+GauAda;Gautier;Adam;Evry-Courcouronnes, 91000, 29 Boulevard Aguado;2;2;INCHANGE;
+GueNat;Guerin;Nathalie;Evry-Courcouronnes, 91000, 26 Square Gutenberg;3;3;INCHANGE;
+NoeAli;Noel;Alice;Evry-Courcouronnes, 91000, 167 rue Voltaire;;;INCHANGE;
+MorLen;Moreau;Lena;EVRY-COURCOURONNES, 91000, 295 PLACE GEORGE WASHINGTON;0;;A_VERIFIER;CSP non reconnue
+LerAda;Leroux;Adam;Evry-Courcouronnes, 91000, 94 rue des Pyramides;6;6;INCHANGE;
+MorHug;Morin;Hugo;Evry;9;;A_VERIFIER;CSP non reconnue
+BenIdi;Benoit;Idir;;5;5;INCHANGE;
+LauLou;Laurent;Louis;Evry-Courcouronnes, 91000, 197 avenue du Lac;6;6;INCHANGE;
+CleNat;Clement;Nathan;Evry-Courcouronnes, 91000, 151 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+DurTho;Durand;Thomas;Evry;;;INCHANGE;
+RobIdi;Robert;Idir;Evry-Courcouronnes, 91000, 301 rue Voltaire;3;3;INCHANGE;
+VinJul;Vincent;Jules;Evry-Courcouronnes, 91000, 101 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+LemEnz;Lemoine;Enzo;Evry-Courcouronnes, 91000, 357 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+HenAxe;Henry;Axel;;5;5;INCHANGE;
+DenArt;Denis;Arthur;Evry;3;3;INCHANGE;
+BruIsa;Brun;Isabelle;EVRY-COURCOURONNES, 91000, 133 RUE PABLO PICASSO;;;INCHANGE;
+ColArt;Colin;Arthur;Evry-Courcouronnes, 61 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+RobSop;Robin;Sophie;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;5;5;INCHANGE;
+RogCam1;Roger;Camille;Evry-Courcouronnes, 91000, 209 square Jacques Prévert;7;7;INCHANGE;
+FouEnz;Fournier;Enzo;Evry-Courcouronnes, 91000, 412 place George Washington;0;;A_VERIFIER;CSP non reconnue
+VinCam;Vincent;Camille;Evry-Courcouronnes, 91000, 153 place George Washington;0;;A_VERIFIER;CSP non reconnue
+CarBil;Caron;Bilal;Evry-Courcouronnes, 91000, 250 Square Gutenberg;2;2;INCHANGE;
+GaiJul1;Gaillard;Julien;Evry-Courcouronnes, 91000, 131 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+MarIna;Martinez;Inaya;Evry-Courcouronnes, 105 Square Gutenberg;;;INCHANGE;
+LopOli;Lopez;Olivier;Evry-Courcouronnes, 170 rue Voltaire;7;7;INCHANGE;
+MorTho;Morel;Thomas;EVRY-COURCOURONNES, 91000, 244 RUE DES PYRAMIDES;6;6;INCHANGE;
+VinPau;Vincent;Paul;;;;INCHANGE;
+MarIdi;Marchand;Idir;Evry;1;1;INCHANGE;
+VinJul1;Vincent;Jules;EVRY-COURCOURONNES, 91000, 190 SQUARE GUTENBERG;3;3;INCHANGE;
+MasJul;Masson;Julie;;1;1;INCHANGE;
+DubNad;Dubois;Nadia;;99;;A_VERIFIER;CSP non reconnue
+OliLau;Olivier;Laura;Evry-Courcouronnes, 121 rue des Pyramides;3;3;INCHANGE;
+RocAxe;Roche;Axel;;5;5;INCHANGE;
+LecCam;Leclerc;Camille;Evry-Courcouronnes, 227 rue des Pyramides;2;2;INCHANGE;
+VidIsa;Vidal;Isabelle;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+BarChl;Barbier;Chloé;Evry-Courcouronnes, 91000, 303 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+BouArt;Bourgeois;Arthur;;2;2;INCHANGE;
+FauJul;Faure;Julien;;3;3;INCHANGE;
+DenCam;Denis;Camille;Evry-Courcouronnes, 91000, 355 R. Voltaire;4;4;INCHANGE;
+LauCla;Laurent;Clara;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;;;INCHANGE;
+DumIsa;Dumont;Isabelle;Evry-Courcouronnes, 351 Square Gutenberg;1;1;INCHANGE;
+PerAli;Perez;Alice;Evry-Courcouronnes, 91000, 47 rue Pablo Picasso;1;1;INCHANGE;
+DurRay;Durand;Rayan;Evry-Courcouronnes, 91000, 326 Allée des Champs Elysées;5;5;INCHANGE;
+FonIsa;Fontaine;Isabelle;Evry-Courcouronnes, 91000, 412 Square Gutenberg;5;5;INCHANGE;
+MicAli;Michel;Alice;Evry-Courcouronnes, 91000, 119 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+FraIsa;Francois;Isabelle;Evry;2;2;INCHANGE;
+MerIdi;Mercier;Idir;Evry-Courcouronnes, 91000, 122 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+FouIsa;Fournier;Isabelle;;9;;A_VERIFIER;CSP non reconnue
+BarNat;Barbier;Nathan;Evry-Courcouronnes, 91000, 27 allée Pablo Neruda;2;2;INCHANGE;
+PieEmm;Pierre;Emma;Evry-Courcouronnes, 91000, 14 allée Pablo Neruda;;;INCHANGE;
+LecPau;Leclerc;Paul;Evry;7;7;INCHANGE;
+LemAhm;Lemaire;Ahmed;EVRY-COURCOURONNES, 91000, 163 BOULEVARD AGUADO;4;4;INCHANGE;
+BoyIsa;Boyer;Isabelle;EVRY-COURCOURONNES, 91000, 180 RUE DES PYRAMIDES;9;;A_VERIFIER;CSP non reconnue
+BlaTho;Blanc;Thomas;Evry-Courcouronnes, 91000, 57 rue Voltaire;7;7;INCHANGE;
+ArnLou;Arnaud;Louise;;;;INCHANGE;
+NguOli;Nguyen;Olivier;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;;;INCHANGE;
+HubNat;Hubert;Nathan;;2;2;INCHANGE;
+RocMay;Roche;Maya;EVRY-COURCOURONNES, 91000, 31 R. VOLTAIRE;;;INCHANGE;
+FauCla;Faure;Clara;Evry-Courcouronnes, 91000, 23 place George Washington;6;6;INCHANGE;
+GirMan;Giraud;Manon;Evry-Courcouronnes, 45 rue Pablo Picasso;;;INCHANGE;
+LemMeh;Lemoine;Mehdi;Evry-Courcouronnes, 225 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+BlaNat;Blanc;Nathan;Evry-Courcouronnes, 91000, 123 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+MeuJad1;Meunier;Jade;;;;INCHANGE;
+DurAnn;Durand;Anna;Evry-Courcouronnes, 91000, 271 rue Voltaire;4;4;INCHANGE;
+DufEnz;Dufour;Enzo;EVRY-COURCOURONNES, 91000, 64 BOULEVARD AGUADO;99;;A_VERIFIER;CSP non reconnue
+LerNat;Leroux;Nathan;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;2;2;INCHANGE;
+MarCla1;Marchand;Claire;Evry-Courcouronnes, 91000, 302 avenue du Lac;5;5;INCHANGE;
+RobNas;Robin;Nassim;;3;3;INCHANGE;
+LegAxe;Legrand;Axel;Evry-Courcouronnes, 91000, 297 square La Bruyère;4;4;INCHANGE;
+FerCam;Fernandez;Camille;Evry-Courcouronnes, 91000, 243 rue Voltaire;2;2;INCHANGE;
+MeyLou;Meyer;Louise;Evry-Courcouronnes, 91000, 408 rue des Pyramides;7;7;INCHANGE;
+PerMan1;Perez;Manon;Evry-Courcouronnes, 91000, 64 avenue du Lac;7;7;INCHANGE;
+GaiLen;Gaillard;Lena;Evry-Courcouronnes, 91000, 137 Boulevard Aguado;2;2;INCHANGE;
+RenAxe;Renard;Axel;Evry-Courcouronnes, 91000, 393 rue du Champtier;2;2;INCHANGE;
+HubSof;Hubert;Sofia;Evry-Courcouronnes, 91000, 306 rue du Champtier;5;5;INCHANGE;
+BarGab;Barbier;Gabriel;Evry-Courcouronnes, 91000, 102 rue Pablo Picasso;6;6;INCHANGE;
+MarJad;Marie;Jade;Evry-Courcouronnes, 414 rue Voltaire;2;2;INCHANGE;
+GirMar;Girard;Marion;EVRY-COURCOURONNES, 91000, 209 SQUARE JACQUES PRÉVERT;0;;A_VERIFIER;CSP non reconnue
+MicLou;Michel;Louise;;;;INCHANGE;
+PhiCla;Philippe;Clara;EVRY-COURCOURONNES, 91000, 61 ALLÉE PABLO NERUDA;;;INCHANGE;
+LecOli;Leclercq;Olivier;Evry-Courcouronnes, 140 place George Washington;2;2;INCHANGE;
+LucSam;Lucas;Samir;Evry;6;6;INCHANGE;
+RenLuc;Renard;Lucas;Evry-Courcouronnes, 91000, 32 square La Bruyère;6;6;INCHANGE;
+MeyAmé;Meyer;Amélie;Evry-Courcouronnes, 91000, 288 rue Voltaire;4;4;INCHANGE;
+DavZoé;David;Zoé;Evry-Courcouronnes, 91000, 382 allée Pablo Neruda;2;2;INCHANGE;
+PerNas;Perrin;Nassim;Evry-Courcouronnes, 91000, 296 square Jacques Prévert;6;6;INCHANGE;
+HenAnn;Henry;Anna;Evry-Courcouronnes, 91000, 296 avenue du Lac;1;1;INCHANGE;
+BenSam;Benoit;Samir;Evry-Courcouronnes, 91000, 230 square La Bruyère;4;4;INCHANGE;
+RocIsa;Roche;Isabelle;Evry-Courcouronnes, 91000, 202 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+RobLuc;Robin;Lucas;;0;;A_VERIFIER;CSP non reconnue
+FraAli;Francois;Alice;;0;;A_VERIFIER;CSP non reconnue
+LamGab;Lambert;Gabriel;Evry-Courcouronnes, 91000, 368 rue du Champtier;1;1;INCHANGE;
+DenRay;Denis;Rayan;;3;3;INCHANGE;
+GaiNat;Gaillard;Nathalie;EVRY-COURCOURONNES, 91000, 268 SQUARE JACQUES PRÉVERT;2;2;INCHANGE;
+ArnLou1;Arnaud;Louise;;4;4;INCHANGE;
+OliYan;Olivier;Yanis;Evry-Courcouronnes, 91000, 9 Square Gutenber;7;7;INCHANGE;
+RouSof;Roux;Sofia;;6;6;INCHANGE;
+BenAhm;Benoit;Ahmed;Evry-Courcouronnes, 91000, 160 square La Bruyère;5;5;INCHANGE;
+GarSar;Garcia;Sarah;Evry-Courcouronnes, 91000, 81 Allée des Champs Elysées;1;1;INCHANGE;
+BonLéa;Bonnet;Léa;Evry-Courcouronnes, 91000, 342 Square Gutenberg;2;2;INCHANGE;
+HenThé;Henry;Théo;Evry-Courcouronnes, 91000, 202 Boulevard Aguado;;;INCHANGE;
+FouAnn;Fournier;Anna;Evry;0;;A_VERIFIER;CSP non reconnue
+MarAnt;Marchand;Antoine;Evry-Courcouronnes, 201 square Jacques Prévert;6;6;INCHANGE;
+BerKar;Bertrand;Karim;Evry;4;4;INCHANGE;
+VinZoé;Vincent;Zoé;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;;;INCHANGE;
+MeyJul;Meyer;Julie;EVRY-COURCOURONNES, 91000, 224 SQUARE LA BRUYÈRE;;;INCHANGE;
+DumInè;Dumont;Inès;Evry-Courcouronnes, 91000, 313 square Jacques Prévert;9;;A_VERIFIER;CSP non reconnue
+LerSam;Leroux;Samir;EVRY-COURCOURONNES, 91000, 235 ALLÉE DES CHAMPS ELYSÉES;9;;A_VERIFIER;CSP non reconnue
+LecTho;Leclercq;Thomas;;4;4;INCHANGE;
+ColLuc;Colin;Lucas;Evry-Courcouronnes, 91000, 23 place George Washington;0;;A_VERIFIER;CSP non reconnue
+DavIdi;David;Idir;Evry;1;1;INCHANGE;
+RogAnt1;Roger;Antoine;Evry-Courcouronnes, 226 Avenue Du La;4;4;INCHANGE;
+GauLou;Gautier;Louis;;5;5;INCHANGE;
+PieAnn;Pierre;Anna;Evry-Courcouronnes, 91000, 61 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+RocHug;Roche;Hugo;EVRY-COURCOURONNES, 91000, 405 RUE DES PYRAMIDES;7;7;INCHANGE;
+MarRay;Martinez;Rayan;Evry-Courcouronnes, 150 rue du Champtier;2;2;INCHANGE;
+LegAxe1;Legrand;Axel;Evry-Courcouronnes, 91000, 257 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+BruCla;Brun;Clara;Evry-Courcouronnes, 207 Square Gutenberg;5;5;INCHANGE;
+MerBil;Mercier;Bilal;;7;7;INCHANGE;
+BoyCam;Boyer;Camille;Evry-Courcouronnes, 36 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+BoyAxe;Boyer;Axel;EVRY-COURCOURONNES, 91000, 59 BOULEVARD AGUADO;5;5;INCHANGE;
+DenCla;Denis;Claire;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;1;1;INCHANGE;
+AubJul;Aubert;Jules;;0;;A_VERIFIER;CSP non reconnue
+BlaHug1;Blanchard;Hugo;Evry-Courcouronnes, 91000, 225 Allée des Champs Elysées;9;;A_VERIFIER;CSP non reconnue
+RouJul;Roux;Julie;Evry-Courcouronnes, 91000, 330 square Jacques Prévert;9;;A_VERIFIER;CSP non reconnue
+MicOli;Michel;Olivier;Evry-Courcouronnes, 91000, 55 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+SchArt;Schmitt;Arthur;Evry-Courcouronnes, 91000, 296 avenue du Lac;2;2;INCHANGE;
+LefPau;Lefevre;Paul;EVRY-COURCOURONNES, 91000, 256 ALLÉE DES CHAMPS ELYSÉES;3;3;INCHANGE;
+RobInè;Robin;Inès;Evry-Courcouronnes, 91000, 187 square Jacques Prévert;9;;A_VERIFIER;CSP non reconnue
+GarIna;Garcia;Inaya;;7;7;INCHANGE;
+MorAda;Moreau;Adam;;3;3;INCHANGE;
+MorThé;Morel;Théo;EVRY-COURCOURONNES, 91000, 249 PLACE GEORGE WASHINGTON;6;6;INCHANGE;
+LemLou;Lemoine;Louis;Evry-Courcouronnes, 91000, 247 rue Voltaire;1;1;INCHANGE;
+HubLau;Hubert;Laura;Evry-Courcouronnes, 91000, 257 avenue du Lac;7;7;INCHANGE;
+BruOli;Brunet;Olivier;Evry-Courcouronnes, 91000, 165 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+JeaTho;Jean;Thomas;Evry-Courcouronnes, 91000, 26 rue Voltaire;7;7;INCHANGE;
+SanChl;Sanchez;Chloé;Evry-Courcouronnes, 221 place George Washington;4;4;INCHANGE;
+HenIsa;Henry;Isabelle;Evry-Courcouronnes, 91000, 23 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+GarOli;Garnier;Olivier;Evry-Courcouronnes, 91000, 331 rue Voltaire;5;5;INCHANGE;
+GirNas;Girard;Nassim;EVRY-COURCOURONNES, 91000, 58 ALLÉE PABLO NERUDA;4;4;INCHANGE;
+JolMay;Joly;Maya;Evry;0;;A_VERIFIER;CSP non reconnue
+DurGab;Durand;Gabriel;Evry-Courcouronnes, 91000, 56 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+ArnCam;Arnaud;Camille;Evry;1;1;INCHANGE;
+GirEva;Giraud;Eva;Evry-Courcouronnes, 272 place George Washington;7;7;INCHANGE;
+OliAnn;Olivier;Anna;;7;7;INCHANGE;
+AubHug;Aubert;Hugo;Evry-Courcouronnes, 91000, 175 R. Pablo Picasso;7;7;INCHANGE;
+RogAmé;Roger;Amélie;Evry-Courcouronnes, 91000, 221 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+PerJul;Perrin;Julie;Evry;3;3;INCHANGE;
+SimIdi;Simon;Idir;EVRY-COURCOURONNES, 91000, 238 SQUARE JACQUES PRÉVERT;99;;A_VERIFIER;CSP non reconnue
+LamIna;Lambert;Inaya;Evry-Courcouronnes, 254 rue des Pyramides;3;3;INCHANGE;
+MasIdi;Masson;Idir;;3;3;INCHANGE;
+MarLau;Martinez;Laura;Evry-Courcouronnes, 91000, 88 Allée des Champs Elysées;5;5;INCHANGE;
+SimCla;Simon;Clara;Evry-Courcouronnes, 359 square La Bruyère;6;6;INCHANGE;
+NicCla;Nicolas;Claire;Evry-Courcouronnes, 91000, 103 avenue du Lac;3;3;INCHANGE;
+MarAli;Marie;Alice;Evry-Courcouronnes, 91000, 189 Allée des Champs Elysées;6;6;INCHANGE;
+LefRos;Lefevre;Rose;Evry-Courcouronnes, 91000, 110 Square Gutenberg;5;5;INCHANGE;
+LefPie;Lefebvre;Pierre;Evry-Courcouronnes, 91000, 158 square La Bruyère;9;;A_VERIFIER;CSP non reconnue
+HubMar;Hubert;Marion;;5;5;INCHANGE;
+NguIna;Nguyen;Inaya;Evry-Courcouronnes, 91000, 405 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+DubAda;Dubois;Adam;Evry-Courcouronnes, 91000, 208 rue du Champtier;;;INCHANGE;
+NicLuc;Nicolas;Lucas;;3;3;INCHANGE;
+RenCla2;Renard;Clara;EVRY-COURCOURONNES, 91000, 132 SQUARE GUTENBERG;;;INCHANGE;
+RoyTho;Roy;Thomas;;7;7;INCHANGE;
+MarMan;Marie;Manon;EVRY-COURCOURONNES, 91000, 145 ALLÉE PABLO NERUDA;4;4;INCHANGE;
+DupIsa;Dupont;Isabelle;Evry-Courcouronnes, 91000, 110 allée Pablo Neruda;;;INCHANGE;
+RobPie;Robert;Pierre;Evry-Courcouronnes, 91000, 57 rue Voltaire;5;5;INCHANGE;
+SchSar;Schmitt;Sarah;Evry-Courcouronnes, 91000, 74 Allée des Champs Elysées;1;1;INCHANGE;
+LecLau;Leclerc;Laura;Evry;9;;A_VERIFIER;CSP non reconnue
+PerKar;Perez;Karim;EVRY-COURCOURONNES, 91000, 108 ALLEE DES CHAMPS ELYSEE;2;2;INCHANGE;
+PerCla;Perez;Clara;Evry-Courcouronnes, 91000, 14 Allée des Champs Elysées;2;2;INCHANGE;
+GauNat;Gautier;Nathan;Evry;99;;A_VERIFIER;CSP non reconnue
+PhiJul;Philippe;Julie;Evry;4;4;INCHANGE;
+BerSop;Bertrand;Sophie;EVRY-COURCOURONNES, 91000, 292 SQUARE GUTENBERG;;;INCHANGE;
+RenLau;Renard;Laura;Evry-Courcouronnes, 91000, 135 square La Bruyère;3;3;INCHANGE;
+FerAhm1;Fernandez;Ahmed;Evry-Courcouronnes, 91000, 293 place George Washington;2;2;INCHANGE;
+BarJul;Barbier;Jules;Evry-Courcouronnes, 91000, 389 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+LemRom;Lemaire;Romain;Evry-Courcouronnes, 91000, 363 rue des Pyramides;1;1;INCHANGE;
+LopLau;Lopez;Laura;Evry-Courcouronnes, 91000, 207 place George Washington;5;5;INCHANGE;
+DubLin;Dubois;Lina;EVRY-COURCOURONNES, 91000, 335 PLACE GEORGE WASHINGTON;4;4;INCHANGE;
+RolMay1;Rolland;Maya;;2;2;INCHANGE;
+AubMeh;Aubert;Mehdi;Evry-Courcouronnes, 91000, 386 Square Gutenberg;2;2;INCHANGE;
+FabNat;Fabre;Nathalie;Evry;7;7;INCHANGE;
+SanAic;Sanchez;Aicha;Evry-Courcouronnes, 233 Square Gutenberg;5;5;INCHANGE;
+PhiZoé;Philippe;Zoé;Evry-Courcouronnes, 150 square La Bruyère;1;1;INCHANGE;
+MorSof;Morin;Sofia;EVRY-COURCOURONNES, 91000, 230 SQUARE LA BRUYÈRE;1;1;INCHANGE;
+GauRom;Gauthier;Romain;Evry-Courcouronnes, 91000, 237 square La Bruyère;7;7;INCHANGE;
+MeyAxe;Meyer;Axel;Evry-Courcouronnes, 373 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+OliEva;Olivier;Eva;Evry-Courcouronnes, 268 allée Pablo Neruda;;;INCHANGE;
+GarRay;Garnier;Rayan;;4;4;INCHANGE;
+MulCam;Muller;Camille;Evry-Courcouronnes, 91000, 243 place George Washington;;;INCHANGE;
+GirMan1;Girard;Manon;;2;2;INCHANGE;
+JolMar;Joly;Marc;Evry-Courcouronnes, 236 Boulevard Aguado;5;5;INCHANGE;
+MulCla;Muller;Claire;EVRY-COURCOURONNES, 91000, 58 BOULEVARD AGUADO;3;3;INCHANGE;
+RouAic;Roux;Aicha;Evry;5;5;INCHANGE;
+VidMar;Vidal;Marion;Evry-Courcouronnes, 91000, 150 rue Pablo Picasso;7;7;INCHANGE;
+RoyAda;Roy;Adam;Evry-Courcouronnes, 367 rue du Champtier;2;2;INCHANGE;
+RogSop;Roger;Sophie;Evry-Courcouronnes, 241 square La Bruyère;9;;A_VERIFIER;CSP non reconnue
+MorChl1;Morel;Chloé;Evry;3;3;INCHANGE;
+RobPau1;Robin;Paul;Evry-Courcouronnes, 91000, 341 allée Pablo Neruda;3;3;INCHANGE;
+BruLol;Brunet;Lola;Evry-Courcouronnes, 91000, 282 rue Pablo Picasso;;;INCHANGE;
+PerLuc;Perez;Lucas;;4;4;INCHANGE;
+GirLuc;Giraud;Lucas;Evry-Courcouronnes, 91000, 186 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+BerInè;Bertrand;Inès;Evry-Courcouronnes, 91000, 399 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+MeuLéa;Meunier;Léa;Evry-Courcouronnes, 91000, 326 Boulevard Aguado;9;;A_VERIFIER;CSP non reconnue
+SchLou;Schmitt;Louis;Evry-Courcouronnes, 91000, 399 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+FonEmm;Fontaine;Emma;Evry-Courcouronnes, 408 rue des Pyramides;2;2;INCHANGE;
+FouYan;Fournier;Yanis;;7;7;INCHANGE;
+SanSéb;Sanchez;Sébastien;EVRY-COURCOURONNES, 91000, 390 BOULEVARD AGUADO;4;4;INCHANGE;
+BarAhm;Barbier;Ahmed;Evry-Courcouronnes, 91000, 127 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+AndPau;Andre;Paul;Evry-Courcouronnes, 56 rue du Champtier;7;7;INCHANGE;
+HenThé1;Henry;Théo;;9;;A_VERIFIER;CSP non reconnue
+NicJul;Nicolas;Julien;Evry-Courcouronnes, 91000, 165 rue Pablo Picasso;;;INCHANGE;
+MorAxe;Moreau;Axel;Evry-Courcouronnes, 91000, 147 avenue du Lac;;;INCHANGE;
+LerCla;Leroy;Claire;Evry-Courcouronnes, 91000, 164 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+MerPau;Mercier;Paul;Evry-Courcouronnes, 35 Rue Pablo Picass;1;1;INCHANGE;
+HenYas;Henry;Yasmine;Evry-Courcouronnes, 91000, 219 Boulevard Aguado;5;5;INCHANGE;
+RocAnt;Roche;Antoine;Evry-Courcouronnes, 91000, 125 square Jacques Prévert;6;6;INCHANGE;
+DufCla;Dufour;Claire;Evry-Courcouronnes, 91000, 293 rue Pablo Picasso;6;6;INCHANGE;
+LecChl;Leclerc;Chloé;EVRY-COURCOURONNES, 91000, 260 BOULEVARD AGUADO;4;4;INCHANGE;
+RenArt;Renard;Arthur;Evry-Courcouronnes, 91000, 268 Rue Voltair;99;;A_VERIFIER;CSP non reconnue
+MerZoé;Mercier;Zoé;Evry;;;INCHANGE;
+DurSar;Durand;Sarah;EVRY-COURCOURONNES, 91000, 272 SQUARE GUTENBERG;5;5;INCHANGE;
+RicJul1;Richard;Julien;;6;6;INCHANGE;
+ColRom;Colin;Romain;EVRY-COURCOURONNES, 91000, 96 RUE DU CHAMPTIER;5;5;INCHANGE;
+DupPie;Dupuis;Pierre;EVRY-COURCOURONNES, 91000, 241 ALLÉE PABLO NERUDA;9;;A_VERIFIER;CSP non reconnue
+NicAmé;Nicolas;Amélie;;3;3;INCHANGE;
+DubZoé;Dubois;Zoé;Evry-Courcouronnes, 326 rue des Pyramides;0;;A_VERIFIER;CSP non reconnue
+LemRay;Lemaire;Rayan;Evry-Courcouronnes, 91000, 358 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+RicYan;Richard;Yanis;;99;;A_VERIFIER;CSP non reconnue
+LecThé;Leclerc;Théo;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;1;1;INCHANGE;
+BouMeh;Bourgeois;Mehdi;Evry-Courcouronnes, 91000, 404 avenue du Lac;4;4;INCHANGE;
+LecMar;Leclerc;Marc;Evry-Courcouronnes, 89 avenue du Lac;3;3;INCHANGE;
+LegLen;Legrand;Lena;Evry-Courcouronnes, 91000, 64 place George Washington;6;6;INCHANGE;
+FauAda;Faure;Adam;Evry-Courcouronnes, 126 allée Pablo Neruda;2;2;INCHANGE;
+BlaNat1;Blanc;Nathan;;5;5;INCHANGE;
+FraLéa;Francois;Léa;Evry-Courcouronnes, 91000, 46 rue Voltaire;0;;A_VERIFIER;CSP non reconnue
+DupIsa1;Dupont;Isabelle;Evry-Courcouronnes, 91000, 105 Square Gutenberg;7;7;INCHANGE;
+MerIdi1;Mercier;Idir;Evry-Courcouronnes, 91000, 18 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+NicCam;Nicolas;Camille;Evry-Courcouronnes, 91000, 337 allée Pablo Neruda;3;3;INCHANGE;
+BonLou;Bonnet;Louis;;6;6;INCHANGE;
+MeuMay;Meunier;Maya;;4;4;INCHANGE;
+JeaPie;Jean;Pierre;Evry-Courcouronnes, 91000, 46 rue Voltaire;0;;A_VERIFIER;CSP non reconnue
+RouOli;Roussel;Olivier;Evry-Courcouronnes, 91000, 158 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+PhiCam;Philippe;Camille;Evry-Courcouronnes, 91000, 81 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+SchThé;Schmitt;Théo;EVRY-COURCOURONNES, 91000, 23 RUE VOLTAIRE;9;;A_VERIFIER;CSP non reconnue
+MarEmm1;Martin;Emma;;4;4;INCHANGE;
+SimYan;Simon;Yanis;;0;;A_VERIFIER;CSP non reconnue
+JolAmé;Joly;Amélie;Evry-Courcouronnes, 91000, 76 place George Washington;4;4;INCHANGE;
+RicLou;Richard;Louise;;;;INCHANGE;
+LegHug;Legrand;Hugo;;5;5;INCHANGE;
+RouRay;Roussel;Rayan;;99;;A_VERIFIER;CSP non reconnue
+DufIdi;Dufour;Idir;Evry-Courcouronnes, 91000, 271 square Jacques Prévert;6;6;INCHANGE;
+BouEva;Bourgeois;Eva;Evry-Courcouronnes, 91000, 232 rue des Pyramides;0;;A_VERIFIER;CSP non reconnue
+MeuAli;Meunier;Alice;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;5;5;INCHANGE;
+SanAnn;Sanchez;Anna;Evry-Courcouronnes, 91000, 294 square La Bruyère;7;7;INCHANGE;
+DumHug;Dumas;Hugo;;6;6;INCHANGE;
+PerOli;Perez;Olivier;Evry-Courcouronnes, 91000, 26 rue Voltaire;1;1;INCHANGE;
+NicEmm;Nicolas;Emma;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;4;4;INCHANGE;
+GarMay;Garcia;Maya;Evry-Courcouronnes, 91000, 254 rue Voltaire;7;7;INCHANGE;
+RouEnz;Roux;Enzo;;1;1;INCHANGE;
+RouSéb;Rousseau;Sébastien;Evry-Courcouronnes, 91000, 103 Boulevard Aguado;3;3;INCHANGE;
+DavEva;David;Eva;Evry-Courcouronnes, 91000, 323 allée Pablo Neruda;1;1;INCHANGE;
+DurZoé;Durand;Zoé;Evry-Courcouronnes, 368 rue du Champtier;3;3;INCHANGE;
+NoeSar;Noel;Sarah;Evry-Courcouronnes, 186 square La Bruyère;0;;A_VERIFIER;CSP non reconnue
+BoyCam1;Boyer;Camille;Evry-Courcouronnes, 102 rue Pablo Picasso;7;7;INCHANGE;
+BlaThé;Blanchard;Théo;Evry-Courcouronnes, 91000, 94 square Jacques Prévert;4;4;INCHANGE;
+BouEmm;Bourgeois;Emma;Evry-Courcouronnes, 91000, 16 rue des Pyramides;1;1;INCHANGE;
+BerOli;Bernard;Olivier;;0;;A_VERIFIER;CSP non reconnue
+LefCla;Lefebvre;Clara;Evry-Courcouronnes, 91000, 103 Square Gutenberg;4;4;INCHANGE;
+GauSar;Gauthier;Sarah;Evry-Courcouronnes, 91000, 132 avenue du Lac;3;3;INCHANGE;
+BenZoé;Benoit;Zoé;EVRY-COURCOURONNES, 91000, 355 BOULEVARD AGUADO;6;6;INCHANGE;
+HenNad;Henry;Nadia;;6;6;INCHANGE;
+DumAic;Dumont;Aicha;Evry-Courcouronnes, 91000, 74 allée Pablo Neruda;1;1;INCHANGE;
+BonYas;Bonnet;Yasmine;Evry;99;;A_VERIFIER;CSP non reconnue
+MulCam1;Muller;Camille;Evry-Courcouronnes, 91000, 243 place George Washington;7;7;INCHANGE;
+CarEva;Caron;Eva;Evry-Courcouronnes, 91000, 291 rue des Pyramides;;;INCHANGE;
+ArnCam1;Arnaud;Camille;Evry;9;;A_VERIFIER;CSP non reconnue
+BarIsa;Barbier;Isabelle;Evry-Courcouronnes, 233 avenue du Lac;6;6;INCHANGE;
+LecEnz;Leclercq;Enzo;EVRY-COURCOURONNES, 91000, 147 SQUARE LA BRUYÈRE;99;;A_VERIFIER;CSP non reconnue
+DavSop;David;Sophie;Evry-Courcouronnes, 91000, 208 allée Pablo Neruda;7;7;INCHANGE;
+MarLen1;Marie;Lena;Evry;0;;A_VERIFIER;CSP non reconnue
+PhiLau;Philippe;Laura;Evry-Courcouronnes, 91000, 346 allée Pablo Neruda;5;5;INCHANGE;
+BlaGab;Blanc;Gabriel;Evry-Courcouronnes, 91000, 391 Boulevard Aguado;;;INCHANGE;
+LamLéa;Lambert;Léa;;4;4;INCHANGE;
+OliOli;Olivier;Olivier;Evry-Courcouronnes, 91000, 355 R. Voltaire;99;;A_VERIFIER;CSP non reconnue
+PerCam;Perrin;Camille;Evry-Courcouronnes, 91000, 133 allée Pablo Neruda;4;4;INCHANGE;
+LemJul;Lemoine;Julien;Evry-Courcouronnes, 91000, 338 square Jacques Prévert;5;5;INCHANGE;
+ArnLin;Arnaud;Lina;Evry-Courcouronnes, 319 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+DufAli;Dufour;Alice;Evry-Courcouronnes, 91000, 208 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+FerHug;Fernandez;Hugo;Evry-Courcouronnes, 91000, 176 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+ThoYas;Thomas;Yasmine;Evry-Courcouronnes, 91000, 145 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+MorLuc;Morel;Lucas;Evry-Courcouronnes, 91000, 88 Allée des Champs Elysées;9;;A_VERIFIER;CSP non reconnue
+PicJul;Picard;Julien;Evry;9;;A_VERIFIER;CSP non reconnue
+ArnLau;Arnaud;Laura;EVRY-COURCOURONNES, 91000, 81 RUE DU CHAMPTIER;2;2;INCHANGE;
+RouInè;Rousseau;Inès;Evry-Courcouronnes, 91000, 94 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+FraArt;Francois;Arthur;Evry-Courcouronnes, 91000, 218 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+RobAxe;Robin;Axel;;99;;A_VERIFIER;CSP non reconnue
+FerYas;Fernandez;Yasmine;Evry-Courcouronnes, 91000, 73 rue du Champtier;;;INCHANGE;
+VidChl;Vidal;Chloé;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;7;7;INCHANGE;
+GauSar1;Gautier;Sarah;EVRY-COURCOURONNES, 91000, 348 RUE DES PYRAMIDES;2;2;INCHANGE;
+LecJul;Leclerc;Julie;Evry-Courcouronnes, 91000, 236 Boulevard Aguado;3;3;INCHANGE;
+DupAnn;Dupont;Anna;Evry-Courcouronnes, 91000, 224 rue Voltaire;6;6;INCHANGE;
+RobLou;Robert;Louis;Evry-Courcouronnes, 155 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+LacYas;Lacroix;Yasmine;Evry-Courcouronnes, 91000, 277 square La Bruyère;5;5;INCHANGE;
+SimSar;Simon;Sarah;Evry-Courcouronnes, 91000, 327 Rue Pablo Picass;4;4;INCHANGE;
+RouChl1;Rousseau;Chloé;Evry-Courcouronnes, 91000, 110 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+ColPie;Colin;Pierre;Evry-Courcouronnes, 91000, 254 rue du Champtier;6;6;INCHANGE;
+FerMeh;Fernandez;Mehdi;Evry;9;;A_VERIFIER;CSP non reconnue
+ColLou1;Colin;Louis;Evry-Courcouronnes, 218 rue du Champtier;4;4;INCHANGE;
+LopCam;Lopez;Camille;Evry-Courcouronnes, 195 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+RogLuc;Roger;Lucas;Evry-Courcouronnes, 91000, 21 rue du Champtier;7;7;INCHANGE;
+MarRay1;Marchand;Rayan;Evry-Courcouronnes, 91000, 109 square Jacques Prévert;7;7;INCHANGE;
+GauLou1;Gautier;Louise;;5;5;INCHANGE;
+DumAhm;Dumont;Ahmed;Evry-Courcouronnes, 91000, 410 rue du Champtier;1;1;INCHANGE;
+BerZoé;Bernard;Zoé;Evry-Courcouronnes, 91000, 175 avenue du Lac;2;2;INCHANGE;
+FabPie;Fabre;Pierre;Evry-Courcouronnes, 91000, 42 R. Pablo Picasso;1;1;INCHANGE;
+AndYas;Andre;Yasmine;Evry-Courcouronnes, 91000, 200 rue Voltaire;6;6;INCHANGE;
+LecBil;Leclercq;Bilal;;7;7;INCHANGE;
+GirSam;Girard;Samir;Evry-Courcouronnes, 318 Rue Voltair;0;;A_VERIFIER;CSP non reconnue
+BenSar;Benoit;Sarah;Evry;6;6;INCHANGE;
+MulMeh;Muller;Mehdi;Evry-Courcouronnes, 91000, 388 Boulevard Aguado;3;3;INCHANGE;
+MarMay;Marie;Maya;;1;1;INCHANGE;
+BonJul;Bonnet;Jules;;4;4;INCHANGE;
+NicJad;Nicolas;Jade;Evry-Courcouronnes, 91000, 166 rue Voltaire;7;7;INCHANGE;
+MarAxe;Martinez;Axel;Evry-Courcouronnes, 224 rue Pablo Picasso;5;5;INCHANGE;
+JeaCla;Jean;Clara;Evry-Courcouronnes, 91000, 322 rue des Pyramides;6;6;INCHANGE;
+PhiLen;Philippe;Lena;Evry-Courcouronnes, 91000, 368 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+BruYan1;Brunet;Yanis;;6;6;INCHANGE;
+DumSéb;Dumont;Sébastien;Evry-Courcouronnes, 91000, 375 square La Bruyère;7;7;INCHANGE;
+BenAli;Benoit;Alice;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;9;;A_VERIFIER;CSP non reconnue
+MulInè;Muller;Inès;EVRY-COURCOURONNES, 91000, 23 BOULEVARD AGUADO;4;4;INCHANGE;
+MarNas1;Martinez;Nassim;Evry-Courcouronnes, 91000, 151 rue Voltaire;6;6;INCHANGE;
+FraLou;Francois;Louise;;3;3;INCHANGE;
+NoeAda;Noel;Adam;Evry-Courcouronnes, 91000, 201 Place George Washingto;0;;A_VERIFIER;CSP non reconnue
+AndJul;Andre;Julien;Evry-Courcouronnes, 91000, 336 Square Gutenberg;7;7;INCHANGE;
+BlaJul;Blanc;Julie;Evry;;;INCHANGE;
+DuvPie;Duval;Pierre;Evry-Courcouronnes, 103 avenue du Lac;1;1;INCHANGE;
+NoeBil;Noel;Bilal;;9;;A_VERIFIER;CSP non reconnue
+RobLol;Robert;Lola;Evry;4;4;INCHANGE;
+RouEnz1;Roussel;Enzo;;1;1;INCHANGE;
+RogMar;Roger;Marion;EVRY-COURCOURONNES, 91000, 107 ALLÉE PABLO NERUDA;6;6;INCHANGE;
+BlaKar;Blanchard;Karim;;0;;A_VERIFIER;CSP non reconnue
+BonLen;Bonnet;Lena;;9;;A_VERIFIER;CSP non reconnue
+MerPie;Mercier;Pierre;;0;;A_VERIFIER;CSP non reconnue
+RouSar;Roux;Sarah;Evry;7;7;INCHANGE;
+MerJul;Mercier;Julie;Evry-Courcouronnes, 91000, 307 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+BerSop1;Bertrand;Sophie;Evry-Courcouronnes, 91000, 214 square La Bruyère;9;;A_VERIFIER;CSP non reconnue
+MorCla;Morin;Claire;Evry-Courcouronnes, 91000, 47 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+SimIsa;Simon;Isabelle;EVRY-COURCOURONNES, 91000, 248 ALLÉE DES CHAMPS ELYSÉES;7;7;INCHANGE;
+MicRom;Michel;Romain;Evry;99;;A_VERIFIER;CSP non reconnue
+PhiLuc;Philippe;Lucas;;2;2;INCHANGE;
+GarAxe1;Garnier;Axel;Evry-Courcouronnes, 91000, 188 place George Washington;9;;A_VERIFIER;CSP non reconnue
+PieLol;Pierre;Lola;Evry-Courcouronnes, 144 place George Washington;99;;A_VERIFIER;CSP non reconnue
+FouLin;Fournier;Lina;;5;5;INCHANGE;
+RogAxe;Roger;Axel;Evry-Courcouronnes, 91000, 117 rue des Pyramides;4;4;INCHANGE;
+PerHug;Perrin;Hugo;EVRY-COURCOURONNES, 91000, 197 RUE VOLTAIRE;6;6;INCHANGE;
+RouJul1;Rousseau;Julie;Evry;9;;A_VERIFIER;CSP non reconnue
+NicCla1;Nicolas;Claire;Evry-Courcouronnes, 91000, 14 rue des Pyramides;0;;A_VERIFIER;CSP non reconnue
+DavOli;David;Olivier;Evry-Courcouronnes, 162 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+GarLau;Garcia;Laura;EVRY-COURCOURONNES, 91000, 215 SQUARE GUTENBERG;7;7;INCHANGE;
+PicInè;Picard;Inès;EVRY-COURCOURONNES, 91000, 310 SQUARE LA BRUYÈRE;9;;A_VERIFIER;CSP non reconnue
+DenMeh;Denis;Mehdi;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;7;7;INCHANGE;
+CheCam;Chevalier;Camille;EVRY-COURCOURONNES, 91000, 373 PLACE GEORGE WASHINGTON;;;INCHANGE;
+LegLuc;Legrand;Lucas;Evry-Courcouronnes, 91000, 132 Square Gutenberg;1;1;INCHANGE;
+RobNad;Robin;Nadia;;4;4;INCHANGE;
+ThoJad;Thomas;Jade;EVRY-COURCOURONNES, 91000, 93 BOULEVARD AGUADO;0;;A_VERIFIER;CSP non reconnue
+CarBil1;Caron;Bilal;Evry;2;2;INCHANGE;
+RobInè1;Robin;Inès;Evry-Courcouronnes, 91000, 247 Square Gutenberg;;;INCHANGE;
+GarSam;Garnier;Samir;Evry-Courcouronnes, 91000, 379 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+GarSof1;Garcia;Sofia;;;;INCHANGE;
+LecZoé;Leclercq;Zoé;Evry-Courcouronnes, 91000, 359 square La Bruyère;;;INCHANGE;
+LamSof;Lambert;Sofia;Evry-Courcouronnes, 91000, 379 allée Pablo Neruda;2;2;INCHANGE;
+PetMay;Petit;Maya;Evry-Courcouronnes, 14 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+BlaJul1;Blanc;Julien;Evry;1;1;INCHANGE;
+MarJad1;Martin;Jade;Evry;99;;A_VERIFIER;CSP non reconnue
+CleJul;Clement;Julie;Evry-Courcouronnes, 91000, 296 place George Washington;6;6;INCHANGE;
+RocEnz;Roche;Enzo;;0;;A_VERIFIER;CSP non reconnue
+MatMan;Mathieu;Manon;Evry-Courcouronnes, 91000, 75 rue des Pyramides;1;1;INCHANGE;
+LopJad;Lopez;Jade;EVRY-COURCOURONNES, 91000, 364 AVENUE DU LAC;0;;A_VERIFIER;CSP non reconnue
+LerSam1;Leroy;Samir;EVRY-COURCOURONNES, 91000, 294 RUE PABLO PICASSO;2;2;INCHANGE;
+AndAnn;Andre;Anna;Evry-Courcouronnes, 91000, 310 square La Bruyère;7;7;INCHANGE;
+MeyAli;Meyer;Alice;EVRY-COURCOURONNES, 91000, 391 RUE PABLO PICASSO;7;7;INCHANGE;
+MorOli;Morel;Olivier;;9;;A_VERIFIER;CSP non reconnue
+LerPau;Leroy;Paul;Evry-Courcouronnes, 91000, 334 square Jacques Prévert;6;6;INCHANGE;
+PhiJul1;Philippe;Jules;Evry;5;5;INCHANGE;
+BouYan;Bourgeois;Yanis;Evry-Courcouronnes, 91000, 35 rue Pablo Picasso;4;4;INCHANGE;
+LerMeh;Leroy;Mehdi;Evry-Courcouronnes, 91000, 46 place George Washington;0;;A_VERIFIER;CSP non reconnue
+DavYas;David;Yasmine;;0;;A_VERIFIER;CSP non reconnue
+GauYas;Gauthier;Yasmine;Evry-Courcouronnes, 91000, 364 Boulevard Aguado;3;3;INCHANGE;
+BonSof;Bonnet;Sofia;Evry-Courcouronnes, 316 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+SimAhm;Simon;Ahmed;Evry-Courcouronnes, 82 rue Voltaire;3;3;INCHANGE;
+PerKar1;Perez;Karim;Evry-Courcouronnes, 91000, 353 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+LegLau;Legrand;Laura;;4;4;INCHANGE;
+BonAxe1;Bonnet;Axel;Evry-Courcouronnes, 187 avenue du Lac;5;5;INCHANGE;
+FabTho;Fabre;Thomas;Evry-Courcouronnes, 91000, 21 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+AndJul1;Andre;Julie;;1;1;INCHANGE;
+GerPau;Gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1;1;INCHANGE;
+NoeMar;Noel;Marc;Evry-Courcouronnes, 91000, 236 rue des Pyramides;2;2;INCHANGE;
+AndYas1;Andre;Yasmine;Evry-Courcouronnes, 91000, 341 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+ColCla;Colin;Clara;Evry-Courcouronnes, 91000, 419 rue Voltaire;1;1;INCHANGE;
+GirChl;Girard;Chloé;Evry-Courcouronnes, 91000, 290 rue Voltaire;4;4;INCHANGE;
+CleIdi;Clement;Idir;Evry-Courcouronnes, 91000, 9 rue du Champtier;4;4;INCHANGE;
+LecEmm;Leclerc;Emma;EVRY-COURCOURONNES, 91000, 357 AVENUE DU LAC;7;7;INCHANGE;
+DubMay;Dubois;Maya;Evry;;;INCHANGE;
+GarAmé;Garnier;Amélie;Evry-Courcouronnes, 91000, 242 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+VidAli;Vidal;Alice;Evry-Courcouronnes, 91000, 97 rue Pablo Picasso;7;7;INCHANGE;
+RouInè1;Roussel;Inès;Evry-Courcouronnes, 91000, 275 square La Bruyère;4;4;INCHANGE;
+PieZoé;Pierre;Zoé;Evry-Courcouronnes, 91000, 322 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+BerPie;Bertrand;Pierre;EVRY-COURCOURONNES, 91000, 97 ALLÉE PABLO NERUDA;5;5;INCHANGE;
+BenPie;Benoit;Pierre;Evry-Courcouronnes, 91000, 167 Square La Bruyer;0;;A_VERIFIER;CSP non reconnue
+DuvRom;Duval;Romain;Evry-Courcouronnes, 91000, 314 rue des Pyramides;4;4;INCHANGE;
+MeyEva;Meyer;Eva;Evry-Courcouronnes, 91000, 30 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+DubLéa1;Dubois;Léa;;1;1;INCHANGE;
+JeaAxe;Jean;Axel;Evry-Courcouronnes, 153 place George Washington;6;6;INCHANGE;
+LerGab;Leroy;Gabriel;Evry;9;;A_VERIFIER;CSP non reconnue
+LamJul;Lambert;Jules;Evry;6;6;INCHANGE;
+BonCla1;Bonnet;Claire;Evry-Courcouronnes, 91000, 206 allée Pablo Neruda;6;6;INCHANGE;
+MerTho;Mercier;Thomas;Evry-Courcouronnes, 297 square La Bruyère;1;1;INCHANGE;
+CheAxe;Chevalier;Axel;Evry-Courcouronnes, 91000, 62 avenue du Lac;6;6;INCHANGE;
+BlaThé1;Blanchard;Théo;;9;;A_VERIFIER;CSP non reconnue
+LegSam;Legrand;Samir;EVRY-COURCOURONNES, 91000, 276 RUE DU CHAMPTIER;;;INCHANGE;
+BlaOli;Blanc;Olivier;Evry-Courcouronnes, 91000, 172 allée Pablo Neruda;4;4;INCHANGE;
+AndChl;Andre;Chloé;Evry-Courcouronnes, 91000, 372 Boulevard Aguado;1;1;INCHANGE;
+RoySam;Roy;Samir;Evry-Courcouronnes, 91000, 202 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+MerOli;Mercier;Olivier;Evry-Courcouronnes, 91000, 292 Square Gutenberg;;;INCHANGE;
+LacMay;Lacroix;Maya;;5;5;INCHANGE;
+GarThé;Garnier;Théo;Evry-Courcouronnes, 231 Allée des Champs Elysées;3;3;INCHANGE;
+RocYan;Roche;Yanis;EVRY-COURCOURONNES, 91000, 266 RUE VOLTAIRE;99;;A_VERIFIER;CSP non reconnue
+MatCam;Mathieu;Camille;Evry;7;7;INCHANGE;
+DumJul;Dumas;Jules;Evry;1;1;INCHANGE;
+PhiGab;Philippe;Gabriel;EVRY-COURCOURONNES, 91000, 267 AVENUE DU LAC;3;3;INCHANGE;
+RenRay;Renard;Rayan;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;6;6;INCHANGE;
+LefSar;Lefebvre;Sarah;Evry-Courcouronnes, 91000, 376 rue du Champtier;7;7;INCHANGE;
+DubGab;Dubois;Gabriel;Evry-Courcouronnes, 91000, 301 rue Pablo Picasso;5;5;INCHANGE;
+BlaMay;Blanc;Maya;EVRY-COURCOURONNES, 91000, 14 PLACE GEORGE WASHINGTON;6;6;INCHANGE;
+VinLau;Vincent;Laura;EVRY-COURCOURONNES, 91000, 171 SQUARE LA BRUYÈRE;;;INCHANGE;
+BerCla;Bernard;Claire;Evry;7;7;INCHANGE;
+AndJad;Andre;Jade;;1;1;INCHANGE;
+GaiAli;Gaillard;Alice;Evry-Courcouronnes, 91000, 355 rue Voltaire;5;5;INCHANGE;
+PicGab;Picard;Gabriel;Evry-Courcouronnes, 91000, 157 rue des Pyramides;3;3;INCHANGE;
+FraArt1;Francois;Arthur;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;4;4;INCHANGE;
+NoeSop;Noel;Sophie;Evry-Courcouronnes, 91000, 225 rue Pablo Picasso;5;5;INCHANGE;
+HubEnz;Hubert;Enzo;Evry-Courcouronnes, 91000, 139 rue Voltaire;3;3;INCHANGE;
+LerLen;Leroy;Lena;EVRY-COURCOURONNES, 91000, 100 RUE VOLTAIRE;3;3;INCHANGE;
+MasKar;Masson;Karim;EVRY-COURCOURONNES, 91000, 415 ALLÉE DES CHAMPS ELYSÉES;4;4;INCHANGE;
+MarNas2;Marchand;Nassim;Evry;3;3;INCHANGE;
+CheRom;Chevalier;Romain;;1;1;INCHANGE;
+ArnSof;Arnaud;Sofia;Evry-Courcouronnes, 91000, 27 Boulevard Aguado;1;1;INCHANGE;
+DenSar;Denis;Sarah;Evry-Courcouronnes, 257 Boulevard Aguado;7;7;INCHANGE;
+MarCla2;Martin;Clara;Evry-Courcouronnes, 91000, 276 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+SchAli;Schmitt;Alice;EVRY-COURCOURONNES, 91000, 47 AVENUE DU LAC;3;3;INCHANGE;
+MorMar;Moreau;Marion;Evry-Courcouronnes, 91000, 315 rue Pablo Picasso;5;5;INCHANGE;
+DavEmm;David;Emma;Evry;0;;A_VERIFIER;CSP non reconnue
+BouJul;Bourgeois;Jules;Evry-Courcouronnes, 91000, 73 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+MulLen;Muller;Lena;Evry-Courcouronnes, 403 rue Pablo Picasso;4;4;INCHANGE;
+LamLin;Lambert;Lina;;0;;A_VERIFIER;CSP non reconnue
+DurMar;Durand;Marion;Evry-Courcouronnes, 91000, 225 Square Gutenberg;2;2;INCHANGE;
+GauArt;Gautier;Arthur;EVRY-COURCOURONNES, 91000, 125 ALLEE DES CHAMPS ELYSEE;9;;A_VERIFIER;CSP non reconnue
+MarEmm2;Martinez;Emma;Evry-Courcouronnes, 91000, 33 Square Gutenberg;4;4;INCHANGE;
+LerAmé;Leroux;Amélie;Evry-Courcouronnes, 27 Allée des Champs Elysées;7;7;INCHANGE;
+MarKar;Martinez;Karim;;;;INCHANGE;
+PerAnt;Perrin;Antoine;Evry-Courcouronnes, 91000, 324 Allée des Champs Elysées;2;2;INCHANGE;
+LacPie;Lacroix;Pierre;Evry;3;3;INCHANGE;
+LacYan;Lacroix;Yanis;;1;1;INCHANGE;
+FauThé;Faure;Théo;;4;4;INCHANGE;
+LefAmé;Lefevre;Amélie;Evry-Courcouronnes, 91000, 27 avenue du Lac;0;;A_VERIFIER;CSP non reconnue
+LucIsa;Lucas;Isabelle;Evry-Courcouronnes, 91000, 127 place George Washington;3;3;INCHANGE;
+BerMan;Bertrand;Manon;Evry-Courcouronnes, 91000, 135 rue Pablo Picasso;7;7;INCHANGE;
+RouGab;Rousseau;Gabriel;Evry-Courcouronnes, 2 rue Voltaire;5;5;INCHANGE;
+LecAmé;Leclercq;Amélie;;99;;A_VERIFIER;CSP non reconnue
+BlaLau;Blanchard;Laura;Evry-Courcouronnes, 91000, 157 rue Voltaire;1;1;INCHANGE;
+DenPie;Denis;Pierre;;2;2;INCHANGE;
+BlaAnt;Blanchard;Antoine;;9;;A_VERIFIER;CSP non reconnue
+GirLuc1;Giraud;Lucas;Evry-Courcouronnes, 164 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+LamSam;Lambert;Samir;;99;;A_VERIFIER;CSP non reconnue
+LamCam1;Lambert;Camille;;3;3;INCHANGE;
+AubAmé;Aubert;Amélie;Evry-Courcouronnes, 91000, 64 avenue du Lac;1;1;INCHANGE;
+LemMeh1;Lemaire;Mehdi;EVRY-COURCOURONNES, 91000, 81 AVENUE DU LA;7;7;INCHANGE;
+DumNat;Dumas;Nathalie;Evry-Courcouronnes, 91000, 310 rue Voltaire;3;3;INCHANGE;
+SanAxe;Sanchez;Axel;Evry-Courcouronnes, 129 rue du Champtier;3;3;INCHANGE;
+AubMan;Aubert;Manon;Evry-Courcouronnes, 91000, 46 place George Washington;0;;A_VERIFIER;CSP non reconnue
+PerLéa;Perrin;Léa;EVRY-COURCOURONNES, 91000, 290 PLACE GEORGE WASHINGTON;1;1;INCHANGE;
+DavGab;David;Gabriel;Evry-Courcouronnes, 91000, 211 Square Gutenber;0;;A_VERIFIER;CSP non reconnue
+HubAmé;Hubert;Amélie;Evry;4;4;INCHANGE;
+GaiChl;Gaillard;Chloé;Evry-Courcouronnes, 91000, 353 rue Pablo Picasso;1;1;INCHANGE;
+FabLen;Fabre;Lena;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;3;3;INCHANGE;
+MulSof;Muller;Sofia;Evry-Courcouronnes, 91000, 290 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+RobEnz;Robin;Enzo;Evry-Courcouronnes, 91000, 186 R. Voltaire;1;1;INCHANGE;
+MicAda;Michel;Adam;;9;;A_VERIFIER;CSP non reconnue
+LerNat1;Leroy;Nathalie;;9;;A_VERIFIER;CSP non reconnue
+MatKar;Mathieu;Karim;Evry-Courcouronnes, 91000, 249 place George Washington;6;6;INCHANGE;
+MorLen1;Moreau;Lena;Evry-Courcouronnes, 91000, 208 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+FraCam;Francois;Camille;Evry-Courcouronnes, 91000, 412 rue Voltaire;7;7;INCHANGE;
+BruSof;Brun;Sofia;Evry-Courcouronnes, 91000, 62 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+DufEva;Dufour;Eva;;3;3;INCHANGE;
+PerBil;Perez;Bilal;;4;4;INCHANGE;
+RoyLou;Roy;Louis;Evry-Courcouronnes, 91000, 96 Allée des Champs Elysées;4;4;INCHANGE;
+MerSéb;Mercier;Sébastien;Evry;2;2;INCHANGE;
+PerAli1;Perez;Alice;Evry-Courcouronnes, 91000, 142 Square Gutenberg;2;2;INCHANGE;
+JeaIsa;Jean;Isabelle;Evry-Courcouronnes, 91000, 361 square La Bruyère;6;6;INCHANGE;
+BlaLol;Blanc;Lola;Evry;1;1;INCHANGE;
+NicEva;Nicolas;Eva;Evry-Courcouronnes, 91000, 137 rue des Pyramides;7;7;INCHANGE;
+LecSop;Leclercq;Sophie;;7;7;INCHANGE;
+RobLou1;Robin;Louis;Evry-Courcouronnes, 91000, 220 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+RenCla3;Renaud;Clara;Evry-Courcouronnes, 91000, 332 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+SimAnn;Simon;Anna;;4;4;INCHANGE;
+RicSéb;Richard;Sébastien;;6;6;INCHANGE;
+JeaEmm;Jean;Emma;Evry-Courcouronnes, 282 rue des Pyramides;3;3;INCHANGE;
+ReyJul;Rey;Julien;Evry-Courcouronnes, 91000, 410 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+DavChl;David;Chloé;Evry;9;;A_VERIFIER;CSP non reconnue
+GarArt;Garcia;Arthur;Evry;5;5;INCHANGE;
+BlaSop;Blanc;Sophie;Evry-Courcouronnes, 91000, 267 avenue du Lac;;;INCHANGE;
+ReyJad;Rey;Jade;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;4;4;INCHANGE;
+BenSar1;Benoit;Sarah;Evry-Courcouronnes, 91000, 78 allée Pablo Neruda;2;2;INCHANGE;
+HenSam;Henry;Samir;Evry-Courcouronnes, 91000, 49 rue du Champtier;2;2;INCHANGE;
+ArnLou2;Arnaud;Louis;Evry-Courcouronnes, 91000, 167 Square La Bruyer;1;1;INCHANGE;
+FonCla;Fontaine;Clara;Evry-Courcouronnes, 91000, 405 rue des Pyramides;1;1;INCHANGE;
+BonJul1;Bonnet;Jules;Evry-Courcouronnes, 278 rue du Champtier;1;1;INCHANGE;
+BruLen;Brun;Lena;Evry-Courcouronnes, 91000, 149 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+FraMar;Francois;Marion;EVRY-COURCOURONNES, 91000, 219 ALLÉE PABLO NERUDA;5;5;INCHANGE;
+BlaCla;Blanchard;Clara;;0;;A_VERIFIER;CSP non reconnue
+MeuIsa;Meunier;Isabelle;Evry-Courcouronnes, 91000, 50 Rue Pablo Picass;3;3;INCHANGE;
+DurKar;Durand;Karim;Evry-Courcouronnes, 91000, 49 Allee Pablo Nerud;1;1;INCHANGE;
+LacRos;Lacroix;Rose;Evry-Courcouronnes, 91000, 91 square La Bruyère;9;;A_VERIFIER;CSP non reconnue
+PicLou;Picard;Louis;Evry-Courcouronnes, 91000, 388 Boulevard Aguado;6;6;INCHANGE;
+MicMeh;Michel;Mehdi;Evry-Courcouronnes, 91000, 230 square La Bruyère;2;2;INCHANGE;
+MarAhm;Marie;Ahmed;Evry;1;1;INCHANGE;
+GerSar;Gerard;Sarah;;5;5;INCHANGE;
+ReyHug;Rey;Hugo;Evry-Courcouronnes, 188 place George Washington;6;6;INCHANGE;
+LecSar;Leclercq;Sarah;Evry-Courcouronnes, 91000, 189 square La Bruyère;0;;A_VERIFIER;CSP non reconnue
+PetNat;Petit;Nathalie;;5;5;INCHANGE;
+MorNat;Morel;Nathalie;Evry;2;2;INCHANGE;
+DumMar1;Dumont;Marion;EVRY-COURCOURONNES, 91000, 263 RUE PABLO PICASSO;2;2;INCHANGE;
+DavJad;David;Jade;;;;INCHANGE;
+BlaNat2;Blanchard;Nathan;Evry-Courcouronnes, 91000, 133 Rue Du Champtie;1;1;INCHANGE;
+RogJad;Roger;Jade;Evry;4;4;INCHANGE;
+LauMan;Laurent;Manon;Evry-Courcouronnes, 91000, 253 avenue du Lac;3;3;INCHANGE;
+BruIna;Brunet;Inaya;Evry-Courcouronnes, 91000, 96 place George Washington;3;3;INCHANGE;
+DufChl;Dufour;Chloé;Evry-Courcouronnes, 91000, 205 rue Pablo Picasso;3;3;INCHANGE;
+CheMay;Chevalier;Maya;Evry-Courcouronnes, 332 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+JolMar1;Joly;Marion;Evry-Courcouronnes, 91000, 322 rue des Pyramides;4;4;INCHANGE;
+DumLou1;Dumont;Louis;;99;;A_VERIFIER;CSP non reconnue
+FabMan;Fabre;Manon;Evry;9;;A_VERIFIER;CSP non reconnue
+BerAhm;Bernard;Ahmed;;7;7;INCHANGE;
+LemLou1;Lemoine;Louis;EVRY-COURCOURONNES, 91000, 63 ALLÉE PABLO NERUDA;1;1;INCHANGE;
+BruAli;Brun;Alice;;1;1;INCHANGE;
+MasSéb;Masson;Sébastien;Evry-Courcouronnes, 91000, 164 rue Voltaire;3;3;INCHANGE;
+RenChl;Renard;Chloé;Evry-Courcouronnes, 91000, 239 place George Washington;5;5;INCHANGE;
+CleAli;Clement;Alice;Evry-Courcouronnes, 91000, 25 rue des Pyramides;7;7;INCHANGE;
+FraAda;Francois;Adam;EVRY-COURCOURONNES, 91000, 394 SQUARE LA BRUYÈRE;0;;A_VERIFIER;CSP non reconnue
+LecAnn;Leclercq;Anna;Evry-Courcouronnes, 91000, 238 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+LecChl1;Leclerc;Chloé;EVRY-COURCOURONNES, 91000, 110 SQUARE GUTENBERG;;;INCHANGE;
+RenIsa;Renaud;Isabelle;Evry-Courcouronnes, 91000, 131 rue Pablo Picasso;;;INCHANGE;
+ArnSéb;Arnaud;Sébastien;Evry-Courcouronnes, 91000, 270 Boulevard Aguado;7;7;INCHANGE;
+CleMar;Clement;Marion;Evry-Courcouronnes, 91000, 85 Allée des Champs Elysées;7;7;INCHANGE;
+DubCla;Dubois;Clara;;;;INCHANGE;
+BruSop;Brunet;Sophie;;9;;A_VERIFIER;CSP non reconnue
+GirNas1;Girard;Nassim;;;;INCHANGE;
+FouMar;Fournier;Marc;Evry-Courcouronnes, 133 allée Pablo Neruda;6;6;INCHANGE;
+LemMeh2;Lemoine;Mehdi;Evry;99;;A_VERIFIER;CSP non reconnue
+DupAda;Dupuis;Adam;Evry-Courcouronnes, 91000, 28 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+BerZoé1;Bertrand;Zoé;Evry-Courcouronnes, 91000, 310 Allée des Champs Elysées;2;2;INCHANGE;
+BlaYas;Blanchard;Yasmine;Evry-Courcouronnes, 296 square Jacques Prévert;6;6;INCHANGE;
+RogZoé;Roger;Zoé;Evry-Courcouronnes, 175 Place George Washingto;4;4;INCHANGE;
+MicAnt;Michel;Antoine;;6;6;INCHANGE;
+CarCla;Caron;Clara;Evry-Courcouronnes, 241 Avenue Du La;9;;A_VERIFIER;CSP non reconnue
+LauEmm;Laurent;Emma;;4;4;INCHANGE;
+RicRos;Richard;Rose;Evry-Courcouronnes, 91000, 408 place George Washington;;;INCHANGE;
+NguInè;Nguyen;Inès;Evry-Courcouronnes, 91000, 280 square Jacques Prévert;3;3;INCHANGE;
+DupJul;Dupuis;Jules;Evry-Courcouronnes, 140 Boulevard Aguad;5;5;INCHANGE;
+GirLol;Giraud;Lola;Evry-Courcouronnes, 91000, 330 square Jacques Prévert;4;4;INCHANGE;
+RogAxe1;Roger;Axel;;9;;A_VERIFIER;CSP non reconnue
+PhiAxe1;Philippe;Axel;Evry-Courcouronnes, 234 place George Washington;6;6;INCHANGE;
+RicLau;Richard;Laura;Evry-Courcouronnes, 91000, 43 square Jacques Prévert;5;5;INCHANGE;
+ThoTho;Thomas;Thomas;Evry-Courcouronnes, 91000, 254 rue Voltaire;4;4;INCHANGE;
+LamNad;Lambert;Nadia;Evry-Courcouronnes, 91000, 198 rue des Pyramides;;;INCHANGE;
+MarMeh;Martin;Mehdi;;0;;A_VERIFIER;CSP non reconnue
+RouPau;Roussel;Paul;Evry-Courcouronnes, 91000, 8 rue des Pyramides;;;INCHANGE;
+GirPau;Girard;Paul;Evry-Courcouronnes, 91000, 171 Rue Du Champtie;99;;A_VERIFIER;CSP non reconnue
+GaiJul2;Gaillard;Jules;Evry-Courcouronnes, 91000, 252 allée Pablo Neruda;6;6;INCHANGE;
+GauArt1;Gauthier;Arthur;Evry-Courcouronnes, 91000, 158 square Jacques Prévert;2;2;INCHANGE;
+BlaMar1;Blanchard;Marc;Evry-Courcouronnes, 137 rue des Pyramides;3;3;INCHANGE;
+GarIna1;Garnier;Inaya;Evry-Courcouronnes, 91000, 202 Square Gutenberg;3;3;INCHANGE;
+ReyBil;Rey;Bilal;Evry;5;5;INCHANGE;
+GueNat1;Guerin;Nathalie;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;6;6;INCHANGE;
+RogJul;Roger;Julien;Evry;1;1;INCHANGE;
+BlaMay1;Blanchard;Maya;Evry-Courcouronnes, 91000, 362 rue du Champtier;;;INCHANGE;
+PicMar;Picard;Marc;Evry-Courcouronnes, 91000, 371 rue Pablo Picasso;;;INCHANGE;
+MulLau;Muller;Laura;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;5;5;INCHANGE;
+PicSam;Picard;Samir;Evry-Courcouronnes, 91000, 103 allée Pablo Neruda;1;1;INCHANGE;
+PerNat;Perrin;Nathalie;Evry-Courcouronnes, 91000, 413 square Jacques Prévert;6;6;INCHANGE;
+FonEmm1;Fontaine;Emma;;7;7;INCHANGE;
+MorSof1;Morin;Sofia;EVRY-COURCOURONNES, 91000, 281 BOULEVARD AGUADO;7;7;INCHANGE;
+RocSof;Roche;Sofia;Evry-Courcouronnes, 204 place George Washington;6;6;INCHANGE;
+RobNad1;Robert;Nadia;Evry-Courcouronnes, 91000, 95 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+LecAnt;Leclercq;Antoine;Evry-Courcouronnes, 91000, 290 place George Washington;99;;A_VERIFIER;CSP non reconnue
+LerNat2;Leroy;Nathan;Evry-Courcouronnes, 38 avenue du Lac;3;3;INCHANGE;
+RenSop1;Renaud;Sophie;Evry-Courcouronnes, 91000, 229 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+MerSam;Mercier;Samir;Evry-Courcouronnes, 91000, 75 rue des Pyramides;3;3;INCHANGE;
+CheMan;Chevalier;Manon;Evry;99;;A_VERIFIER;CSP non reconnue
+MeuAda;Meunier;Adam;EVRY-COURCOURONNES, 91000, 392 ALLEE PABLO NERUD;1;1;INCHANGE;
+FouMar1;Fournier;Marion;Evry-Courcouronnes, 91000, 1 R. Voltaire;4;4;INCHANGE;
+LecNat;Leclerc;Nathan;Evry-Courcouronnes, 91000, 188 square La Bruyère;1;1;INCHANGE;
+ColNad;Colin;Nadia;;1;1;INCHANGE;
+OliThé;Olivier;Théo;;9;;A_VERIFIER;CSP non reconnue
+CarEva1;Caron;Eva;Evry-Courcouronnes, 91000, 121 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+LecRom;Leclercq;Romain;Evry-Courcouronnes, 91000, 3 rue Voltaire;5;5;INCHANGE;
+MicAnt1;Michel;Antoine;Evry;6;6;INCHANGE;
+BonLou1;Bonnet;Louis;;2;2;INCHANGE;
+RicBil;Richard;Bilal;EVRY-COURCOURONNES, 91000, 385 ALLÉE DES CHAMPS ELYSÉES;6;6;INCHANGE;
+PetSof;Petit;Sofia;;9;;A_VERIFIER;CSP non reconnue
+LerAda1;Leroux;Adam;;99;;A_VERIFIER;CSP non reconnue
+PieLol1;Pierre;Lola;Evry-Courcouronnes, 95 square Jacques Prévert;;;INCHANGE;
+MarBil;Martin;Bilal;EVRY-COURCOURONNES, 91000, 117 RUE VOLTAIRE;0;;A_VERIFIER;CSP non reconnue
+MulBil;Muller;Bilal;Evry;9;;A_VERIFIER;CSP non reconnue
+SchLen;Schmitt;Lena;Evry-Courcouronnes, 91000, 388 Square Gutenberg;5;5;INCHANGE;
+FerRos;Fernandez;Rose;;5;5;INCHANGE;
+GarGab;Garcia;Gabriel;Evry-Courcouronnes, 91000, 417 square Jacques Prévert;2;2;INCHANGE;
+MulSof1;Muller;Sofia;Evry-Courcouronnes, 91000, 108 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+MarNat;Marchand;Nathan;Evry-Courcouronnes, 91000, 251 Square Gutenberg;6;6;INCHANGE;
+MasLéa;Masson;Léa;;2;2;INCHANGE;
+PerJad;Perrin;Jade;Evry-Courcouronnes, 91000, 251 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+ColIsa;Colin;Isabelle;Evry-Courcouronnes, 91000, 346 Allée des Champs Elysées;2;2;INCHANGE;
+FabSop1;Fabre;Sophie;Evry-Courcouronnes, 91000, 207 Square Gutenberg;7;7;INCHANGE;
+LauRom;Laurent;Romain;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;7;7;INCHANGE;
+MulNat;Muller;Nathalie;;99;;A_VERIFIER;CSP non reconnue
+PhiNat1;Philippe;Nathan;;2;2;INCHANGE;
+FauJul1;Faure;Jules;Evry-Courcouronnes, 91000, 237 avenue du Lac;5;5;INCHANGE;
+LecAda;Leclercq;Adam;Evry-Courcouronnes, 23 rue Voltaire;6;6;INCHANGE;
+LefAnn;Lefevre;Anna;Evry-Courcouronnes, 91000, 245 Allée des Champs Elysées;7;7;INCHANGE;
+FonYas;Fontaine;Yasmine;Evry-Courcouronnes, 91000, 77 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+MarAnn;Marchand;Anna;Evry-Courcouronnes, 91000, 256 Allée des Champs Elysées;3;3;INCHANGE;
+MeyJul1;Meyer;Jules;Evry-Courcouronnes, 91000, 13 avenue du Lac;6;6;INCHANGE;
+HenEnz;Henry;Enzo;Evry-Courcouronnes, 91000, 415 square Jacques Prévert;9;;A_VERIFIER;CSP non reconnue
+PhiCam1;Philippe;Camille;Evry;6;6;INCHANGE;
+DubSar;Dubois;Sarah;Evry-Courcouronnes, 91000, 299 place George Washington;5;5;INCHANGE;
+LecJad;Leclerc;Jade;Evry-Courcouronnes, 91000, 196 rue des Pyramides;1;1;INCHANGE;
+GaiLou;Gaillard;Louise;;9;;A_VERIFIER;CSP non reconnue
+RouCam;Roux;Camille;;2;2;INCHANGE;
+BruLen1;Brunet;Lena;Evry;1;1;INCHANGE;
+MerEmm;Mercier;Emma;Evry-Courcouronnes, 91000, 151 rue Voltaire;2;2;INCHANGE;
+NicGab;Nicolas;Gabriel;Evry-Courcouronnes, 91000, 405 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+DubMay1;Dubois;Maya;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+MerIsa;Mercier;Isabelle;Evry-Courcouronnes, 91000, 271 allée Pablo Neruda;1;1;INCHANGE;
+RobAnt;Robin;Antoine;EVRY-COURCOURONNES, 91000, 204 RUE DU CHAMPTIER;6;6;INCHANGE;
+LamRay;Lambert;Rayan;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2;2;INCHANGE;
+HubAli;Hubert;Alice;Evry-Courcouronnes, 91000, 49 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+LecIna;Leclercq;Inaya;;6;6;INCHANGE;
+GarSéb;Garnier;Sébastien;;1;1;INCHANGE;
+RenIsa1;Renaud;Isabelle;Evry-Courcouronnes, 91000, 376 allée Pablo Neruda;5;5;INCHANGE;
+FabCla;Fabre;Claire;Evry-Courcouronnes, 91000, 12 rue Pablo Picasso;;;INCHANGE;
+BouYas;Bourgeois;Yasmine;Evry-Courcouronnes, 91000, 231 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+PetAli;Petit;Alice;Evry-Courcouronnes, 91000, 397 rue Pablo Picasso;1;1;INCHANGE;
+DavIdi1;David;Idir;Evry-Courcouronnes, 91000, 76 rue des Pyramides;99;;A_VERIFIER;CSP non reconnue
+GauEmm2;Gautier;Emma;;3;3;INCHANGE;
+AndIna;Andre;Inaya;;7;7;INCHANGE;
+DubHug;Dubois;Hugo;;7;7;INCHANGE;
+HubMar1;Hubert;Marion;;0;;A_VERIFIER;CSP non reconnue
+DuvInè;Duval;Inès;;5;5;INCHANGE;
+GueJul1;Guerin;Jules;Evry-Courcouronnes, 91000, 341 avenue du Lac;0;;A_VERIFIER;CSP non reconnue
+RenJul1;Renaud;Julie;Evry-Courcouronnes, 84 rue Voltaire;4;4;INCHANGE;
+FabAmé;Fabre;Amélie;Evry-Courcouronnes, 91000, 117 rue des Pyramides;4;4;INCHANGE;
+RobLen;Robin;Lena;Evry;2;2;INCHANGE;
+GauYan;Gauthier;Yanis;EVRY-COURCOURONNES, 91000, 180 RUE DES PYRAMIDES;2;2;INCHANGE;
+BruIdi2;Brunet;Idir;;6;6;INCHANGE;
+DumYan;Dumont;Yanis;Evry-Courcouronnes, 91000, 64 place George Washington;3;3;INCHANGE;
+FouMar2;Fournier;Marion;Evry-Courcouronnes, 91000, 192 square La Bruyère;1;1;INCHANGE;
+DenOli;Denis;Olivier;Evry-Courcouronnes, 91000, 109 rue des Pyramides;7;7;INCHANGE;
+SanSop;Sanchez;Sophie;Evry-Courcouronnes, 85 Allée des Champs Elysées;4;4;INCHANGE;
+MorMan;Morel;Manon;Evry-Courcouronnes, 91000, 123 Square Gutenberg;6;6;INCHANGE;
+BlaMan;Blanc;Manon;;4;4;INCHANGE;
+OliLéa;Olivier;Léa;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;2;2;INCHANGE;
+PerSar;Perez;Sarah;;;;INCHANGE;
+MeuSéb;Meunier;Sébastien;;2;2;INCHANGE;
+RouRay1;Rousseau;Rayan;EVRY-COURCOURONNES, 91000, 309 ALLÉE PABLO NERUDA;9;;A_VERIFIER;CSP non reconnue
+FonRos;Fontaine;Rose;Evry-Courcouronnes, 307 rue Pablo Picasso;;;INCHANGE;
+FouJul;Fournier;Julie;Evry-Courcouronnes, 296 avenue du Lac;3;3;INCHANGE;
+BouNat;Bourgeois;Nathan;Evry-Courcouronnes, 91000, 150 rue du Champtier;1;1;INCHANGE;
+PetMay1;Petit;Maya;Evry-Courcouronnes, 82 square Jacques Prévert;6;6;INCHANGE;
+DupAnt;Dupuis;Antoine;;2;2;INCHANGE;
+NguAmé;Nguyen;Amélie;Evry-Courcouronnes, 91000, 109 rue Pablo Picasso;5;5;INCHANGE;
+FauJul2;Faure;Jules;;1;1;INCHANGE;
+NguCla;Nguyen;Claire;Evry-Courcouronnes, 91000, 310 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+RicThé;Richard;Théo;;9;;A_VERIFIER;CSP non reconnue
+PieIna;Pierre;Inaya;Evry;4;4;INCHANGE;
+LauAmé;Laurent;Amélie;Evry-Courcouronnes, 91000, 283 square Jacques Prévert;;;INCHANGE;
+LefAmé1;Lefevre;Amélie;Evry;6;6;INCHANGE;
+ColJul;Colin;Julien;Evry-Courcouronnes, 91000, 11 rue Pablo Picasso;5;5;INCHANGE;
+LecCla;Leclerc;Claire;Evry;6;6;INCHANGE;
+JolZoé;Joly;Zoé;EVRY-COURCOURONNES, 91000, 153 PLACE GEORGE WASHINGTON;2;2;INCHANGE;
+BlaRay;Blanchard;Rayan;Evry-Courcouronnes, 295 rue du Champtier;2;2;INCHANGE;
+LemSop;Lemaire;Sophie;;9;;A_VERIFIER;CSP non reconnue
+SimJad;Simon;Jade;Evry-Courcouronnes, 91000, 76 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+BoySar;Boyer;Sarah;Evry-Courcouronnes, 91000, 235 Allée des Champs Elysées;;;INCHANGE;
+BarMeh;Barbier;Mehdi;Evry-Courcouronnes, 91000, 194 Boulevard Aguad;4;4;INCHANGE;
+FraCla;Francois;Claire;Evry-Courcouronnes, 91000, 40 rue Pablo Picasso;1;1;INCHANGE;
+RouSar1;Rousseau;Sarah;;6;6;INCHANGE;
+DenPie1;Denis;Pierre;;7;7;INCHANGE;
+BerAli;Bertrand;Alice;Evry-Courcouronnes, 91000, 330 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+GaiAxe;Gaillard;Axel;;1;1;INCHANGE;
+MicRos;Michel;Rose;Evry-Courcouronnes, 352 rue des Pyramides;6;6;INCHANGE;
+PieGab;Pierre;Gabriel;Evry-Courcouronnes, 91000, 379 rue Pablo Picasso;1;1;INCHANGE;
+MeuYas;Meunier;Yasmine;Evry-Courcouronnes, 91000, 177 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+BenSop;Benoit;Sophie;Evry-Courcouronnes, 91000, 149 avenue du Lac;3;3;INCHANGE;
+MarCla3;Marie;Clara;;;;INCHANGE;
+JolOli;Joly;Olivier;Evry-Courcouronnes, 91000, 412 rue Voltaire;3;3;INCHANGE;
+NguCam;Nguyen;Camille;;0;;A_VERIFIER;CSP non reconnue
+LemEnz1;Lemaire;Enzo;Evry-Courcouronnes, 39 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+BlaLin;Blanchard;Lina;EVRY-COURCOURONNES, 91000, 323 ALLÉE PABLO NERUDA;7;7;INCHANGE;
+CleAxe;Clement;Axel;Evry-Courcouronnes, 91000, 417 rue du Champtier;2;2;INCHANGE;
+PicAic;Picard;Aicha;Evry-Courcouronnes, 91000, 36 rue des Pyramides;7;7;INCHANGE;
+NicEnz;Nicolas;Enzo;EVRY-COURCOURONNES, 91000, 225 ALLÉE DES CHAMPS ELYSÉES;99;;A_VERIFIER;CSP non reconnue
+LopLol;Lopez;Lola;Evry;99;;A_VERIFIER;CSP non reconnue
+RolAli;Rolland;Alice;;1;1;INCHANGE;
+SchLou1;Schmitt;Louise;EVRY-COURCOURONNES, 91000, 78 PLACE GEORGE WASHINGTON;4;4;INCHANGE;
+VinYas;Vincent;Yasmine;Evry-Courcouronnes, 91000, 258 place George Washington;0;;A_VERIFIER;CSP non reconnue
+GarNat;Garcia;Nathan;EVRY-COURCOURONNES, 91000, 76 ALLÉE PABLO NERUDA;0;;A_VERIFIER;CSP non reconnue
+GaiJul3;Gaillard;Julie;Evry-Courcouronnes, 91000, 260 rue Pablo Picasso;3;3;INCHANGE;
+PicMan;Picard;Manon;EVRY-COURCOURONNES, 91000, 110 SQUARE LA BRUYÈRE;3;3;INCHANGE;
+SchSam;Schmitt;Samir;EVRY-COURCOURONNES, 91000, 88 PLACE GEORGE WASHINGTON;0;;A_VERIFIER;CSP non reconnue
+BlaLou;Blanc;Louise;;6;6;INCHANGE;
+VinGab;Vincent;Gabriel;;7;7;INCHANGE;
+LemNad;Lemaire;Nadia;;99;;A_VERIFIER;CSP non reconnue
+BruAmé;Brunet;Amélie;Evry-Courcouronnes, 359 square La Bruyère;2;2;INCHANGE;
+BruLol1;Brun;Lola;Evry-Courcouronnes, 81 square La Bruyère;1;1;INCHANGE;
+MerRom;Mercier;Romain;Evry-Courcouronnes, 91000, 239 Rue Pablo Picass;0;;A_VERIFIER;CSP non reconnue
+LecThé1;Leclercq;Théo;;4;4;INCHANGE;
+RouJul2;Roux;Julien;Evry-Courcouronnes, 91000, 323 rue du Champtier;1;1;INCHANGE;
+FabJul;Fabre;Julie;Evry-Courcouronnes, 91000, 221 place George Washington;7;7;INCHANGE;
+DumMeh;Dumont;Mehdi;Evry-Courcouronnes, 91000, 268 Rue Voltair;2;2;INCHANGE;
+RouMeh;Roux;Mehdi;Evry;3;3;INCHANGE;
+AubMeh1;Aubert;Mehdi;;6;6;INCHANGE;
+RenKar;Renaud;Karim;Evry-Courcouronnes, 91000, 186 square La Bruyère;1;1;INCHANGE;
+BlaLou1;Blanchard;Louis;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4;4;INCHANGE;
+RenAhm;Renard;Ahmed;Evry-Courcouronnes, 91000, 404 Square Gutenberg;6;6;INCHANGE;
+BerMay;Bertrand;Maya;Evry-Courcouronnes, 91000, 330 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+MarAhm1;Martinez;Ahmed;Evry-Courcouronnes, 91000, 249 place George Washington;0;;A_VERIFIER;CSP non reconnue
+LopThé;Lopez;Théo;Evry-Courcouronnes, 91000, 352 rue des Pyramides;1;1;INCHANGE;
+OliJul1;Olivier;Julie;;9;;A_VERIFIER;CSP non reconnue
+GirCla;Giraud;Claire;Evry-Courcouronnes, 91000, 25 place George Washington;5;5;INCHANGE;
+SimArt;Simon;Arthur;Evry-Courcouronnes, 91000, 103 avenue du Lac;2;2;INCHANGE;
+RolEnz;Rolland;Enzo;;99;;A_VERIFIER;CSP non reconnue
+NicAnn;Nicolas;Anna;;7;7;INCHANGE;
+NguJad;Nguyen;Jade;Evry-Courcouronnes, 91000, 25 allée Pablo Neruda;;;INCHANGE;
+LemYas;Lemaire;Yasmine;Evry-Courcouronnes, 84 rue Voltaire;6;6;INCHANGE;
+RouZoé;Roux;Zoé;Evry-Courcouronnes, 91000, 81 square Jacques Prévert;;;INCHANGE;
+RolYan;Rolland;Yanis;Evry-Courcouronnes, 91000, 299 square La Bruyère;5;5;INCHANGE;
+DumNad;Dumas;Nadia;Evry-Courcouronnes, 26 rue Voltaire;0;;A_VERIFIER;CSP non reconnue
+LecMar1;Leclercq;Marion;;5;5;INCHANGE;
+BerMay1;Bertrand;Maya;Evry-Courcouronnes, 91000, 170 rue des Pyramides;2;2;INCHANGE;
+LerRay;Leroy;Rayan;;6;6;INCHANGE;
+FraArt2;Francois;Arthur;;6;6;INCHANGE;
+FauIsa;Faure;Isabelle;Evry-Courcouronnes, 91000, 396 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+NoeJul;Noel;Julie;Evry-Courcouronnes, 91000, 204 Square Gutenberg;4;4;INCHANGE;
+PieAmé;Pierre;Amélie;Evry-Courcouronnes, 91000, 320 rue du Champtier;3;3;INCHANGE;
+DavSof;David;Sofia;Evry-Courcouronnes, 91000, 167 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+DavLou;David;Louise;Evry-Courcouronnes, 91000, 248 R. Du Champtier;5;5;INCHANGE;
+CarNat;Caron;Nathan;Evry-Courcouronnes, 235 place George Washington;3;3;INCHANGE;
+LegRom;Legrand;Romain;Evry-Courcouronnes, 81 square Jacques Prévert;7;7;INCHANGE;
+BlaLuc;Blanchard;Lucas;Evry-Courcouronnes, 91000, 389 rue du Champtier;2;2;INCHANGE;
+LecLol;Leclerc;Lola;Evry;6;6;INCHANGE;
+BouChl;Bourgeois;Chloé;EVRY-COURCOURONNES, 91000, 123 SQUARE JACQUES PRÉVERT;;;INCHANGE;
+GuePie;Guerin;Pierre;EVRY-COURCOURONNES, 91000, 415 SQUARE LA BRUYÈRE;;;INCHANGE;
+DubAhm;Dubois;Ahmed;Evry-Courcouronnes, 91000, 186 avenue du Lac;6;6;INCHANGE;
+MorMar1;Moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+GueSam;Guerin;Samir;Evry-Courcouronnes, 112 allée Pablo Neruda;5;5;INCHANGE;
+PicBil;Picard;Bilal;Evry-Courcouronnes, 91000, 251 Square Gutenberg;5;5;INCHANGE;
+DuvNas;Duval;Nassim;EVRY-COURCOURONNES, 91000, 89 AVENUE DU LAC;1;1;INCHANGE;
+LecMeh;Leclercq;Mehdi;Evry-Courcouronnes, 91000, 198 allée Pablo Neruda;5;5;INCHANGE;
+ArnPau;Arnaud;Paul;Evry-Courcouronnes, 91000, 68 square Jacques Prévert;4;4;INCHANGE;
+VidHug;Vidal;Hugo;Evry-Courcouronnes, 91000, 179 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+RobLou2;Robin;Louise;Evry-Courcouronnes, 91000, 95 square La Bruyère;1;1;INCHANGE;
+JeaAmé;Jean;Amélie;Evry;7;7;INCHANGE;
+RouYas;Roussel;Yasmine;Evry-Courcouronnes, 91000, 181 rue Voltaire;3;3;INCHANGE;
+PetMar;Petit;Marion;Evry-Courcouronnes, 91000, 243 place George Washington;;;INCHANGE;
+RicYan1;Richard;Yanis;EVRY-COURCOURONNES, 91000, 93 SQUARE GUTENBERG;0;;A_VERIFIER;CSP non reconnue
+OliAnt;Olivier;Antoine;Evry-Courcouronnes, 91000, 412 rue Voltaire;0;;A_VERIFIER;CSP non reconnue
+DenEnz;Denis;Enzo;Evry-Courcouronnes, 91000, 60 rue Pablo Picasso;2;2;INCHANGE;
+PerJul1;Perez;Julie;EVRY-COURCOURONNES, 91000, 294 SQUARE LA BRUYÈRE;6;6;INCHANGE;
+MarLen2;Marie;Lena;;9;;A_VERIFIER;CSP non reconnue
+MasZoé;Masson;Zoé;Evry-Courcouronnes, 297 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+MarCla4;Martinez;Claire;Evry;;;INCHANGE;
+MatCam1;Mathieu;Camille;Evry-Courcouronnes, 376 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+OliArt;Olivier;Arthur;;9;;A_VERIFIER;CSP non reconnue
+VinSéb;Vincent;Sébastien;Evry;99;;A_VERIFIER;CSP non reconnue
+GerEmm;Gerard;Emma;Evry;4;4;INCHANGE;
+RobYan;Robert;Yanis;;9;;A_VERIFIER;CSP non reconnue
+GerSar1;Gerard;Sarah;;2;2;INCHANGE;
+MerCla1;Mercier;Clara;Evry;2;2;INCHANGE;
+ColAda;Colin;Adam;Evry-Courcouronnes, 267 avenue du Lac;1;1;INCHANGE;
+SanJul;Sanchez;Jules;;3;3;INCHANGE;
+ThoEva;Thomas;Eva;Evry-Courcouronnes, 91000, 29 place George Washington;;;INCHANGE;
+DufAhm1;Dufour;Ahmed;Evry-Courcouronnes, 91000, 179 rue des Pyramides;6;6;INCHANGE;
+GueAli;Guerin;Alice;Evry-Courcouronnes, 91000, 104 allée Pablo Neruda;2;2;INCHANGE;
+MulSof2;Muller;Sofia;;3;3;INCHANGE;
+MarNat1;Marie;Nathan;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;3;3;INCHANGE;
+BlaCla1;Blanchard;Clara;Evry-Courcouronnes, 278 Allée des Champs Elysées;6;6;INCHANGE;
+RobMar;Robin;Marion;Evry-Courcouronnes, 91000, 47 rue Voltaire;6;6;INCHANGE;
+BlaSop1;Blanc;Sophie;Evry-Courcouronnes, 91000, 133 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+CheCam1;Chevalier;Camille;Evry;1;1;INCHANGE;
+BruAmé1;Brun;Amélie;Evry-Courcouronnes, 278 avenue du Lac;6;6;INCHANGE;
+NguLau;Nguyen;Laura;Evry-Courcouronnes, 91000, 361 square La Bruyère;7;7;INCHANGE;
+RicPau;Richard;Paul;Evry-Courcouronnes, 91000, 46 rue des Pyramides;7;7;INCHANGE;
+ColNat;Colin;Nathan;EVRY-COURCOURONNES, 91000, 271 SQUARE GUTENBERG;3;3;INCHANGE;
+RoyLou1;Roy;Louis;Evry-Courcouronnes, 91000, 84 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+PicOli;Picard;Olivier;Evry-Courcouronnes, 91000, 151 Square Gutenberg;7;7;INCHANGE;
+GarHug;Garnier;Hugo;Evry-Courcouronnes, 91000, 142 allée Pablo Neruda;4;4;INCHANGE;
+LecEmm1;Leclercq;Emma;Evry-Courcouronnes, 91000, 208 place George Washington;;;INCHANGE;
+NguIdi;Nguyen;Idir;;4;4;INCHANGE;
+LemAda;Lemoine;Adam;;3;3;INCHANGE;
+BonMeh;Bonnet;Mehdi;Evry-Courcouronnes, 99 rue Voltaire;6;6;INCHANGE;
+BerMar;Bertrand;Marion;Evry-Courcouronnes, 98 Square Gutenberg;6;6;INCHANGE;
+MeuSam;Meunier;Samir;Evry-Courcouronnes, 91000, 276 rue du Champtier;;;INCHANGE;
+LemIdi;Lemoine;Idir;Evry-Courcouronnes, 91000, 331 Allée des Champs Elysées;1;1;INCHANGE;
+AubAic;Aubert;Aicha;Evry-Courcouronnes, 91000, 15 place George Washington;2;2;INCHANGE;
+LucBil;Lucas;Bilal;Evry;6;6;INCHANGE;
+MarIna1;Marchand;Inaya;Evry-Courcouronnes, 91000, 330 rue Voltaire;4;4;INCHANGE;
+RogMeh;Roger;Mehdi;Evry-Courcouronnes, 91000, 216 square La Bruyère;7;7;INCHANGE;
+LerAda2;Leroux;Adam;;4;4;INCHANGE;
+PerNat1;Perrin;Nathan;EVRY-COURCOURONNES, 91000, 280 RUE DES PYRAMIDES;7;7;INCHANGE;
+PieAnn1;Pierre;Anna;Evry;9;;A_VERIFIER;CSP non reconnue
+MarZoé;Marie;Zoé;Evry-Courcouronnes, 91000, 91 Rue Des Pyramide;3;3;INCHANGE;
+FauLen;Faure;Lena;Evry-Courcouronnes, 91000, 294 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+RouPie;Rousseau;Pierre;;4;4;INCHANGE;
+DenIdi;Denis;Idir;EVRY-COURCOURONNES, 91000, 226 ALLÉE DES CHAMPS ELYSÉES;99;;A_VERIFIER;CSP non reconnue
+LecPau1;Leclercq;Paul;;1;1;INCHANGE;
+GarSof2;Garnier;Sofia;Evry-Courcouronnes, 91000, 307 square Jacques Prévert;2;2;INCHANGE;
+DurZoé1;Durand;Zoé;;5;5;INCHANGE;
+GauMay1;Gautier;Maya;Evry-Courcouronnes, 91000, 160 avenue du Lac;6;6;INCHANGE;
+RoyCla;Roy;Clara;Evry-Courcouronnes, 91000, 346 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+BonMeh1;Bonnet;Mehdi;Evry-Courcouronnes, 91000, 331 square Jacques Prévert;2;2;INCHANGE;
+MorSam;Morin;Samir;Evry-Courcouronnes, 91000, 361 rue Voltaire;1;1;INCHANGE;
+DubInè1;Dubois;Inès;Evry-Courcouronnes, 17 rue des Pyramides;3;3;INCHANGE;
+RogEva;Roger;Eva;Evry-Courcouronnes, 153 place George Washington;4;4;INCHANGE;
+RouRay2;Rousseau;Rayan;Evry-Courcouronnes, 71 rue des Pyramides;7;7;INCHANGE;
+MarZoé1;Marie;Zoé;;2;2;INCHANGE;
+GaiEnz;Gaillard;Enzo;EVRY-COURCOURONNES, 91000, 232 ALLÉE DES CHAMPS ELYSÉES;9;;A_VERIFIER;CSP non reconnue
+LegInè;Legrand;Inès;Evry-Courcouronnes, 176 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+PhiNas;Philippe;Nassim;Evry-Courcouronnes, 91000, 18 rue du Champtier;1;1;INCHANGE;
+DavAxe;David;Axel;Evry-Courcouronnes, 103 Boulevard Aguado;2;2;INCHANGE;
+CleAnt;Clement;Antoine;Evry;;;INCHANGE;
+RobSéb;Robin;Sébastien;EVRY-COURCOURONNES, 91000, 109 RUE DES PYRAMIDES;6;6;INCHANGE;
+RolCla;Rolland;Claire;;;;INCHANGE;
+RocMar;Roche;Marc;;99;;A_VERIFIER;CSP non reconnue
+LemRos;Lemoine;Rose;;1;1;INCHANGE;
+DavEva1;David;Eva;Evry-Courcouronnes, 91000, 232 allée Pablo Neruda;;;INCHANGE;
+PieJad;Pierre;Jade;;4;4;INCHANGE;
+FerNat1;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 263 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+CheKar;Chevalier;Karim;;5;5;INCHANGE;
+RoyTho1;Roy;Thomas;Evry-Courcouronnes, 121 place George Washington;3;3;INCHANGE;
+FouAic;Fournier;Aicha;Evry-Courcouronnes, 91000, 350 allée Pablo Neruda;5;5;INCHANGE;
+BruAxe;Brunet;Axel;;0;;A_VERIFIER;CSP non reconnue
+BlaMeh;Blanchard;Mehdi;Evry-Courcouronnes, 91000, 152 rue Voltaire;;;INCHANGE;
+LecChl2;Leclercq;Chloé;Evry;2;2;INCHANGE;
+DufRom;Dufour;Romain;Evry-Courcouronnes, 91000, 233 place George Washington;1;1;INCHANGE;
+RocArt;Roche;Arthur;Evry-Courcouronnes, 91000, 192 R. Du Champtier;6;6;INCHANGE;
+CheMan1;Chevalier;Manon;Evry-Courcouronnes, 91000, 108 place George Washington;99;;A_VERIFIER;CSP non reconnue
+DupSof;Dupont;Sofia;;6;6;INCHANGE;
+PieSar;Pierre;Sarah;Evry-Courcouronnes, 91000, 218 Rue Pablo Picass;7;7;INCHANGE;
+DumChl;Dumont;Chloé;Evry-Courcouronnes, 91000, 358 Square Gutenberg;3;3;INCHANGE;
+LemRom1;Lemoine;Romain;EVRY-COURCOURONNES, 91000, 314 SQUARE GUTENBERG;1;1;INCHANGE;
+RobLéa;Robert;Léa;EVRY-COURCOURONNES, 91000, 91 SQUARE LA BRUYÈRE;4;4;INCHANGE;
+DuvInè1;Duval;Inès;Evry-Courcouronnes, 91000, 133 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+LauGab;Laurent;Gabriel;;6;6;INCHANGE;
+LopEnz;Lopez;Enzo;;0;;A_VERIFIER;CSP non reconnue
+BerYas;Bernard;Yasmine;Evry;99;;A_VERIFIER;CSP non reconnue
+CheKar1;Chevalier;Karim;Evry-Courcouronnes, 16 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+BonRom;Bonnet;Romain;EVRY-COURCOURONNES, 91000, 162 RUE VOLTAIRE;5;5;INCHANGE;
+GauJad;Gautier;Jade;Evry-Courcouronnes, 91000, 403 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+RouAda;Roussel;Adam;Evry;2;2;INCHANGE;
+LemAnt;Lemaire;Antoine;Evry-Courcouronnes, 91000, 150 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+LemNat;Lemoine;Nathalie;Evry;6;6;INCHANGE;
+RouMar;Roux;Marc;Evry-Courcouronnes, 91000, 230 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+BenAmé;Benoit;Amélie;;5;5;INCHANGE;
+DumSop;Dumas;Sophie;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4;4;INCHANGE;
+GirEmm;Giraud;Emma;Evry-Courcouronnes, 91000, 75 Rue Pablo Picass;6;6;INCHANGE;
+GueMan;Guerin;Manon;Evry;2;2;INCHANGE;
+OliLuc;Olivier;Lucas;Evry-Courcouronnes, 91000, 359 rue Voltaire;2;2;INCHANGE;
+DupEva;Dupuis;Eva;Evry-Courcouronnes, 104 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+LerEva;Leroy;Eva;;6;6;INCHANGE;
+PerLin;Perrin;Lina;Evry-Courcouronnes, 63 avenue du Lac;3;3;INCHANGE;
+RoyRay;Roy;Rayan;Evry-Courcouronnes, 91000, 189 square Jacques Prévert;2;2;INCHANGE;
+PieGab1;Pierre;Gabriel;Evry-Courcouronnes, 339 Boulevard Aguado;5;5;INCHANGE;
+DumCla;Dumont;Claire;Evry-Courcouronnes, 91000, 376 rue des Pyramides;99;;A_VERIFIER;CSP non reconnue
+VinJul2;Vincent;Jules;Evry-Courcouronnes, 91000, 165 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+BerLuc;Bernard;Lucas;Evry-Courcouronnes, 116 allée Pablo Neruda;1;1;INCHANGE;
+LamRay1;Lambert;Rayan;Evry-Courcouronnes, 91000, 122 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+RouChl2;Rousseau;Chloé;Evry;3;3;INCHANGE;
+MulGab;Muller;Gabriel;Evry;6;6;INCHANGE;
+CleYas;Clement;Yasmine;Evry-Courcouronnes, 372 avenue du Lac;7;7;INCHANGE;
+GarAnn;Garcia;Anna;Evry;0;;A_VERIFIER;CSP non reconnue
+AubSop;Aubert;Sophie;EVRY-COURCOURONNES, 91000, 218 RUE PABLO PICASS;4;4;INCHANGE;
+DupYas;Dupont;Yasmine;;7;7;INCHANGE;
+MarThé;Marchand;Théo;;2;2;INCHANGE;
+PerAxe;Perez;Axel;Evry-Courcouronnes, 91000, 208 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+DumAda;Dumas;Adam;Evry-Courcouronnes, 91000, 356 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+JolJul;Joly;Jules;;6;6;INCHANGE;
+CarJad;Caron;Jade;Evry-Courcouronnes, 81 square Jacques Prévert;3;3;INCHANGE;
+RouSam;Rousseau;Samir;Evry-Courcouronnes, 332 avenue du Lac;7;7;INCHANGE;
+RoyJul;Roy;Julie;Evry-Courcouronnes, 91000, 224 rue Pablo Picasso;4;4;INCHANGE;
+ThoMay1;Thomas;Maya;Evry-Courcouronnes, 91000, 334 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+LemNad1;Lemaire;Nadia;Evry-Courcouronnes, 91000, 219 Allée des Champs Elysées;1;1;INCHANGE;
+ColNad1;Colin;Nadia;Evry-Courcouronnes, 91000, 375 square La Bruyère;4;4;INCHANGE;
+HubEmm;Hubert;Emma;EVRY-COURCOURONNES, 91000, 139 RUE VOLTAIRE;9;;A_VERIFIER;CSP non reconnue
+GirInè;Giraud;Inès;Evry-Courcouronnes, 91000, 247 Allée des Champs Elysées;3;3;INCHANGE;
+CheIsa;Chevalier;Isabelle;EVRY-COURCOURONNES, 91000, 98 R. DES PYRAMIDES;;;INCHANGE;
+LemMay;Lemoine;Maya;Evry-Courcouronnes, 403 Allee Pablo Nerud;5;5;INCHANGE;
+FonRay;Fontaine;Rayan;Evry-Courcouronnes, 91000, 344 Square Gutenberg;1;1;INCHANGE;
+RobEnz1;Robert;Enzo;Evry-Courcouronnes, 91000, 294 allée Pablo Neruda;5;5;INCHANGE;
+FabMar;Fabre;Marion;Evry-Courcouronnes, 91000, 419 Square Gutenberg;4;4;INCHANGE;
+GarSof3;Garcia;Sofia;Evry-Courcouronnes, 91000, 122 rue du Champtier;2;2;INCHANGE;
+LegEnz;Legrand;Enzo;Evry;0;;A_VERIFIER;CSP non reconnue
+JolJul1;Joly;Julien;;1;1;INCHANGE;
+MarYan;Marie;Yanis;Evry;7;7;INCHANGE;
+GarAnt;Garcia;Antoine;EVRY-COURCOURONNES, 91000, 244 BOULEVARD AGUADO;4;4;INCHANGE;
+GueAli1;Guerin;Alice;Evry-Courcouronnes, 91000, 244 rue Voltaire;5;5;INCHANGE;
+SchAmé;Schmitt;Amélie;Evry-Courcouronnes, 167 rue Voltaire;9;;A_VERIFIER;CSP non reconnue
+MerNat;Mercier;Nathalie;Evry-Courcouronnes, 91000, 297 Allee Pablo Nerud;4;4;INCHANGE;
+LefIna;Lefevre;Inaya;EVRY-COURCOURONNES, 91000, 260 RUE PABLO PICASSO;5;5;INCHANGE;
+BerIsa;Bertrand;Isabelle;Evry-Courcouronnes, 91000, 348 rue Voltaire;5;5;INCHANGE;
+CheCla;Chevalier;Claire;;9;;A_VERIFIER;CSP non reconnue
+MulLéa;Muller;Léa;Evry-Courcouronnes, 91000, 94 square Jacques Prévert;4;4;INCHANGE;
+LauJul;Laurent;Julie;Evry-Courcouronnes, 241 place George Washington;0;;A_VERIFIER;CSP non reconnue
+LerMar;Leroy;Marion;Evry-Courcouronnes, 91000, 187 avenue du Lac;1;1;INCHANGE;
+GauMar1;Gautier;Marion;Evry-Courcouronnes, 91000, 174 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+DupJul1;Dupuis;Julie;EVRY-COURCOURONNES, 91000, 410 ALLÉE PABLO NERUDA;1;1;INCHANGE;
+JolBil;Joly;Bilal;Evry-Courcouronnes, 91000, 34 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+BlaTho1;Blanchard;Thomas;;;;INCHANGE;
+BlaJul2;Blanc;Jules;;6;6;INCHANGE;
+RenLuc1;Renaud;Lucas;Evry-Courcouronnes, 91000, 342 Allée des Champs Elysées;2;2;INCHANGE;
+RenMar;Renaud;Marion;;3;3;INCHANGE;
+MorAnn1;Morin;Anna;;1;1;INCHANGE;
+LegIsa;Legrand;Isabelle;Evry-Courcouronnes, 252 allée Pablo Neruda;;;INCHANGE;
+NoeLol;Noel;Lola;Evry-Courcouronnes, 91000, 258 Allée des Champs Elysées;1;1;INCHANGE;
+PerThé;Perrin;Théo;Evry-Courcouronnes, 91000, 39 place George Washington;3;3;INCHANGE;
+RenIdi;Renaud;Idir;Evry-Courcouronnes, 91000, 274 rue des Pyramides;3;3;INCHANGE;
+PhiAnn;Philippe;Anna;Evry-Courcouronnes, 91000, 92 allée Pablo Neruda;6;6;INCHANGE;
+MeyRos;Meyer;Rose;;4;4;INCHANGE;
+DumNad1;Dumont;Nadia;EVRY-COURCOURONNES, 91000, 275 RUE DES PYRAMIDE;6;6;INCHANGE;
+LegLau1;Legrand;Laura;Evry;9;;A_VERIFIER;CSP non reconnue
+SchAnn;Schmitt;Anna;Evry-Courcouronnes, 339 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+DupLou;Dupont;Louis;Evry-Courcouronnes, 373 place George Washington;1;1;INCHANGE;
+CheJad;Chevalier;Jade;;2;2;INCHANGE;
+HubInè;Hubert;Inès;Evry-Courcouronnes, 91000, 144 rue du Champtier;6;6;INCHANGE;
+MorRos;Morel;Rose;EVRY-COURCOURONNES, 91000, 362 SQUARE GUTENBERG;3;3;INCHANGE;
+HubArt;Hubert;Arthur;Evry-Courcouronnes, 91000, 203 Allée des Champs Elysées;1;1;INCHANGE;
+RocKar;Roche;Karim;;1;1;INCHANGE;
+VidKar;Vidal;Karim;EVRY-COURCOURONNES, 91000, 223 RUE PABLO PICASSO;3;3;INCHANGE;
+BruYan2;Brunet;Yanis;Evry-Courcouronnes, 91000, 197 rue Voltaire;6;6;INCHANGE;
+RobIdi1;Robert;Idir;Evry-Courcouronnes, 178 rue du Champtier;7;7;INCHANGE;
+CarAmé;Caron;Amélie;Evry;3;3;INCHANGE;
+MulSof3;Muller;Sofia;Evry-Courcouronnes, 6 Allée des Champs Elysées;0;;A_VERIFIER;CSP non reconnue
+MarRos;Martinez;Rose;Evry-Courcouronnes, 63 allée Pablo Neruda;3;3;INCHANGE;
+MorZoé;Morin;Zoé;EVRY-COURCOURONNES, 91000, 112 SQUARE JACQUES PRÉVERT;3;3;INCHANGE;
+LamJul1;Lambert;Julien;Evry-Courcouronnes, 91000, 127 rue Voltaire;3;3;INCHANGE;
+NicLol;Nicolas;Lola;EVRY-COURCOURONNES, 91000, 244 RUE DU CHAMPTIER;;;INCHANGE;
+BouRom;Bourgeois;Romain;Evry;2;2;INCHANGE;
+FabBil;Fabre;Bilal;;5;5;INCHANGE;
+GarSam1;Garnier;Samir;Evry-Courcouronnes, 91000, 348 rue Voltaire;3;3;INCHANGE;
+RocNas;Roche;Nassim;Evry-Courcouronnes, 156 place George Washington;2;2;INCHANGE;
+SanJul1;Sanchez;Julie;;1;1;INCHANGE;
+MorArt;Morin;Arthur;Evry-Courcouronnes, 91000, 251 square La Bruyère;3;3;INCHANGE;
+RocGab;Roche;Gabriel;Evry-Courcouronnes, 16 Square Gutenberg;6;6;INCHANGE;
+DumInè1;Dumont;Inès;Evry-Courcouronnes, 91000, 25 place George Washington;2;2;INCHANGE;
+FauLau;Faure;Laura;Evry-Courcouronnes, 235 place George Washington;;;INCHANGE;
+JolPie;Joly;Pierre;;3;3;INCHANGE;
+BerIdi;Bertrand;Idir;Evry;2;2;INCHANGE;
+SchMan;Schmitt;Manon;Evry-Courcouronnes, 91000, 77 avenue du Lac;5;5;INCHANGE;
+LerAxe;Leroux;Axel;EVRY-COURCOURONNES, 91000, 137 RUE PABLO PICASSO;7;7;INCHANGE;
+FerSof;Fernandez;Sofia;EVRY-COURCOURONNES, 91000, 14 RUE DES PYRAMIDES;2;2;INCHANGE;
+BarNad;Barbier;Nadia;Evry-Courcouronnes, 91000, 153 place George Washington;4;4;INCHANGE;
+BarLau;Barbier;Laura;Evry-Courcouronnes, 91000, 105 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+MeuLen;Meunier;Lena;Evry-Courcouronnes, 91000, 135 Boulevard Aguado;2;2;INCHANGE;
+MarThé1;Martinez;Théo;Evry-Courcouronnes, 91000, 232 place George Washington;;;INCHANGE;
+CleCam;Clement;Camille;;6;6;INCHANGE;
+RolCla1;Rolland;Clara;Evry-Courcouronnes, 91000, 7 square Jacques Prévert;5;5;INCHANGE;
+MorLin;Morel;Lina;Evry-Courcouronnes, 91000, 363 rue Pablo Picasso;5;5;INCHANGE;
+RobMeh;Robert;Mehdi;Evry-Courcouronnes, 53 allée Pablo Neruda;;;INCHANGE;
+ColLéa;Colin;Léa;;4;4;INCHANGE;
+LemAic;Lemoine;Aicha;Evry-Courcouronnes, 380 allée Pablo Neruda;7;7;INCHANGE;
+MulMar;Muller;Marion;Evry-Courcouronnes, 91000, 174 square La Bruyère;1;1;INCHANGE;
+BonRom1;Bonnet;Romain;Evry-Courcouronnes, 91000, 105 rue du Champtier;3;3;INCHANGE;
+MorPie;Moreau;Pierre;Evry;2;2;INCHANGE;
+DupEnz;Dupont;Enzo;Evry-Courcouronnes, 91000, 96 Allée des Champs Elysées;6;6;INCHANGE;
+NguAda;Nguyen;Adam;Evry-Courcouronnes, 91000, 280 allée Pablo Neruda;7;7;INCHANGE;
+GerLou;Gerard;Louis;Evry-Courcouronnes, 91000, 295 Square Gutenber;5;5;INCHANGE;
+DubMan;Dubois;Manon;Evry-Courcouronnes, 91000, 198 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+FouArt;Fournier;Arthur;Evry-Courcouronnes, 91000, 12 Boulevard Aguado;5;5;INCHANGE;
+FouOli;Fournier;Olivier;Evry-Courcouronnes, 91000, 77 allée Pablo Neruda;3;3;INCHANGE;
+NicAhm;Nicolas;Ahmed;;;;INCHANGE;
+RobRom;Robert;Romain;Evry-Courcouronnes, 91000, 419 Square Gutenberg;6;6;INCHANGE;
+RicTho;Richard;Thomas;Evry-Courcouronnes, 91000, 135 rue des Pyramides;99;;A_VERIFIER;CSP non reconnue
+BlaZoé;Blanc;Zoé;Evry;2;2;INCHANGE;
+MasArt;Masson;Arthur;Evry-Courcouronnes, 91000, 172 square La Bruyère;7;7;INCHANGE;
+LemPau;Lemaire;Paul;Evry-Courcouronnes, 91000, 115 avenue du Lac;5;5;INCHANGE;
+FouMar3;Fournier;Marc;Evry-Courcouronnes, 91000, 120 allée Pablo Neruda;2;2;INCHANGE;
+MorSéb;Morin;Sébastien;Evry-Courcouronnes, 91000, 13 avenue du Lac;0;;A_VERIFIER;CSP non reconnue
+LauLou1;Laurent;Louise;Evry-Courcouronnes, 91000, 238 square Jacques Prévert;3;3;INCHANGE;
+MorLen2;Moreau;Lena;Evry-Courcouronnes, 91000, 387 allée Pablo Neruda;3;3;INCHANGE;
+CarYan;Caron;Yanis;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;5;5;INCHANGE;
+RolMan;Rolland;Manon;;99;;A_VERIFIER;CSP non reconnue
+BlaNas;Blanchard;Nassim;Evry-Courcouronnes, 50 rue du Champtier;6;6;INCHANGE;
+DubBil;Dubois;Bilal;;9;;A_VERIFIER;CSP non reconnue
+GauPau;Gauthier;Paul;Evry-Courcouronnes, 224 square La Bruyère;1;1;INCHANGE;
+MorAnt;Morin;Antoine;EVRY-COURCOURONNES, 91000, 131 RUE VOLTAIRE;7;7;INCHANGE;
+LauLuc;Laurent;Lucas;Evry-Courcouronnes, 91000, 375 square La Bruyère;3;3;INCHANGE;
+ReyArt;Rey;Arthur;EVRY-COURCOURONNES, 91000, 165 BOULEVARD AGUADO;1;1;INCHANGE;
+LacGab;Lacroix;Gabriel;Evry-Courcouronnes, 91000, 34 rue Pablo Picasso;4;4;INCHANGE;
+MarCla5;Martin;Claire;EVRY-COURCOURONNES, 91000, 79 ALLÉE DES CHAMPS ELYSÉES;9;;A_VERIFIER;CSP non reconnue
+DubCla1;Dubois;Claire;;99;;A_VERIFIER;CSP non reconnue
+RouAli;Rousseau;Alice;Evry-Courcouronnes, 91000, 357 allée Pablo Neruda;1;1;INCHANGE;
+JeaThé;Jean;Théo;Evry-Courcouronnes, 91000, 374 rue du Champtier;2;2;INCHANGE;
+ColEnz;Colin;Enzo;EVRY-COURCOURONNES, 91000, 229 RUE VOLTAIRE;6;6;INCHANGE;
+MorIna;Morel;Inaya;EVRY-COURCOURONNES, 91000, 162 SQUARE JACQUES PRÉVERT;1;1;INCHANGE;
+BenYas;Benoit;Yasmine;Evry-Courcouronnes, 91000, 53 rue Pablo Picasso;5;5;INCHANGE;
+MarArt;Marie;Arthur;Evry-Courcouronnes, 91000, 174 rue Voltaire;1;1;INCHANGE;
+RouGab1;Roux;Gabriel;Evry-Courcouronnes, 91000, 201 Place George Washingto;1;1;INCHANGE;
+MarMeh1;Martin;Mehdi;;0;;A_VERIFIER;CSP non reconnue
+FraRos;Francois;Rose;Evry;1;1;INCHANGE;
+DupMay;Dupuis;Maya;Evry-Courcouronnes, 358 Boulevard Aguado;3;3;INCHANGE;
+RenMay;Renaud;Maya;Evry-Courcouronnes, 91000, 364 Boulevard Aguado;3;3;INCHANGE;
+JolLéa;Joly;Léa;Evry-Courcouronnes, 91000, 207 Square Gutenberg;7;7;INCHANGE;
+FauChl;Faure;Chloé;Evry-Courcouronnes, 91000, 302 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+MorSar;Morel;Sarah;Evry-Courcouronnes, 91000, 79 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+DupNas;Dupuis;Nassim;;4;4;INCHANGE;
+DumSam;Dumont;Samir;Evry-Courcouronnes, 91000, 290 R. Du Champtier;0;;A_VERIFIER;CSP non reconnue
+FouIsa1;Fournier;Isabelle;EVRY-COURCOURONNES, 91000, 333 PLACE GEORGE WASHINGTON;;;INCHANGE;
+MerZoé1;Mercier;Zoé;;9;;A_VERIFIER;CSP non reconnue
+SimLen;Simon;Lena;Evry-Courcouronnes, 91000, 20 allée Pablo Neruda;1;1;INCHANGE;
+RolPau;Rolland;Paul;Evry-Courcouronnes, 91000, 105 Allée des Champs Elysées;5;5;INCHANGE;
+MatMar;Mathieu;Marc;;3;3;INCHANGE;
+PerSéb;Perez;Sébastien;;5;5;INCHANGE;
+MulIsa;Muller;Isabelle;Evry-Courcouronnes, 91000, 108 place George Washington;7;7;INCHANGE;
+MicMan;Michel;Manon;Evry-Courcouronnes, 91000, 175 R. Pablo Picasso;2;2;INCHANGE;
+MerAnn;Mercier;Anna;;6;6;INCHANGE;
+SimJul;Simon;Julien;Evry-Courcouronnes, 91000, 175 Place George Washingto;3;3;INCHANGE;
+RobSar;Robert;Sarah;Evry-Courcouronnes, 91000, 403 rue du Champtier;6;6;INCHANGE;
+AndNad;Andre;Nadia;Evry-Courcouronnes, 91000, 348 rue Voltaire;2;2;INCHANGE;
+LecLéa;Leclercq;Léa;Evry-Courcouronnes, 91000, 256 square Jacques Prévert;5;5;INCHANGE;
+LemRom2;Lemaire;Romain;Evry-Courcouronnes, 91000, 54 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+LegChl;Legrand;Chloé;Evry-Courcouronnes, 295 rue du Champtier;1;1;INCHANGE;
+MerEva;Mercier;Eva;Evry-Courcouronnes, 223 rue Pablo Picasso;4;4;INCHANGE;
+BruSéb;Brun;Sébastien;;4;4;INCHANGE;
+LacGab1;Lacroix;Gabriel;Evry;0;;A_VERIFIER;CSP non reconnue
+BruLau;Brunet;Laura;Evry-Courcouronnes, 91000, 151 rue Voltaire;4;4;INCHANGE;
+FabLou;Fabre;Louis;Evry-Courcouronnes, 254 rue Voltaire;7;7;INCHANGE;
+RenLau1;Renaud;Laura;Evry-Courcouronnes, 91000, 301 avenue du Lac;1;1;INCHANGE;
+MarLau1;Martin;Laura;EVRY-COURCOURONNES, 91000, 355 R. VOLTAIRE;4;4;INCHANGE;
+GauSop;Gautier;Sophie;Evry-Courcouronnes, 91000, 198 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+SimJul1;Simon;Jules;;5;5;INCHANGE;
+BerNat1;Bernard;Nathan;;7;7;INCHANGE;
+GauYas1;Gauthier;Yasmine;;5;5;INCHANGE;
+VinPie;Vincent;Pierre;Evry-Courcouronnes, 91000, 236 Square Gutenberg;3;3;INCHANGE;
+BoySar1;Boyer;Sarah;Evry;0;;A_VERIFIER;CSP non reconnue
+LefAda;Lefebvre;Adam;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+MasNat;Masson;Nathalie;;9;;A_VERIFIER;CSP non reconnue
+BerLen;Bertrand;Lena;Evry;5;5;INCHANGE;
+RenLuc2;Renard;Lucas;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;2;2;INCHANGE;
+FouYas;Fournier;Yasmine;Evry-Courcouronnes, 207 Boulevard Aguado;5;5;INCHANGE;
+VidEva;Vidal;Eva;;2;2;INCHANGE;
+BerEva;Bernard;Eva;;99;;A_VERIFIER;CSP non reconnue
+NicIsa;Nicolas;Isabelle;;99;;A_VERIFIER;CSP non reconnue
+DubJad;Dubois;Jade;;4;4;INCHANGE;
+GaiArt;Gaillard;Arthur;;3;3;INCHANGE;
+RogKar;Roger;Karim;Evry-Courcouronnes, 91000, 149 place George Washington;0;;A_VERIFIER;CSP non reconnue
+PerIna;Perez;Inaya;Evry-Courcouronnes, 91000, 74 square La Bruyère;0;;A_VERIFIER;CSP non reconnue
+RolChl;Rolland;Chloé;Evry-Courcouronnes, 91000, 258 rue des Pyramides;4;4;INCHANGE;
+AubJul1;Aubert;Jules;Evry-Courcouronnes, 91000, 97 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+RouAda1;Roux;Adam;Evry-Courcouronnes, 199 rue des Pyramides;3;3;INCHANGE;
+GirPie;Giraud;Pierre;;9;;A_VERIFIER;CSP non reconnue
+BerJul;Bernard;Julien;Evry-Courcouronnes, 91000, 322 rue Voltaire;;;INCHANGE;
+ReyNat;Rey;Nathalie;Evry-Courcouronnes, 51 square Jacques Prévert;5;5;INCHANGE;
+LerEmm;Leroux;Emma;Evry-Courcouronnes, 91000, 151 place George Washington;4;4;INCHANGE;
+LopSop;Lopez;Sophie;EVRY-COURCOURONNES, 91000, 405 RUE VOLTAIRE;9;;A_VERIFIER;CSP non reconnue
+MarEnz;Martinez;Enzo;Evry-Courcouronnes, 91000, 232 rue des Pyramides;2;2;INCHANGE;
+SanSéb1;Sanchez;Sébastien;;9;;A_VERIFIER;CSP non reconnue
+JolMeh;Joly;Mehdi;Evry-Courcouronnes, 318 Allée des Champs Elysées;;;INCHANGE;
+VidMar1;Vidal;Marion;EVRY-COURCOURONNES, 91000, 336 RUE DU CHAMPTIER;;;INCHANGE;
+LamRos1;Lambert;Rose;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;3;3;INCHANGE;
+FouNat;Fournier;Nathalie;Evry-Courcouronnes, 91000, 227 square La Bruyère;;;INCHANGE;
+RouJul3;Roussel;Julie;Evry-Courcouronnes, 91000, 384 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+FouYas1;Fournier;Yasmine;Evry-Courcouronnes, 91000, 291 rue des Pyramides;7;7;INCHANGE;
+JeaChl;Jean;Chloé;Evry;4;4;INCHANGE;
+LecLou;Leclerc;Louis;;;;INCHANGE;
+DavLéa;David;Léa;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;2;2;INCHANGE;
+NguAxe;Nguyen;Axel;Evry-Courcouronnes, 91000, 199 Allée des Champs Elysées;3;3;INCHANGE;
+MicCla;Michel;Clara;Evry-Courcouronnes, 91000, 105 Square Gutenberg;;;INCHANGE;
+FabJad;Fabre;Jade;;6;6;INCHANGE;
+PicEva;Picard;Eva;;2;2;INCHANGE;
+DupRay;Dupont;Rayan;Evry-Courcouronnes, 91000, 43 rue Pablo Picasso;2;2;INCHANGE;
+LauAnn;Laurent;Anna;Evry-Courcouronnes, 91000, 237 rue Voltaire;4;4;INCHANGE;
+BouKar;Bourgeois;Karim;Evry;9;;A_VERIFIER;CSP non reconnue
+RocSof1;Roche;Sofia;Evry-Courcouronnes, 91000, 152 place George Washington;6;6;INCHANGE;
+GauSop1;Gautier;Sophie;Evry-Courcouronnes, 91000, 208 square La Bruyère;6;6;INCHANGE;
+FauCam;Faure;Camille;Evry-Courcouronnes, 91000, 167 rue des Pyramides;3;3;INCHANGE;
+MorOli1;Morin;Olivier;Evry-Courcouronnes, 72 rue Pablo Picasso;;;INCHANGE;
+BarCam;Barbier;Camille;Evry-Courcouronnes, 91000, 141 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+RouPau1;Rousseau;Paul;Evry-Courcouronnes, 91000, 64 Boulevard Aguado;7;7;INCHANGE;
+HubAic;Hubert;Aicha;Evry-Courcouronnes, 91000, 204 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+RicTho1;Richard;Thomas;;2;2;INCHANGE;
+BruGab;Brun;Gabriel;Evry-Courcouronnes, 234 place George Washington;2;2;INCHANGE;
+LopJul;Lopez;Julien;Evry-Courcouronnes, 91000, 259 Boulevard Aguado;2;2;INCHANGE;
+LemRom3;Lemaire;Romain;Evry-Courcouronnes, 91000, 197 avenue du Lac;7;7;INCHANGE;
+CheGab1;Chevalier;Gabriel;Evry-Courcouronnes, 91000, 23 place George Washington;5;5;INCHANGE;
+LacMar;Lacroix;Marion;Evry-Courcouronnes, 91000, 133 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+BlaLou2;Blanchard;Louise;;5;5;INCHANGE;
+BlaMar2;Blanchard;Marion;Evry-Courcouronnes, 91000, 342 Square Gutenberg;;;INCHANGE;
+BerIna;Bernard;Inaya;Evry-Courcouronnes, 91000, 310 rue des Pyramides;6;6;INCHANGE;
+MarMar;Marie;Marc;;5;5;INCHANGE;
+RobAnn1;Robert;Anna;;6;6;INCHANGE;
+CarYas;Caron;Yasmine;;3;3;INCHANGE;
+BoyPau;Boyer;Paul;Evry-Courcouronnes, 91000, 405 square Jacques Prévert;5;5;INCHANGE;
+RouAhm1;Roux;Ahmed;;4;4;INCHANGE;
+LegChl1;Legrand;Chloé;Evry-Courcouronnes, 91000, 342 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+MatYan;Mathieu;Yanis;Evry;0;;A_VERIFIER;CSP non reconnue
+HenLou;Henry;Louise;;3;3;INCHANGE;
+RogTho;Roger;Thomas;Evry-Courcouronnes, 91000, 367 place George Washington;5;5;INCHANGE;
+BerMay2;Bernard;Maya;Evry-Courcouronnes, 330 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+AubPie;Aubert;Pierre;Evry-Courcouronnes, 91000, 139 rue Voltaire;7;7;INCHANGE;
+DurRos;Durand;Rose;;4;4;INCHANGE;
+ArnAda;Arnaud;Adam;Evry-Courcouronnes, 91000, 308 allée Pablo Neruda;7;7;INCHANGE;
+DubLéa2;Dubois;Léa;Evry-Courcouronnes, 91000, 125 rue du Champtier;7;7;INCHANGE;
+BruChl;Brun;Chloé;Evry-Courcouronnes, 91000, 306 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+RoyAnt;Roy;Antoine;Evry-Courcouronnes, 91000, 85 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+DufEnz1;Dufour;Enzo;Evry;1;1;INCHANGE;
+BenInè;Benoit;Inès;;6;6;INCHANGE;
+SanMar;Sanchez;Marc;Evry-Courcouronnes, 91000, 298 square La Bruyère;;;INCHANGE;
+LopJul1;Lopez;Julien;EVRY-COURCOURONNES, 91000, 115 AVENUE DU LAC;2;2;INCHANGE;
+LefArt;Lefevre;Arthur;EVRY-COURCOURONNES, 91000, 201 SQUARE JACQUES PRÉVERT;4;4;INCHANGE;
+MarJul;Marie;Julie;Evry;7;7;INCHANGE;
+DupSop1;Dupont;Sophie;Evry-Courcouronnes, 272 Boulevard Aguado;3;3;INCHANGE;
+JeaEva;Jean;Eva;Evry-Courcouronnes, 91000, 58 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+LecEnz1;Leclerc;Enzo;;99;;A_VERIFIER;CSP non reconnue
+MarMar1;Marchand;Marc;Evry;;;INCHANGE;
+LefSéb;Lefevre;Sébastien;Evry;6;6;INCHANGE;
+AubNat;Aubert;Nathan;;1;1;INCHANGE;
+MatLou;Mathieu;Louise;Evry-Courcouronnes, 91000, 196 place George Washington;3;3;INCHANGE;
+MorAli2;Morel;Alice;;2;2;INCHANGE;
+CarSop;Caron;Sophie;EVRY-COURCOURONNES, 91000, 167 PLACE GEORGE WASHINGTON;5;5;INCHANGE;
+RouCla;Rousseau;Claire;;7;7;INCHANGE;
+LefYan;Lefevre;Yanis;;5;5;INCHANGE;
+LecLou1;Leclerc;Louise;Evry-Courcouronnes, 91000, 161 Rue Voltair;;;INCHANGE;
+NoeAic;Noel;Aicha;Evry-Courcouronnes, 91000, 64 rue des Pyramides;2;2;INCHANGE;
+ThoMar;Thomas;Marc;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;5;5;INCHANGE;
+DenAda;Denis;Adam;Evry-Courcouronnes, 91000, 204 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+LerArt;Leroy;Arthur;Evry-Courcouronnes, 91000, 290 rue des Pyramides;4;4;INCHANGE;
+RicMeh;Richard;Mehdi;Evry;5;5;INCHANGE;
+ThoSam;Thomas;Samir;Evry-Courcouronnes, 91000, 200 rue Voltaire;2;2;INCHANGE;
+BerAmé;Bernard;Amélie;Evry-Courcouronnes, 91000, 402 Allée des Champs Elysées;3;3;INCHANGE;
+LefMar;Lefebvre;Marc;Evry-Courcouronnes, 91000, 16 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+GarAnt1;Garcia;Antoine;Evry-Courcouronnes, 88 place George Washington;99;;A_VERIFIER;CSP non reconnue
+SimAxe;Simon;Axel;EVRY-COURCOURONNES, 91000, 302 RUE VOLTAIRE;4;4;INCHANGE;
+LamEnz;Lambert;Enzo;Evry;7;7;INCHANGE;
+LopSéb;Lopez;Sébastien;Evry-Courcouronnes, 91000, 109 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+HenPau;Henry;Paul;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2;2;INCHANGE;
+GirLou;Giraud;Louise;Evry-Courcouronnes, 91000, 332 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+LefYas;Lefebvre;Yasmine;Evry-Courcouronnes, 91000, 241 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+BruLol2;Brun;Lola;EVRY-COURCOURONNES, 91000, 346 ALLÉE DES CHAMPS ELYSÉES;9;;A_VERIFIER;CSP non reconnue
+CarThé;Caron;Théo;Evry-Courcouronnes, 91000, 352 place George Washington;2;2;INCHANGE;
+ThoJul;Thomas;Jules;Evry-Courcouronnes, 82 rue du Champtier;2;2;INCHANGE;
+LacNad;Lacroix;Nadia;;2;2;INCHANGE;
+DufCla1;Dufour;Claire;Evry-Courcouronnes, 91000, 167 rue des Pyramides;2;2;INCHANGE;
+LucThé;Lucas;Théo;Evry-Courcouronnes, 137 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+GaiKar;Gaillard;Karim;EVRY-COURCOURONNES, 91000, 14 RUE DES PYRAMIDES;6;6;INCHANGE;
+MorSar1;Morel;Sarah;Evry-Courcouronnes, 91000, 186 rue du Champtier;3;3;INCHANGE;
+GaiYan;Gaillard;Yanis;Evry-Courcouronnes, 91000, 311 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+MorSop;Moreau;Sophie;;7;7;INCHANGE;
+PetSéb;Petit;Sébastien;Evry;3;3;INCHANGE;
+LecPie;Leclercq;Pierre;;2;2;INCHANGE;
+SchNat;Schmitt;Nathalie;Evry-Courcouronnes, 91000, 351 square Jacques Prévert;1;1;INCHANGE;
+PerOli1;Perez;Olivier;Evry-Courcouronnes, 91000, 247 place George Washington;2;2;INCHANGE;
+GarMay1;Garnier;Maya;Evry-Courcouronnes, 91000, 343 allée Pablo Neruda;7;7;INCHANGE;
+MorAnt1;Morin;Antoine;Evry-Courcouronnes, 91000, 333 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+GauPau1;Gautier;Paul;Evry-Courcouronnes, 91000, 8 square La Bruyère;2;2;INCHANGE;
+MerAic;Mercier;Aicha;Evry-Courcouronnes, 91000, 174 square La Bruyère;1;1;INCHANGE;
+BlaSam;Blanc;Samir;Evry-Courcouronnes, 91000, 283 square Jacques Prévert;1;1;INCHANGE;
+MasGab;Masson;Gabriel;Evry-Courcouronnes, 91000, 270 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+FonKar;Fontaine;Karim;Evry-Courcouronnes, 91000, 352 rue Pablo Picasso;2;2;INCHANGE;
+NoeSam;Noel;Samir;;4;4;INCHANGE;
+MarYan1;Martin;Yanis;;3;3;INCHANGE;
+PieSam;Pierre;Samir;Evry-Courcouronnes, 91000, 344 rue du Champtier;99;;A_VERIFIER;CSP non reconnue
+FabLéa;Fabre;Léa;Evry-Courcouronnes, 91000, 258 place George Washington;7;7;INCHANGE;
+PhiAhm;Philippe;Ahmed;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;2;2;INCHANGE;
+NicZoé;Nicolas;Zoé;Evry-Courcouronnes, 138 Boulevard Aguado;2;2;INCHANGE;
+GerOli;Gerard;Olivier;Evry-Courcouronnes, 91000, 285 rue du Champtier;6;6;INCHANGE;
+OliYas;Olivier;Yasmine;;5;5;INCHANGE;
+PerPie;Perez;Pierre;Evry-Courcouronnes, 91000, 128 Square La Bruyer;4;4;INCHANGE;
+LecLin;Leclerc;Lina;Evry-Courcouronnes, 393 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+PerNas1;Perrin;Nassim;Evry;9;;A_VERIFIER;CSP non reconnue
+RobIna;Robert;Inaya;Evry-Courcouronnes, 310 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+LegLau2;Legrand;Laura;Evry-Courcouronnes, 91000, 399 rue du Champtier;3;3;INCHANGE;
+RenSof;Renaud;Sofia;;2;2;INCHANGE;
+DufSam;Dufour;Samir;Evry-Courcouronnes, 172 allée Pablo Neruda;2;2;INCHANGE;
+BarSam;Barbier;Samir;Evry-Courcouronnes, 91000, 142 Square Gutenberg;4;4;INCHANGE;
+RobJul;Robin;Julie;;0;;A_VERIFIER;CSP non reconnue
+RenIdi1;Renard;Idir;Evry-Courcouronnes, 91000, 409 Square Gutenberg;6;6;INCHANGE;
+PhiPie;Philippe;Pierre;Evry-Courcouronnes, 91000, 322 rue des Pyramides;6;6;INCHANGE;
+JeaAda;Jean;Adam;Evry-Courcouronnes, 218 square Jacques Prévert;2;2;INCHANGE;
+MulSop;Muller;Sophie;Evry;;;INCHANGE;
+LefSéb1;Lefebvre;Sébastien;Evry;1;1;INCHANGE;
+PicAic1;Picard;Aicha;Evry-Courcouronnes, 91000, 317 rue du Champtier;;;INCHANGE;
+CarLin;Caron;Lina;;;;INCHANGE;
+DavCla;David;Claire;Evry-Courcouronnes, 91000, 15 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+LucPie;Lucas;Pierre;Evry-Courcouronnes, 91000, 81 Avenue Du La;5;5;INCHANGE;
+RouGab2;Roux;Gabriel;Evry-Courcouronnes, 91000, 15 square Jacques Prévert;4;4;INCHANGE;
+DuvLol;Duval;Lola;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+GaiRos;Gaillard;Rose;;3;3;INCHANGE;
+BlaNat3;Blanchard;Nathalie;Evry-Courcouronnes, 48 rue Voltaire;5;5;INCHANGE;
+MicBil;Michel;Bilal;Evry-Courcouronnes, 91000, 34 avenue du Lac;;;INCHANGE;
+VidMeh;Vidal;Mehdi;;4;4;INCHANGE;
+FraTho;Francois;Thomas;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;6;6;INCHANGE;
+FonOli;Fontaine;Olivier;;;;INCHANGE;
+MorAli3;Moreau;Alice;Evry-Courcouronnes, 78 place George Washington;4;4;INCHANGE;
+LamLuc;Lambert;Lucas;Evry-Courcouronnes, 91000, 45 R. Voltaire;3;3;INCHANGE;
+NoeRom;Noel;Romain;Evry-Courcouronnes, 91000, 98 R. Des Pyramides;7;7;INCHANGE;
+MatThé;Mathieu;Théo;Evry-Courcouronnes, 91000, 182 Boulevard Aguado;;;INCHANGE;
+BlaAda;Blanchard;Adam;Evry-Courcouronnes, 91000, 171 rue du Champtier;5;5;INCHANGE;
+ArnPie;Arnaud;Pierre;Evry-Courcouronnes, 91000, 30 square Jacques Prévert;1;1;INCHANGE;
+PieAnt;Pierre;Antoine;Evry-Courcouronnes, 91000, 336 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+MarSéb;Martinez;Sébastien;EVRY-COURCOURONNES, 91000, 318 ALLÉE DES CHAMPS ELYSÉES;;;INCHANGE;
+MatJad1;Mathieu;Jade;;3;3;INCHANGE;
+MicAnn;Michel;Anna;Evry-Courcouronnes, 91000, 340 avenue du Lac;2;2;INCHANGE;
+MasMar;Masson;Marion;EVRY-COURCOURONNES, 91000, 367 ALLÉE DES CHAMPS ELYSÉES;4;4;INCHANGE;
+ReyBil1;Rey;Bilal;Evry-Courcouronnes, 91000, 385 Allée des Champs Elysées;2;2;INCHANGE;
+MorLéa1;Morin;Léa;;9;;A_VERIFIER;CSP non reconnue
+DumLou2;Dumas;Louise;;7;7;INCHANGE;
+PicPie;Picard;Pierre;EVRY-COURCOURONNES, 91000, 97 ALLÉE PABLO NERUDA;6;6;INCHANGE;
+RolAxe;Rolland;Axel;EVRY-COURCOURONNES, 91000, 203 AVENUE DU LAC;7;7;INCHANGE;
+DavLuc;David;Lucas;Evry-Courcouronnes, 91000, 127 rue du Champtier;4;4;INCHANGE;
+LemLéa;Lemoine;Léa;Evry-Courcouronnes, 91000, 151 place George Washington;1;1;INCHANGE;
+AubSéb;Aubert;Sébastien;Evry;1;1;INCHANGE;
+BlaAli;Blanc;Alice;Evry;6;6;INCHANGE;
+LerAmé1;Leroy;Amélie;Evry-Courcouronnes, 91000, 110 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+JeaEnz;Jean;Enzo;Evry-Courcouronnes, 91000, 228 avenue du Lac;0;;A_VERIFIER;CSP non reconnue
+RouAli1;Roussel;Alice;EVRY-COURCOURONNES, 91000, 408 SQUARE JACQUES PRÉVERT;6;6;INCHANGE;
+GirInè1;Giraud;Inès;;9;;A_VERIFIER;CSP non reconnue
+MarLéa;Marie;Léa;Evry;6;6;INCHANGE;
+GirPau1;Giraud;Paul;Evry-Courcouronnes, 91000, 310 rue des Pyramides;;;INCHANGE;
+GauLin;Gauthier;Lina;Evry-Courcouronnes, 91000, 419 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+SimAhm1;Simon;Ahmed;Evry;2;2;INCHANGE;
+DupAxe;Dupont;Axel;Evry-Courcouronnes, 410 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+FonJul;Fontaine;Julie;Evry-Courcouronnes, 412 place George Washington;5;5;INCHANGE;
+RobOli1;Robert;Olivier;;4;4;INCHANGE;
+GirRom;Giraud;Romain;Evry-Courcouronnes, 91000, 172 allée Pablo Neruda;1;1;INCHANGE;
+RenLen;Renard;Lena;Evry-Courcouronnes, 91000, 267 avenue du Lac;6;6;INCHANGE;
+PhiLol;Philippe;Lola;Evry-Courcouronnes, 91000, 74 allée Pablo Neruda;4;4;INCHANGE;
+LucAhm;Lucas;Ahmed;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;5;5;INCHANGE;
+MorKar;Moreau;Karim;Evry-Courcouronnes, 105 Allée des Champs Elysées;3;3;INCHANGE;
+LefSop;Lefevre;Sophie;;3;3;INCHANGE;
+BoyRos;Boyer;Rose;Evry-Courcouronnes, 295 rue du Champtier;0;;A_VERIFIER;CSP non reconnue
+AubJul2;Aubert;Jules;;7;7;INCHANGE;
+MorPie1;Morel;Pierre;Evry-Courcouronnes, 91000, 393 Allée des Champs Elysées;;;INCHANGE;
+LegGab;Legrand;Gabriel;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+LopIdi;Lopez;Idir;Evry;4;4;INCHANGE;
+BenGab;Benoit;Gabriel;EVRY-COURCOURONNES, 91000, 11 RUE PABLO PICASSO;2;2;INCHANGE;
+ReyRos;Rey;Rose;Evry-Courcouronnes, 91000, 141 rue du Champtier;3;3;INCHANGE;
+BlaLin1;Blanchard;Lina;Evry-Courcouronnes, 91000, 150 rue du Champtier;5;5;INCHANGE;
+FonLou;Fontaine;Louis;Evry-Courcouronnes, 91000, 190 rue Voltaire;3;3;INCHANGE;
+FauNad;Faure;Nadia;Evry;0;;A_VERIFIER;CSP non reconnue
+RobMar1;Robin;Marion;;3;3;INCHANGE;
+GarNat1;Garnier;Nathalie;Evry-Courcouronnes, 91000, 151 Square Gutenberg;4;4;INCHANGE;
+SanNat;Sanchez;Nathalie;Evry-Courcouronnes, 91000, 190 rue Voltaire;1;1;INCHANGE;
+VidPie;Vidal;Pierre;Evry-Courcouronnes, 91000, 154 Allée des Champs Elysées;3;3;INCHANGE;
+MicArt;Michel;Arthur;Evry-Courcouronnes, 91000, 10 avenue du Lac;;;INCHANGE;
+BerCla1;Bernard;Clara;Evry-Courcouronnes, 91000, 386 rue des Pyramides;0;;A_VERIFIER;CSP non reconnue
+VidEmm;Vidal;Emma;Evry;9;;A_VERIFIER;CSP non reconnue
+MarJul1;Martin;Julie;Evry-Courcouronnes, 91000, 402 square La Bruyère;3;3;INCHANGE;
+BarIna;Barbier;Inaya;EVRY-COURCOURONNES, 91000, 331 RUE DU CHAMPTIER;2;2;INCHANGE;
+PhiCam2;Philippe;Camille;;4;4;INCHANGE;
+RobNas1;Robert;Nassim;Evry-Courcouronnes, 91000, 162 square Jacques Prévert;4;4;INCHANGE;
+MorGab;Moreau;Gabriel;Evry-Courcouronnes, 91000, 23 Boulevard Aguado;5;5;INCHANGE;
+FonHug;Fontaine;Hugo;Evry-Courcouronnes, 91000, 51 square Jacques Prévert;3;3;INCHANGE;
+RocIsa1;Roche;Isabelle;Evry-Courcouronnes, 91000, 17 Square La Bruyer;2;2;INCHANGE;
+SimJul2;Simon;Jules;Evry-Courcouronnes, 66 Boulevard Aguado;9;;A_VERIFIER;CSP non reconnue
+LecCam1;Leclercq;Camille;Evry-Courcouronnes, 91000, 366 place George Washington;3;3;INCHANGE;
+DumYas;Dumas;Yasmine;Evry-Courcouronnes, 91000, 25 place George Washington;0;;A_VERIFIER;CSP non reconnue
+MulOli;Muller;Olivier;;;;INCHANGE;
+PicMeh;Picard;Mehdi;EVRY-COURCOURONNES, 91000, 407 SQUARE LA BRUYÈRE;2;2;INCHANGE;
+GauLen;Gautier;Lena;Evry-Courcouronnes, 91000, 103 avenue du Lac;5;5;INCHANGE;
+GauYas2;Gautier;Yasmine;Evry-Courcouronnes, 91000, 385 rue Pablo Picasso;5;5;INCHANGE;
+FraThé;Francois;Théo;Evry-Courcouronnes, 91000, 71 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+GueYas;Guerin;Yasmine;Evry-Courcouronnes, 91000, 241 square Jacques Prévert;5;5;INCHANGE;
+LegEva;Legrand;Eva;;1;1;INCHANGE;
+SchMar;Schmitt;Marc;;6;6;INCHANGE;
+DupNad;Dupuis;Nadia;Evry-Courcouronnes, 91000, 198 rue des Pyramides;7;7;INCHANGE;
+BerPau;Bernard;Paul;EVRY-COURCOURONNES, 91000, 379 ALLÉE PABLO NERUDA;99;;A_VERIFIER;CSP non reconnue
+BerLau;Bertrand;Laura;Evry-Courcouronnes, 91000, 139 square Jacques Prévert;3;3;INCHANGE;
+MorAda1;Morel;Adam;;;;INCHANGE;
+BouAda;Bourgeois;Adam;Evry-Courcouronnes, 237 avenue du Lac;1;1;INCHANGE;
+BenAmé1;Benoit;Amélie;Evry-Courcouronnes, 91000, 268 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+FauBil;Faure;Bilal;;99;;A_VERIFIER;CSP non reconnue
+LerChl;Leroux;Chloé;;;;INCHANGE;
+GaiIsa;Gaillard;Isabelle;Evry-Courcouronnes, 91000, 142 allée Pablo Neruda;7;7;INCHANGE;
+PetSop;Petit;Sophie;EVRY-COURCOURONNES, 91000, 207 SQUARE GUTENBERG;4;4;INCHANGE;
+MasNas;Masson;Nassim;;2;2;INCHANGE;
+FauSop;Faure;Sophie;Evry-Courcouronnes, 91000, 94 rue Pablo Picasso;6;6;INCHANGE;
+SanLou;Sanchez;Louise;Evry-Courcouronnes, 91000, 37 rue Pablo Picasso;99;;A_VERIFIER;CSP non reconnue
+CheChl;Chevalier;Chloé;;1;1;INCHANGE;
+FraAnt;Francois;Antoine;;1;1;INCHANGE;
+MicAic;Michel;Aicha;Evry-Courcouronnes, 139 rue Voltaire;2;2;INCHANGE;
+DupRay1;Dupuis;Rayan;Evry;5;5;INCHANGE;
+LemIsa;Lemoine;Isabelle;Evry-Courcouronnes, 334 rue des Pyramides;2;2;INCHANGE;
+GerLuc;Gerard;Lucas;Evry;7;7;INCHANGE;
+GirOli;Girard;Olivier;Evry-Courcouronnes, 91000, 386 rue des Pyramides;1;1;INCHANGE;
+LerRos;Leroux;Rose;;99;;A_VERIFIER;CSP non reconnue
+LopLou;Lopez;Louise;Evry;;;INCHANGE;
+LemBil;Lemaire;Bilal;Evry-Courcouronnes, 91000, 266 avenue du Lac;4;4;INCHANGE;
+ArnMay;Arnaud;Maya;EVRY-COURCOURONNES, 91000, 63 SQUARE GUTENBERG;9;;A_VERIFIER;CSP non reconnue
+FonMay;Fontaine;Maya;Evry-Courcouronnes, 353 Allée des Champs Elysées;9;;A_VERIFIER;CSP non reconnue
+DufAnn;Dufour;Anna;Evry-Courcouronnes, 91000, 202 rue Pablo Picasso;4;4;INCHANGE;
+BoyThé;Boyer;Théo;Evry-Courcouronnes, 91000, 140 rue du Champtier;5;5;INCHANGE;
+GauAda1;Gautier;Adam;EVRY-COURCOURONNES, 91000, 94 RUE PABLO PICASSO;3;3;INCHANGE;
+RouJul4;Roussel;Julien;Evry-Courcouronnes, 91000, 49 square Jacques Prévert;4;4;INCHANGE;
+RolEmm;Rolland;Emma;EVRY-COURCOURONNES, 91000, 79 ALLÉE DES CHAMPS ELYSÉES;1;1;INCHANGE;
+MorRom;Moreau;Romain;Evry-Courcouronnes, 91000, 335 place George Washington;6;6;INCHANGE;
+PerNad;Perez;Nadia;Evry-Courcouronnes, 91000, 408 place George Washington;2;2;INCHANGE;
+GirAic1;Girard;Aicha;Evry-Courcouronnes, 91000, 29 Boulevard Aguado;;;INCHANGE;
+NicLou;Nicolas;Louis;Evry;5;5;INCHANGE;
+GirAnn;Girard;Anna;;5;5;INCHANGE;
+MorZoé1;Morin;Zoé;;5;5;INCHANGE;
+ColJul1;Colin;Julien;Evry-Courcouronnes, 91000, 131 square La Bruyère;6;6;INCHANGE;
+BruCla1;Brunet;Claire;Evry-Courcouronnes, 316 Square Gutenberg;6;6;INCHANGE;
+FraJul;Francois;Julien;Evry-Courcouronnes, 91000, 126 allée Pablo Neruda;5;5;INCHANGE;
+JolPau;Joly;Paul;EVRY-COURCOURONNES, 91000, 224 RUE PABLO PICASSO;3;3;INCHANGE;
+RenRom;Renard;Romain;Evry-Courcouronnes, 91000, 324 Allée des Champs Elysées;5;5;INCHANGE;
+BerLéa;Bertrand;Léa;Evry-Courcouronnes, 91000, 13 square Jacques Prévert;4;4;INCHANGE;
+LecTho1;Leclercq;Thomas;Evry-Courcouronnes, 91000, 47 rue Voltaire;1;1;INCHANGE;
+CarLau;Caron;Laura;Evry-Courcouronnes, 91000, 357 avenue du Lac;6;6;INCHANGE;
+RouPie1;Roux;Pierre;Evry-Courcouronnes, 91000, 30 Allée des Champs Elysées;99;;A_VERIFIER;CSP non reconnue
+RenRay1;Renaud;Rayan;;6;6;INCHANGE;
+ReyBil2;Rey;Bilal;;3;3;INCHANGE;
+PerNad1;Perrin;Nadia;Evry;3;3;INCHANGE;
+GauPie;Gauthier;Pierre;Evry-Courcouronnes, 91000, 254 Allée des Champs Elysées;5;5;INCHANGE;
+LucCam;Lucas;Camille;EVRY-COURCOURONNES, 91000, 367 PLACE GEORGE WASHINGTON;3;3;INCHANGE;
+BlaMar3;Blanc;Marc;Evry-Courcouronnes, 91000, 54 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+JolLin;Joly;Lina;Evry-Courcouronnes, 91000, 331 rue Pablo Picasso;4;4;INCHANGE;
+BarCla;Barbier;Clara;;;;INCHANGE;
+BarMay;Barbier;Maya;;1;1;INCHANGE;
+CarPau;Caron;Paul;;4;4;INCHANGE;
+MerInè;Mercier;Inès;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+LemLou2;Lemoine;Louise;Evry;1;1;INCHANGE;
+CheThé;Chevalier;Théo;Evry;5;5;INCHANGE;
+MarAnn1;Marchand;Anna;Evry-Courcouronnes, 91000, 18 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+VidOli;Vidal;Olivier;Evry-Courcouronnes, 91000, 198 Allée des Champs Elysées;1;1;INCHANGE;
+BruLau1;Brunet;Laura;Evry-Courcouronnes, 91000, 33 Square La Bruyer;6;6;INCHANGE;
+PetSar;Petit;Sarah;;1;1;INCHANGE;
+GarRay1;Garnier;Rayan;;4;4;INCHANGE;
+LefJul;Lefebvre;Julie;;0;;A_VERIFIER;CSP non reconnue
+LemSop1;Lemaire;Sophie;EVRY-COURCOURONNES, 91000, 113 AVENUE DU LAC;;;INCHANGE;
+PerLol;Perrin;Lola;Evry-Courcouronnes, 91000, 172 square La Bruyère;5;5;INCHANGE;
+BouIdi;Bourgeois;Idir;;5;5;INCHANGE;
+BlaJul3;Blanchard;Julie;Evry-Courcouronnes, 91000, 208 place George Washington;5;5;INCHANGE;
+GarEnz;Garnier;Enzo;Evry;2;2;INCHANGE;
+LecTho2;Leclerc;Thomas;Evry-Courcouronnes, 403 rue Voltaire;2;2;INCHANGE;
+ColLol;Colin;Lola;Evry-Courcouronnes, 91000, 268 Rue Voltair;5;5;INCHANGE;
+MeuIsa1;Meunier;Isabelle;Evry-Courcouronnes, 210 square Jacques Prévert;2;2;INCHANGE;
+HenMeh;Henry;Mehdi;Evry;7;7;INCHANGE;
+MorBil;Moreau;Bilal;Evry-Courcouronnes, 91000, 366 place George Washington;1;1;INCHANGE;
+BonSop;Bonnet;Sophie;Evry-Courcouronnes, 91000, 167 rue Voltaire;5;5;INCHANGE;
+NguChl;Nguyen;Chloé;Evry-Courcouronnes, 307 rue Pablo Picasso;1;1;INCHANGE;
+BoySop;Boyer;Sophie;EVRY-COURCOURONNES, 91000, 328 SQUARE GUTENBERG;2;2;INCHANGE;
+AndNas;Andre;Nassim;;9;;A_VERIFIER;CSP non reconnue
+MarEnz1;Marchand;Enzo;;4;4;INCHANGE;
+LecAic;Leclercq;Aicha;Evry-Courcouronnes, 91000, 293 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+RolIsa;Rolland;Isabelle;;5;5;INCHANGE;
+BarEnz;Barbier;Enzo;Evry-Courcouronnes, 91000, 280 rue Voltaire;7;7;INCHANGE;
+LerEmm1;Leroy;Emma;Evry-Courcouronnes, 91000, 151 place George Washington;3;3;INCHANGE;
+GirAli;Giraud;Alice;Evry-Courcouronnes, 91000, 262 allée Pablo Neruda;3;3;INCHANGE;
+BouSam;Bourgeois;Samir;;6;6;INCHANGE;
+ColNat1;Colin;Nathalie;Evry-Courcouronnes, 91000, 321 rue Pablo Picasso;4;4;INCHANGE;
+LefIsa;Lefevre;Isabelle;EVRY-COURCOURONNES, 91000, 404 PLACE GEORGE WASHINGTO;5;5;INCHANGE;
+GauRos;Gautier;Rose;Evry-Courcouronnes, 150 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+MorLol;Morin;Lola;Evry-Courcouronnes, 91000, 245 rue des Pyramides;6;6;INCHANGE;
+MarAda1;Martin;Adam;EVRY-COURCOURONNES, 91000, 294 ALLÉE DES CHAMPS ELYSÉES;7;7;INCHANGE;
+MeySéb;Meyer;Sébastien;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;2;2;INCHANGE;
+FouEva;Fournier;Eva;Evry-Courcouronnes, 91000, 290 rue Voltaire;3;3;INCHANGE;
+MeyRos1;Meyer;Rose;EVRY-COURCOURONNES, 91000, 31 R. VOLTAIRE;1;1;INCHANGE;
+DurNat;Durand;Nathan;Evry-Courcouronnes, 91000, 76 rue des Pyramides;2;2;INCHANGE;
+VinSam;Vincent;Samir;;99;;A_VERIFIER;CSP non reconnue
+CarCam;Caron;Camille;EVRY-COURCOURONNES, 91000, 385 ALLÉE DES CHAMPS ELYSÉES;5;5;INCHANGE;
+RicLau1;Richard;Laura;Evry-Courcouronnes, 91000, 97 square Jacques Prévert;;;INCHANGE;
+BonAnt;Bonnet;Antoine;Evry;2;2;INCHANGE;
+LefPau1;Lefevre;Paul;EVRY-COURCOURONNES, 91000, 23 AVENUE DU LAC;1;1;INCHANGE;
+RouEmm;Roux;Emma;Evry-Courcouronnes, 124 avenue du Lac;1;1;INCHANGE;
+PerInè;Perrin;Inès;Evry-Courcouronnes, 91000, 141 rue du Champtier;4;4;INCHANGE;
+RogAic;Roger;Aicha;Evry-Courcouronnes, 91000, 356 place George Washington;5;5;INCHANGE;
+GarHug1;Garnier;Hugo;Evry-Courcouronnes, 91000, 168 place George Washington;3;3;INCHANGE;
+GauLuc;Gautier;Lucas;Evry-Courcouronnes, 91000, 319 square Jacques Prévert;;;INCHANGE;
+RicAnn;Richard;Anna;Evry-Courcouronnes, 91000, 358 rue du Champtier;6;6;INCHANGE;
+BenAhm1;Benoit;Ahmed;Evry-Courcouronnes, 91000, 92 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+DurIna;Durand;Inaya;Evry-Courcouronnes, 91000, 389 rue du Champtier;2;2;INCHANGE;
+DufJul;Dufour;Julie;;6;6;INCHANGE;
+AubJul3;Aubert;Julie;Evry-Courcouronnes, 91000, 386 square La Bruyère;0;;A_VERIFIER;CSP non reconnue
+FonSof;Fontaine;Sofia;Evry-Courcouronnes, 91000, 242 Rue Du Champtie;2;2;INCHANGE;
+NicLou1;Nicolas;Louise;Evry-Courcouronnes, 91000, 236 Square Gutenberg;2;2;INCHANGE;
+PieRos;Pierre;Rose;Evry-Courcouronnes, 91000, 370 allée Pablo Neruda;2;2;INCHANGE;
+RicCla;Richard;Clara;EVRY-COURCOURONNES, 91000, 330 BOULEVARD AGUADO;2;2;INCHANGE;
+RouCam1;Rousseau;Camille;;99;;A_VERIFIER;CSP non reconnue
+SchAmé1;Schmitt;Amélie;;9;;A_VERIFIER;CSP non reconnue
+FerCla;Fernandez;Clara;;0;;A_VERIFIER;CSP non reconnue
+DumLen;Dumont;Lena;;4;4;INCHANGE;
+RocTho;Roche;Thomas;;0;;A_VERIFIER;CSP non reconnue
+MarCla6;Martin;Clara;Evry-Courcouronnes, 338 rue du Champtier;1;1;INCHANGE;
+DuvAhm;Duval;Ahmed;Evry-Courcouronnes, 109 rue des Pyramides;3;3;INCHANGE;
+DufLen;Dufour;Lena;;99;;A_VERIFIER;CSP non reconnue
+GarAhm;Garnier;Ahmed;Evry;1;1;INCHANGE;
+MeuGab;Meunier;Gabriel;Evry-Courcouronnes, 91000, 320 square Jacques Prévert;4;4;INCHANGE;
+LecIsa1;Leclerc;Isabelle;EVRY-COURCOURONNES, 91000, 396 SQUARE JACQUES PREVER;6;6;INCHANGE;
+MarEmm3;Marie;Emma;Evry-Courcouronnes, 39 allée Pablo Neruda;6;6;INCHANGE;
+BonSop1;Bonnet;Sophie;Evry-Courcouronnes, 91000, 45 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+LerAic;Leroux;Aicha;Evry-Courcouronnes, 91000, 108 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+RoyBil;Roy;Bilal;;1;1;INCHANGE;
+VidIdi;Vidal;Idir;EVRY-COURCOURONNES, 91000, 39 PLACE GEORGE WASHINGTON;4;4;INCHANGE;
+MorOli2;Morin;Olivier;Evry-Courcouronnes, 91000, 331 Boulevard Aguado;1;1;INCHANGE;
+LerIsa;Leroux;Isabelle;EVRY-COURCOURONNES, 91000, 249 ALLÉE DES CHAMPS ELYSÉES;5;5;INCHANGE;
+PerOli2;Perez;Olivier;Evry-Courcouronnes, 91000, 17 Square La Bruyer;6;6;INCHANGE;
+ArnLol;Arnaud;Lola;Evry-Courcouronnes, 91000, 242 square La Bruyère;9;;A_VERIFIER;CSP non reconnue
+SchThé1;Schmitt;Théo;Evry-Courcouronnes, 91000, 216 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+ArnMan;Arnaud;Manon;Evry-Courcouronnes, 91000, 340 rue Pablo Picasso;6;6;INCHANGE;
+RolLin;Rolland;Lina;EVRY-COURCOURONNES, 91000, 222 RUE DES PYRAMIDES;9;;A_VERIFIER;CSP non reconnue
+BoyLol;Boyer;Lola;Evry-Courcouronnes, 91000, 239 place George Washington;;;INCHANGE;
+PicEnz;Picard;Enzo;Evry-Courcouronnes, 91000, 145 allée Pablo Neruda;2;2;INCHANGE;
+GueKar;Guerin;Karim;Evry;;;INCHANGE;
+HenIna;Henry;Inaya;EVRY-COURCOURONNES, 91000, 177 RUE PABLO PICASSO;3;3;INCHANGE;
+VidTho;Vidal;Thomas;;0;;A_VERIFIER;CSP non reconnue
+DumPau;Dumas;Paul;Evry-Courcouronnes, 91000, 120 Allée des Champs Elysées;1;1;INCHANGE;
+FauInè;Faure;Inès;Evry-Courcouronnes, 91000, 167 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+ReyLol;Rey;Lola;Evry-Courcouronnes, 91000, 339 Boulevard Aguado;5;5;INCHANGE;
+LamJul2;Lambert;Julie;Evry-Courcouronnes, 91000, 130 square La Bruyère;2;2;INCHANGE;
+BenEmm;Benoit;Emma;Evry-Courcouronnes, 415 rue des Pyramides;2;2;INCHANGE;
+MeuIsa2;Meunier;Isabelle;Evry-Courcouronnes, 91000, 256 square Jacques Prévert;2;2;INCHANGE;
+GerSam;Gerard;Samir;;4;4;INCHANGE;
+MeyNat;Meyer;Nathalie;Evry-Courcouronnes, 91000, 125 rue du Champtier;2;2;INCHANGE;
+SchSof;Schmitt;Sofia;Evry-Courcouronnes, 91000, 160 allée Pablo Neruda;;;INCHANGE;
+MorJul1;Moreau;Julien;Evry-Courcouronnes, 91000, 412 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+PhiLéa;Philippe;Léa;Evry-Courcouronnes, 91000, 406 rue Pablo Picasso;1;1;INCHANGE;
+DumLou3;Dumas;Louis;Evry-Courcouronnes, 91000, 225 square Jacques Prévert;;;INCHANGE;
+FouAhm;Fournier;Ahmed;Evry-Courcouronnes, 91000, 303 Allée des Champs Elysées;4;4;INCHANGE;
+MeyJul2;Meyer;Julie;Evry;1;1;INCHANGE;
+BlaEnz;Blanchard;Enzo;Evry-Courcouronnes, 91000, 203 Square Gutenberg;7;7;INCHANGE;
+GerSar2;Gerard;Sarah;;4;4;INCHANGE;
+VidLou;Vidal;Louise;;2;2;INCHANGE;
+MorNat1;Morin;Nathalie;Evry-Courcouronnes, 91000, 99 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+GauLin1;Gautier;Lina;Evry-Courcouronnes, 91000, 285 rue Voltaire;;;INCHANGE;
+FouAda;Fournier;Adam;Evry-Courcouronnes, 377 square La Bruyère;4;4;INCHANGE;
+DupSar;Dupont;Sarah;;6;6;INCHANGE;
+MatMay;Mathieu;Maya;Evry-Courcouronnes, 91000, 184 rue des Pyramides;4;4;INCHANGE;
+RouLéa1;Rousseau;Léa;EVRY-COURCOURONNES, 91000, 311 ALLÉE PABLO NERUDA;;;INCHANGE;
+HenPie;Henry;Pierre;;4;4;INCHANGE;
+RoyAic;Roy;Aicha;Evry;5;5;INCHANGE;
+BlaJul4;Blanchard;Julien;EVRY-COURCOURONNES, 91000, 49 ALLEE PABLO NERUD;99;;A_VERIFIER;CSP non reconnue
+CarKar;Caron;Karim;Evry-Courcouronnes, 91000, 221 allée Pablo Neruda;7;7;INCHANGE;
+VidSof;Vidal;Sofia;Evry-Courcouronnes, 91000, 352 place George Washington;4;4;INCHANGE;
+GirLou1;Girard;Louis;Evry-Courcouronnes, 91000, 255 square La Bruyère;5;5;INCHANGE;
+LemNas;Lemoine;Nassim;;7;7;INCHANGE;
+FouNas;Fournier;Nassim;Evry-Courcouronnes, 377 rue des Pyramides;1;1;INCHANGE;
+PerGab;Perrin;Gabriel;EVRY-COURCOURONNES, 91000, 94 BOULEVARD AGUADO;5;5;INCHANGE;
+LegAnn;Legrand;Anna;;7;7;INCHANGE;
+BruJad;Brun;Jade;Evry-Courcouronnes, 133 allée Pablo Neruda;99;;A_VERIFIER;CSP non reconnue
+DumBil;Dumont;Bilal;Evry-Courcouronnes, 110 allée Pablo Neruda;6;6;INCHANGE;
+RenIdi2;Renard;Idir;;6;6;INCHANGE;
+FerEnz;Fernandez;Enzo;Evry-Courcouronnes, 91000, 168 Rue Voltair;3;3;INCHANGE;
+FraJul1;Francois;Julie;Evry-Courcouronnes, 91000, 241 allée Pablo Neruda;1;1;INCHANGE;
+MarAnn2;Marchand;Anna;Evry-Courcouronnes, 91000, 367 place George Washington;5;5;INCHANGE;
+GauAmé1;Gauthier;Amélie;Evry;9;;A_VERIFIER;CSP non reconnue
+LopHug;Lopez;Hugo;Evry-Courcouronnes, 91000, 360 avenue du Lac;99;;A_VERIFIER;CSP non reconnue
+DupJad;Dupuis;Jade;Evry-Courcouronnes, 91000, 232 R. Voltaire;5;5;INCHANGE;
+ChePie;Chevalier;Pierre;EVRY-COURCOURONNES, 91000, 310 SQUARE LA BRUYÈRE;5;5;INCHANGE;
+LauRomx;Laurent;Romain;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;7;7;INCHANGE;
+PieZoéx;Pierre;Zoé;Evry-Courcouronnes, 91000, 322 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+NguOlix;Nguyen;Olivier;Evry-Courcouronnes, 91000, 248 Allée des Champs Elysées;;;INCHANGE;
+DubInè1x;dubois;Inès;Evry-Courcouronnes, 17 rue des Pyramides;3;3;INCHANGE;
+NguAxex;nguyen;Axel;Evry-Courcouronnes, 91000, 199 Allée des Champs Elysées;3;3;INCHANGE;
+MarLéax;Marie;Léa;Evry;6;6;INCHANGE;
+LecPiex;Leclercq;Pierre;;2;2;INCHANGE;
+LerCamx;Leroux;Camille;Evry-Courcouronnes, 119 square Jacques Prévert;3;3;INCHANGE;
+FraLoux;Francois;Louise;;3;3;INCHANGE;
+VidThox;Vidal;Thomas;;0;;A_VERIFIER;CSP non reconnue
+PieAntx;Pierre;Antoine;Evry-Courcouronnes, 91000, 336 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+MeyAxex;Meyer;Axel;Evry-Courcouronnes, 373 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+BoyLolx;Boyer;Lola;Evry-Courcouronnes, 91000, 239 place George Washington;;;INCHANGE;
+LegLau2x;legrand;Laura;Evry-Courcouronnes, 91000, 399 rue du Champtier;3;3;INCHANGE;
+SanJulx;sanchez;Jules;;3;3;INCHANGE;
+AndNatx;andre;Nathan;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;0;;A_VERIFIER;CSP non reconnue
+RobLenx;Robin;Lena;Evry;2;2;INCHANGE;
+GerSamx;Gerard;Samir;;4;4;INCHANGE;
+PieAméx;pierre;Amélie;Evry-Courcouronnes, 91000, 320 rue du Champtier;3;3;INCHANGE;
+NicLolx;nicolas;Lola;EVRY-COURCOURONNES, 91000, 244 RUE DU CHAMPTIER;;;INCHANGE;
+DumBilx;dumont;Bilal;Evry-Courcouronnes, 110 allée Pablo Neruda;6;6;INCHANGE;
+GaiArtx;Gaillard;Arthur;;3;3;INCHANGE;
+RouGab2x;roux;Gabriel;Evry-Courcouronnes, 91000, 15 square Jacques Prévert;4;4;INCHANGE;
+SimJulx;Simon;Julien;Evry-Courcouronnes, 91000, 175 Place George Washingto;3;3;INCHANGE;
+PieAntx;Pierre;Antoine;Evry-Courcouronnes, 91000, 336 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+BarClax;Barbier;Clara;;;;INCHANGE;
+MerInèx;Mercier;Inès;Evry-Courcouronnes, 91000, 38 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+RouAdax;Roussel;Adam;Evry;2;2;INCHANGE;
+MerJulx;Mercier;Julie;Evry-Courcouronnes, 91000, 307 Boulevard Aguado;0;;A_VERIFIER;CSP non reconnue
+GaiAlix;gaillard;Alice;Evry-Courcouronnes, 91000, 355 rue Voltaire;5;5;INCHANGE;
+RicPaux;richard;Paul;Evry-Courcouronnes, 91000, 46 rue des Pyramides;7;7;INCHANGE;
+RenChlx;Renard;Chloé;Evry-Courcouronnes, 91000, 239 place George Washington;5;5;INCHANGE;
+DavLéax;David;Léa;Evry-Courcouronnes, 91000, 120 Boulevard Aguado;2;2;INCHANGE;
+ColNat1x;colin;Nathalie;Evry-Courcouronnes, 91000, 321 rue Pablo Picasso;4;4;INCHANGE;
+MarLéax;Marie;Léa;Evry;6;6;INCHANGE;
+MarAxex;martinez;Axel;Evry-Courcouronnes, 224 rue Pablo Picasso;5;5;INCHANGE;
+FonAdax;Fontaine;Adam;Evry-Courcouronnes, 91000, 263 rue des Pyramides;7;7;INCHANGE;
+ThoMay1x;Thomas;Maya;Evry-Courcouronnes, 91000, 334 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+RenMarx;Renaud;Marion;;3;3;INCHANGE;
+LemPaux;Lemaire;Paul;Evry-Courcouronnes, 91000, 115 avenue du Lac;5;5;INCHANGE;
+BenEmmx;benoit;Emma;Evry-Courcouronnes, 415 rue des Pyramides;2;2;INCHANGE;
+BouIdix;Bourgeois;Idir;;5;5;INCHANGE;
+BlaTho1x;Blanchard;Thomas;;;;INCHANGE;
+MorMar1x;moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+PhiClax;Philippe;Clara;EVRY-COURCOURONNES, 91000, 61 ALLÉE PABLO NERUDA;;;INCHANGE;
+FonYasx;Fontaine;Yasmine;Evry-Courcouronnes, 91000, 77 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+BlaNat1x;Blanc;Nathan;;5;5;INCHANGE;
+CarThéx;caron;Théo;Evry-Courcouronnes, 91000, 352 place George Washington;2;2;INCHANGE;
+ArnCamx;arnaud;Camille;Evry;1;1;INCHANGE;
+MorManx;morel;Manon;Evry-Courcouronnes, 91000, 123 Square Gutenberg;6;6;INCHANGE;
+HubSofx;hubert;Sofia;Evry-Courcouronnes, 91000, 306 rue du Champtier;5;5;INCHANGE;
+FraThéx;Francois;Théo;Evry-Courcouronnes, 91000, 71 rue des Pyramides;9;;A_VERIFIER;CSP non reconnue
+RocGabx;roche;Gabriel;Evry-Courcouronnes, 16 Square Gutenberg;6;6;INCHANGE;
+FouJulx;fournier;Julie;Evry-Courcouronnes, 296 avenue du Lac;3;3;INCHANGE;
+GarNat1x;Garnier;Nathalie;Evry-Courcouronnes, 91000, 151 Square Gutenberg;4;4;INCHANGE;
+MeuLéax;Meunier;Léa;Evry-Courcouronnes, 91000, 326 Boulevard Aguado;9;;A_VERIFIER;CSP non reconnue
+RouZoéx;Roux;Zoé;Evry-Courcouronnes, 91000, 81 square Jacques Prévert;;;INCHANGE;
+LauClax;Laurent;Clara;Evry-Courcouronnes, 91000, 53 allée Pablo Neruda;;;INCHANGE;
+MorChlx;morel;Chloé;;7;7;INCHANGE;
+GauArt1x;Gauthier;Arthur;Evry-Courcouronnes, 91000, 158 square Jacques Prévert;2;2;INCHANGE;
+VinSamx;Vincent;Samir;;99;;A_VERIFIER;CSP non reconnue
+MorMar1x;Moreau;Marion;Evry-Courcouronnes, 276 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+MarThéx;marchand;Théo;;2;2;INCHANGE;
+FabNatx;Fabre;Nathalie;Evry;7;7;INCHANGE;
+GarIna1x;Garnier;Inaya;Evry-Courcouronnes, 91000, 202 Square Gutenberg;3;3;INCHANGE;
+PhiAxex;Philippe;Axel;Evry-Courcouronnes, 91000, 14 rue des Pyramides;;;INCHANGE;
+CleAxex;Clement;Axel;Evry-Courcouronnes, 91000, 417 rue du Champtier;2;2;INCHANGE;
+ThoMayx;thomas;Maya;;;;INCHANGE;
+RenLinx;renaud;Lina;;7;7;INCHANGE;
+JeaJulx;Jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1;1;INCHANGE;
+DurKarx;Durand;Karim;Evry-Courcouronnes, 91000, 49 Allee Pablo Nerud;1;1;INCHANGE;
+BlaJul1x;Blanc;Julien;Evry;1;1;INCHANGE;
+DenRayx;denis;Rayan;;3;3;INCHANGE;
+LemMehx;lemoine;Mehdi;Evry-Courcouronnes, 225 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+OliOlix;olivier;Olivier;Evry-Courcouronnes, 91000, 355 R. Voltaire;99;;A_VERIFIER;CSP non reconnue
+LefSopx;Lefevre;Sophie;;3;3;INCHANGE;
+BonAxe1x;bonnet;Axel;Evry-Courcouronnes, 187 avenue du Lac;5;5;INCHANGE;
+AubMeh1x;Aubert;Mehdi;;6;6;INCHANGE;
+VidSofx;Vidal;Sofia;Evry-Courcouronnes, 91000, 352 place George Washington;4;4;INCHANGE;
+RouMarx;roux;Marc;Evry-Courcouronnes, 91000, 230 square Jacques Prévert;0;;A_VERIFIER;CSP non reconnue
+SanAicx;sanchez;Aicha;Evry-Courcouronnes, 233 Square Gutenberg;5;5;INCHANGE;
+RouAdax;Roussel;Adam;Evry;2;2;INCHANGE;
+HenAxex;Henry;Axel;;5;5;INCHANGE;
+RogMehx;roger;Mehdi;Evry-Courcouronnes, 91000, 216 square La Bruyère;7;7;INCHANGE;
+GerPaux;Gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1;1;INCHANGE;
+BarCamx;barbier;Camille;Evry-Courcouronnes, 91000, 141 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+LecNatx;leclerc;Nathan;Evry-Courcouronnes, 91000, 188 square La Bruyère;1;1;INCHANGE;
+RouAdax;roussel;Adam;Evry;2;2;INCHANGE;
+BarInax;Barbier;Inaya;EVRY-COURCOURONNES, 91000, 331 RUE DU CHAMPTIER;2;2;INCHANGE;
+CleAlix;clement;Alice;Evry-Courcouronnes, 91000, 25 rue des Pyramides;7;7;INCHANGE;
+RocLenx;Roche;Lena;;3;3;INCHANGE;
+RobAxex;robin;Axel;;99;;A_VERIFIER;CSP non reconnue
+GarAhmx;Garnier;Ahmed;Evry;1;1;INCHANGE;
+RogLucx;Roger;Lucas;Evry-Courcouronnes, 91000, 21 rue du Champtier;7;7;INCHANGE;
+DupYasx;dupont;Yasmine;;7;7;INCHANGE;
+FouYasx;Fournier;Yasmine;Evry-Courcouronnes, 207 Boulevard Aguado;5;5;INCHANGE;
+DuvLolx;duval;Lola;Evry-Courcouronnes, 91000, 259 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+GirYasx;Giraud;Yasmine;Evry-Courcouronnes, 91000, 360 allée Pablo Neruda;9;;A_VERIFIER;CSP non reconnue
+MarMayx;marie;Maya;;1;1;INCHANGE;
+LerAmé1x;Leroy;Amélie;Evry-Courcouronnes, 91000, 110 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+MorLéax;morel;Léa;EVRY-COURCOURONNES, 91000, 6 SQUARE GUTENBERG;3;3;INCHANGE;
+LegLucx;legrand;Lucas;Evry-Courcouronnes, 91000, 132 Square Gutenberg;1;1;INCHANGE;
+FraClax;Francois;Claire;Evry-Courcouronnes, 91000, 40 rue Pablo Picasso;1;1;INCHANGE;
+GauAméx;gautier;Amélie;;1;1;INCHANGE;
+RocIsax;Roche;Isabelle;Evry-Courcouronnes, 91000, 202 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+LerAxex;leroux;Axel;EVRY-COURCOURONNES, 91000, 137 RUE PABLO PICASSO;7;7;INCHANGE;
+MerAicx;Mercier;Aicha;Evry-Courcouronnes, 91000, 174 square La Bruyère;1;1;INCHANGE;
+DavEvax;David;Eva;Evry-Courcouronnes, 91000, 323 allée Pablo Neruda;1;1;INCHANGE;
+RoySamx;roy;Samir;Evry-Courcouronnes, 91000, 202 avenue du Lac;9;;A_VERIFIER;CSP non reconnue
+NguCamx;nguyen;Camille;;0;;A_VERIFIER;CSP non reconnue
+FraAntx;Francois;Antoine;;1;1;INCHANGE;
+PieInax;pierre;Inaya;Evry;4;4;INCHANGE;
+FraRosx;Francois;Rose;Evry;1;1;INCHANGE;
+SanMarx;Sanchez;Marc;Evry-Courcouronnes, 91000, 298 square La Bruyère;;;INCHANGE;
+FauJulx;faure;Julien;;3;3;INCHANGE;
+LopThéx;Lopez;Théo;Evry-Courcouronnes, 91000, 352 rue des Pyramides;1;1;INCHANGE;
+LemNatx;Lemoine;Nathalie;Evry;6;6;INCHANGE;
+DumAdax;dumas;Adam;Evry-Courcouronnes, 91000, 356 Boulevard Aguado;99;;A_VERIFIER;CSP non reconnue
+RocAxex;Roche;Axel;;5;5;INCHANGE;
+PerAnnx;perez;Anna;;9;;A_VERIFIER;CSP non reconnue
+PerMarx;Perrin;Marc;Evry-Courcouronnes, 91000, 45 Square Gutenberg;4;4;INCHANGE;
+NicGabx;Nicolas;Gabriel;Evry-Courcouronnes, 91000, 405 rue Voltaire;99;;A_VERIFIER;CSP non reconnue
+RouCamx;Roux;Camille;;2;2;INCHANGE;
+MorAda1x;Morel;Adam;;;;INCHANGE;
+BruLol1x;brun;Lola;Evry-Courcouronnes, 81 square La Bruyère;1;1;INCHANGE;
+VinAdax;Vincent;Adam;EVRY-COURCOURONNES, 91000, 147 AVENUE DU LAC;6;6;INCHANGE;
+FerNat1x;Fernandez;Nathalie;Evry-Courcouronnes, 91000, 263 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+RouCam1x;rousseau;Camille;;99;;A_VERIFIER;CSP non reconnue
+AubChlx;aubert;Chloé;;;;INCHANGE;
+BlaMar2x;blanchard;Marion;Evry-Courcouronnes, 91000, 342 Square Gutenberg;;;INCHANGE;
+GerPaux;gerard;Paul;Evry-Courcouronnes, 91000, 294 place George Washington;1;1;INCHANGE;
+MulIsax;Muller;Isabelle;Evry-Courcouronnes, 91000, 108 place George Washington;7;7;INCHANGE;
+BonLoux;bonnet;Louis;;6;6;INCHANGE;
+LecLoux;Leclerc;Louis;;;;INCHANGE;
+ArnLou1x;Arnaud;Louise;;4;4;INCHANGE;
+GarGabx;Garcia;Gabriel;Evry-Courcouronnes, 91000, 417 square Jacques Prévert;2;2;INCHANGE;
+MatYanx;Mathieu;Yanis;Evry;0;;A_VERIFIER;CSP non reconnue
+RobPaux;Robert;Paul;Evry-Courcouronnes, 91000, 257 avenue du Lac;2;2;INCHANGE;
+MeuAlix;Meunier;Alice;Evry-Courcouronnes, 91000, 7 rue Pablo Picasso;5;5;INCHANGE;
+MeuLucx;Meunier;Lucas;EVRY-COURCOURONNES, 91000, 46 RUE VOLTAIRE;6;6;INCHANGE;
+LucAhmx;Lucas;Ahmed;Evry-Courcouronnes, 91000, 151 allée Pablo Neruda;5;5;INCHANGE;
+SchMarx;Schmitt;Marc;;6;6;INCHANGE;
+MorLen1x;Moreau;Lena;Evry-Courcouronnes, 91000, 208 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+FraThox;Francois;Thomas;Evry-Courcouronnes, 91000, 363 square Jacques Prévert;6;6;INCHANGE;
+MerEmmx;mercier;Emma;Evry-Courcouronnes, 91000, 151 rue Voltaire;2;2;INCHANGE;
+LerMarx;Leroy;Marion;Evry-Courcouronnes, 91000, 187 avenue du Lac;1;1;INCHANGE;
+NicJadx;nicolas;Jade;Evry-Courcouronnes, 91000, 166 rue Voltaire;7;7;INCHANGE;
+GauRosx;Gautier;Rose;Evry-Courcouronnes, 150 square La Bruyère;99;;A_VERIFIER;CSP non reconnue
+LerNatx;leroux;Nathan;Evry-Courcouronnes, 91000, 106 Boulevard Aguado;2;2;INCHANGE;
+DumSopx;Dumas;Sophie;Evry-Courcouronnes, 91000, 394 rue des Pyramides;4;4;INCHANGE;
+GauSar1x;gautier;Sarah;EVRY-COURCOURONNES, 91000, 348 RUE DES PYRAMIDES;2;2;INCHANGE;
+PerNad1x;perrin;Nadia;Evry;3;3;INCHANGE;
+LecMarx;Leclerc;Marc;Evry-Courcouronnes, 89 avenue du Lac;3;3;INCHANGE;
+BlaGabx;blanc;Gabriel;Evry-Courcouronnes, 91000, 391 Boulevard Aguado;;;INCHANGE;
+CheClax;Chevalier;Claire;;9;;A_VERIFIER;CSP non reconnue
+FauAdax;faure;Adam;Evry-Courcouronnes, 126 allée Pablo Neruda;2;2;INCHANGE;
+JolMayx;Joly;Maya;Evry;0;;A_VERIFIER;CSP non reconnue
+NicClax;nicolas;Claire;Evry-Courcouronnes, 91000, 103 avenue du Lac;3;3;INCHANGE;
+JeaJulx;jean;Julien;Evry-Courcouronnes, 91000, 88 rue des Pyramides;1;1;INCHANGE;
+MarJulx;marie;Julie;Evry;7;7;INCHANGE;
+ColJulx;Colin;Julien;Evry-Courcouronnes, 91000, 11 rue Pablo Picasso;5;5;INCHANGE;
+SimAnnx;simon;Anna;;4;4;INCHANGE;
+BoyCamx;boyer;Camille;Evry-Courcouronnes, 36 Square Gutenberg;0;;A_VERIFIER;CSP non reconnue
+CarLinx;caron;Lina;;;;INCHANGE;
+GarAméx;Garnier;Amélie;Evry-Courcouronnes, 91000, 242 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+NguCamx;nguyen;Camille;;0;;A_VERIFIER;CSP non reconnue
+GarNatx;Garcia;Nathan;EVRY-COURCOURONNES, 91000, 76 ALLÉE PABLO NERUDA;0;;A_VERIFIER;CSP non reconnue
+CheCam1x;Chevalier;Camille;Evry;1;1;INCHANGE;
+VinAlix;vincent;Alice;Evry-Courcouronnes, 91000, 113 avenue du Lac;6;6;INCHANGE;
+LefCamx;Lefebvre;Camille;Evry;3;3;INCHANGE;
+MarEmmx;Marchand;Emma;EVRY-COURCOURONNES, 91000, 50 RUE DU CHAMPTIER;1;1;INCHANGE;
+HenPaux;henry;Paul;Evry-Courcouronnes, 91000, 396 rue des Pyramides;2;2;INCHANGE;
+BarLaux;barbier;Laura;Evry-Courcouronnes, 91000, 105 Square Gutenberg;99;;A_VERIFIER;CSP non reconnue
+LauRomx;Laurent;Romain;Evry-Courcouronnes, 91000, 125 Boulevard Aguado;7;7;INCHANGE;
+BerIdix;Bertrand;Idir;Evry;2;2;INCHANGE;
+BoyZoé1x;boyer;Zoé;Evry-Courcouronnes, 91000, 133 avenue du Lac;99;;A_VERIFIER;CSP non reconnue
+MarMar1x;Marchand;Marc;Evry;;;INCHANGE;
+BlaAntx;Blanchard;Antoine;;9;;A_VERIFIER;CSP non reconnue
+DufAhmx;dufour;Ahmed;Evry-Courcouronnes, 91000, 396 Square Jacques Prever;4;4;INCHANGE;
+BoyZoéx;boyer;Zoé;;3;3;INCHANGE;
+MulGabx;muller;Gabriel;Evry;6;6;INCHANGE;
+PhiCamx;Philippe;Camille;Evry-Courcouronnes, 91000, 81 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+LecTho1x;Leclercq;Thomas;Evry-Courcouronnes, 91000, 47 rue Voltaire;1;1;INCHANGE;
+BlaSop1x;Blanc;Sophie;Evry-Courcouronnes, 91000, 133 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+NguAdax;nguyen;Adam;Evry-Courcouronnes, 91000, 280 allée Pablo Neruda;7;7;INCHANGE;
+MorLinx;morel;Lina;Evry-Courcouronnes, 91000, 363 rue Pablo Picasso;5;5;INCHANGE;
+MarThé1x;Martinez;Théo;Evry-Courcouronnes, 91000, 232 place George Washington;;;INCHANGE;
+DupSarx;dupont;Sarah;;6;6;INCHANGE;
+FraRosx;Francois;Rose;Evry;1;1;INCHANGE;
+LopZoéx;lopez;Zoé;Evry-Courcouronnes, 91000, 94 Boulevard Aguado;7;7;INCHANGE;
+LegSamx;Legrand;Samir;EVRY-COURCOURONNES, 91000, 276 RUE DU CHAMPTIER;;;INCHANGE;
+BonLenx;Bonnet;Lena;;9;;A_VERIFIER;CSP non reconnue
+SchAlix;Schmitt;Alice;EVRY-COURCOURONNES, 91000, 47 AVENUE DU LAC;3;3;INCHANGE;
+DupThox;Dupont;Thomas;Evry-Courcouronnes, 91000, 131 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+LefJulx;Lefebvre;Julie;;0;;A_VERIFIER;CSP non reconnue
+MeuYasx;meunier;Yasmine;Evry-Courcouronnes, 91000, 177 rue du Champtier;9;;A_VERIFIER;CSP non reconnue
+DufEnz1x;dufour;Enzo;Evry;1;1;INCHANGE;
+LecIsax;Leclercq;Isabelle;Evry-Courcouronnes, 91000, 96 place George Washington;2;2;INCHANGE;
+DenAdax;denis;Adam;Evry-Courcouronnes, 91000, 204 allée Pablo Neruda;0;;A_VERIFIER;CSP non reconnue
+LegJulx;Legrand;Julien;Evry;6;6;INCHANGE;
+DavOlix;david;Olivier;Evry-Courcouronnes, 162 square Jacques Prévert;99;;A_VERIFIER;CSP non reconnue
+FabBilx;Fabre;Bilal;;5;5;INCHANGE;
+VinZoéx;vincent;Zoé;Evry-Courcouronnes, 91000, 414 Allee Des Champs Elysee;;;INCHANGE;
+MorAnn1x;morin;Anna;;1;1;INCHANGE;
+LefAdax;Lefebvre;Adam;Evry-Courcouronnes, 91000, 258 rue Pablo Picasso;9;;A_VERIFIER;CSP non reconnue
+GauEmm1x;gauthier;Emma;EVRY-COURCOURONNES, 91000, 61 RUE PABLO PICASSO;;;INCHANGE;
+HenThé1x;henry;Théo;;9;;A_VERIFIER;CSP non reconnue
+GaiArtx;Gaillard;Arthur;;3;3;INCHANGE;
+GirMan1x;Girard;Manon;;2;2;INCHANGE;
+MorSopx;moreau;Sophie;;7;7;INCHANGE;
+SchAmé1x;schmitt;Amélie;;9;;A_VERIFIER;CSP non reconnue
+DubGabx;dubois;Gabriel;Evry-Courcouronnes, 91000, 301 rue Pablo Picasso;5;5;INCHANGE;
+GauLin1x;Gautier;Lina;Evry-Courcouronnes, 91000, 285 rue Voltaire;;;INCHANGE;
+RouJul1x;Rousseau;Julie;Evry;9;;A_VERIFIER;CSP non reconnue
+BruYan2x;Brunet;Yanis;Evry-Courcouronnes, 91000, 197 rue Voltaire;6;6;INCHANGE;
+LamCamx;Lambert;Camille;Evry-Courcouronnes, 91000, 41 square La Bruyère;2;2;INCHANGE;
+MasNasx;Masson;Nassim;;2;2;INCHANGE;
+MorChl1x;morel;Chloé;Evry;3;3;INCHANGE;
+BlaThé1x;Blanchard;Théo;;9;;A_VERIFIER;CSP non reconnue
+MorAli1x;Moreau;Alice;Evry-Courcouronnes, 399 rue du Champtier;7;7;INCHANGE;
+LucIsax;Lucas;Isabelle;Evry-Courcouronnes, 91000, 127 place George Washington;3;3;INCHANGE;
+BoyCam1x;Boyer;Camille;Evry-Courcouronnes, 102 rue Pablo Picasso;7;7;INCHANGE;
+PerSébx;Perez;Sébastien;;5;5;INCHANGE;
+RouMehx;Roux;Mehdi;Evry;3;3;INCHANGE;
+DubInè1x;dubois;Inès;Evry-Courcouronnes, 17 rue des Pyramides;3;3;INCHANGE;
+LemYasx;Lemaire;Yasmine;Evry-Courcouronnes, 84 rue Voltaire;6;6;INCHANGE;
+BruCla1x;brunet;Claire;Evry-Courcouronnes, 316 Square Gutenberg;6;6;INCHANGE;
+AndChlx;Andre;Chloé;Evry-Courcouronnes, 91000, 372 Boulevard Aguado;1;1;INCHANGE;
+RenSop1x;Renaud;Sophie;Evry-Courcouronnes, 91000, 229 Square Gutenberg;9;;A_VERIFIER;CSP non reconnue
+PerJul1x;Perez;Julie;EVRY-COURCOURONNES, 91000, 294 SQUARE LA BRUYÈRE;6;6;INCHANGE;
+LecJulx;Leclerc;Julie;Evry-Courcouronnes, 91000, 236 Boulevard Aguado;3;3;INCHANGE;
+PerNad1x;Perrin;Nadia;Evry;3;3;INCHANGE;
+DenCamx;Denis;Camille;Evry-Courcouronnes, 91000, 355 R. Voltaire;4;4;INCHANGE;
+MarCla1x;Marchand;Claire;Evry-Courcouronnes, 91000, 302 avenue du Lac;5;5;INCHANGE;
+BenPiex;benoit;Pierre;Evry-Courcouronnes, 91000, 167 Square La Bruyer;0;;A_VERIFIER;CSP non reconnue
+FonJulx;Fontaine;Julie;Evry-Courcouronnes, 412 place George Washington;5;5;INCHANGE;
+BerMay1x;Bertrand;Maya;Evry-Courcouronnes, 91000, 170 rue des Pyramides;2;2;INCHANGE;

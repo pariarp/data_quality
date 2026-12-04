@@ -1,0 +1,7 @@
+ID_CSP;Desc;Salair_Moyen;Salaire_Min;Salaire_Max;statut;detail
+1.0;Agriculteurs exploitants / algricultrices exploitantes;24780.0;16 800;36 000;INCHANGE;
+2.0;Artisans / artisanes, commerçants / commerçantes et chefs / cheffes d'entreprise ;24780.0;18 500;38 500;INCHANGE;
+3.0;Cadres et professions intellectuelles supérieures;39860.0;27 900;59 800;INCHANGE;
+4.0;Professions intermédiaires;29720.0;20 800;44 580;INCHANGE;
+5.0;Employés / employées;24450.0;17 100;36 700;INCHANGE;
+6.0;Ouvriers / ouvrières;24038.72;16 830;36 060;ESTIME;Salair_Moyen = milieu(Min,Max) 26445 x 0.909 (mediane moyenne/milieu sur 5 CSP)

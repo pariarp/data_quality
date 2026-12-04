@@ -141,6 +141,108 @@
     <attributes />
   </transform>
   <transform>
+    <type>ExcelInput</type>
+    <name>Lire IRIS</name>
+    <file>
+      <name>${PROJECT_HOME}/input/Data.ods</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required />
+      <include_subfolders />
+    </file>
+    <filefield />
+    <sheets>
+      <sheet>
+        <name>IRIS</name>
+        <startrow>0</startrow>
+        <startcol>0</startcol>
+        <is_regex>N</is_regex>
+      </sheet>
+    </sheets>
+    <sheetfield />
+    <header>Y</header>
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <stoponempty>N</stoponempty>
+    <noempty>Y</noempty>
+    <rownumfield />
+    <sheetrownumfield />
+    <limit>0</limit>
+    <fields>
+      <field>
+        <name>ID_Rue</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>ID_Ville</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>ID_IRIS</name>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <repeat>N</repeat>
+      </field>
+      </fields>
+    <strict_types>N</strict_types>
+    <error_ignored>N</error_ignored>
+    <error_line_skipped>N</error_line_skipped>
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <accept_filenames>N</accept_filenames>
+    <accept_field />
+    <accept_transform_name />
+    <encoding />
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <spreadsheet_type>ODS</spreadsheet_type>
+    <password>Encrypted </password>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>208</xloc>
+      <yloc>320</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform>
     <type>ScriptValueMod</type>
     <name>Corriger et tracer</name>
     <jsScripts>
@@ -167,9 +269,8 @@ var adresse_amelioree = (n_c + " " + rue_c).replace(/^ | $/g, "");
 if (rue_c == "") verifier("Nom_Rue absent");
 // cle de jointure avec IRIS : majuscules, sans accents, sans type de voie (RUE, BOULEVARD, SQUARE...)
 var rue_cle = cle(rue_c).toUpperCase().replace(/^(BOULEVARD|BD|PLACE|SQUARE|ALLEE|RUE|AVENUE|AV|IMPASSE|CHEMIN|PASSAGE|QUAI|COURS|ROUTE|VOIE) /, "");
-// Regle : la rue doit correspondre a un IRIS de S4 (liste des ID_Rue d'Evry de la table IRIS, a tenir a jour si IRIS change)
-var IRIS_EVRY = "|AGUADO|GEORGE WASHINGTON|GUTENBERG|PABLO NERUDA|JACQUES PREVERT|PABLO PICASSO|LA BRUYERE|";
-var rue_iris = (rue_cle != "" &amp;&amp; IRIS_EVRY.indexOf("|" + rue_cle + "|") &gt;= 0) ? 1 : 0;
+// Regle : la rue doit exister dans S4 IRIS pour la ville de la source (recherche faite en amont)
+var rue_iris = (iris_trouve != null &amp;&amp; String(iris_trouve) == "1") ? 1 : 0;
 if (rue_cle != "" &amp;&amp; rue_iris == 0) verifier("Nom_Rue absente de IRIS : " + rue_cle);
 // Code postal : corrige seulement si 5 chiffres valides sont suivis de zeros ou de lettres en trop
 var valide = /^91000$/;
@@ -600,12 +701,10 @@ var conforme = a_verifier ? 0 : 1;
     </partitioning>
     <attributes />
   </transform>
-  <order>
-    <hop>
-      <from>Lire Consommation_Evry</from>
-      <to>Corriger et tracer</to>
-      <enabled>Y</enabled>
-    </hop>
+  <transform><name>Cle IRIS</name><type>ScriptValueMod</type><distribute>N</distribute><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><attributes /><GUI><xloc>300</xloc><yloc>320</yloc></GUI><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function cle(v) { var s = v == null ? "" : String(v); return s.replace(/[\s\u00a0\ufeff]+/g, " ").replace(/^ | $/g, "").toUpperCase().replace(/[\u00c9\u00c8\u00ca\u00cb]/g, "E").replace(/[\u00c0\u00c2]/g, "A").replace(/^(BOULEVARD|BD\.?|PLACE|SQUARE|ALLEE|RUE|R\.|AVENUE|AV\.?|IMPASSE|CHEMIN|PASSAGE|QUAI|COURS|ROUTE|VOIE) /, ""); }
+var cle_ref = /^evry/i.test(String(ID_Ville)) ? cle(ID_Rue) : "AUTRE_VILLE";
+var present = "1";</jsScript_script></jsScript></jsScripts><fields><field><name>cle_ref</name><rename>cle_ref</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field><field><name>present</name><rename>present</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel></transform><transform><name>Cle rue</name><type>ScriptValueMod</type><distribute>N</distribute><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><attributes /><GUI><xloc>200</xloc><yloc>200</yloc></GUI><jsScripts><jsScript><jsScript_type>0</jsScript_type><jsScript_name>Script 1</jsScript_name><jsScript_script>function cle(v) { var s = v == null ? "" : String(v); return s.replace(/[\s\u00a0\ufeff]+/g, " ").replace(/^ | $/g, "").toUpperCase().replace(/[\u00c9\u00c8\u00ca\u00cb]/g, "E").replace(/[\u00c0\u00c2]/g, "A").replace(/^(BOULEVARD|BD\.?|PLACE|SQUARE|ALLEE|RUE|R\.|AVENUE|AV\.?|IMPASSE|CHEMIN|PASSAGE|QUAI|COURS|ROUTE|VOIE) /, ""); }
+var cle_join = cle(Nom_Rue);</jsScript_script></jsScript></jsScripts><fields><field><name>cle_join</name><rename>cle_join</rename><type>String</type><length>-1</length><precision>-1</precision><replace>N</replace></field></fields><optimizationLevel>9</optimizationLevel></transform><transform><name>Chercher la rue dans IRIS</name><type>StreamLookup</type><distribute>Y</distribute><copies>1</copies><partitioning><method>none</method><schema_name /></partitioning><attributes /><GUI><xloc>350</xloc><yloc>200</yloc></GUI><from>Cle IRIS</from><input_sorted>N</input_sorted><preserve_memory>Y</preserve_memory><sorted_list>N</sorted_list><integer_pair>N</integer_pair><lookup><key><name>cle_join</name><field>cle_ref</field></key><value><name>present</name><rename>iris_trouve</rename><default /><type>String</type></value></lookup></transform><order>
     <hop>
       <from>Corriger et tracer</from>
       <to>Colonnes ameliorees</to>
@@ -616,7 +715,7 @@ var conforme = a_verifier ? 0 : 1;
       <to>Ecrire la table amelioree</to>
       <enabled>Y</enabled>
     </hop>
-  </order>
+  <hop><from>Lire Consommation_Evry</from><to>Cle rue</to><enabled>Y</enabled></hop><hop><from>Cle rue</from><to>Chercher la rue dans IRIS</to><enabled>Y</enabled></hop><hop><from>Lire IRIS</from><to>Cle IRIS</to><enabled>Y</enabled></hop><hop><from>Cle IRIS</from><to>Chercher la rue dans IRIS</to><enabled>Y</enabled></hop><hop><from>Chercher la rue dans IRIS</from><to>Corriger et tracer</to><enabled>Y</enabled></hop></order>
   <notepads />
   <attributes />
   <transform_error_handling />

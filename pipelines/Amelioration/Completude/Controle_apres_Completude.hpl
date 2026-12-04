@@ -1,0 +1,3225 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pipeline>
+  <info>
+    <name>Controle_apres_Completude</name>
+    <name_sync_with_filename>Y</name_sync_with_filename>
+    <pipeline_type>Normal</pipeline_type>
+  </info>
+  <order>
+    <hop>
+      <from>Lire Consommation_Paris</from>
+      <to>renseigne N Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne N Consommation_Paris_ameliore</from>
+      <to>Col renseigne N Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne N Consommation_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Paris</from>
+      <to>renseigne Nom_Rue Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Nom_Rue Consommation_Paris_ameliore</from>
+      <to>Col renseigne Nom_Rue Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Nom_Rue Consommation_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Paris</from>
+      <to>renseigne Code_Postal Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Code_Postal Consommation_Paris_ameliore</from>
+      <to>Col renseigne Code_Postal Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Code_Postal Consommation_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Paris</from>
+      <to>renseigne NB_KW_Jour Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne NB_KW_Jour Consommation_Paris_ameliore</from>
+      <to>Col renseigne NB_KW_Jour Consommation_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne NB_KW_Jour Consommation_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Evry</from>
+      <to>renseigne N Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne N Consommation_Evry_ameliore</from>
+      <to>Col renseigne N Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne N Consommation_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Evry</from>
+      <to>renseigne Nom_Rue Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Nom_Rue Consommation_Evry_ameliore</from>
+      <to>Col renseigne Nom_Rue Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Nom_Rue Consommation_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Evry</from>
+      <to>renseigne Code_Postal Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Code_Postal Consommation_Evry_ameliore</from>
+      <to>Col renseigne Code_Postal Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Code_Postal Consommation_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Consommation_Evry</from>
+      <to>renseigne NB_KW_Jour Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne NB_KW_Jour Consommation_Evry_ameliore</from>
+      <to>Col renseigne NB_KW_Jour Consommation_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne NB_KW_Jour Consommation_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Population_Paris</from>
+      <to>renseigne Adresse Population_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Adresse Population_Paris_ameliore</from>
+      <to>Col renseigne Adresse Population_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Adresse Population_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Population_Paris</from>
+      <to>renseigne CSP Population_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne CSP Population_Paris_ameliore</from>
+      <to>Col renseigne CSP Population_Paris_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne CSP Population_Paris_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Population_Evry</from>
+      <to>renseigne Adresse Population_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Adresse Population_Evry_ameliore</from>
+      <to>Col renseigne Adresse Population_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Adresse Population_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire Population_Evry</from>
+      <to>renseigne CSP Population_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne CSP Population_Evry_ameliore</from>
+      <to>Col renseigne CSP Population_Evry_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne CSP Population_Evry_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire CSP</from>
+      <to>renseigne Salair_Moyen CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Salair_Moyen CSP_ameliore</from>
+      <to>Col renseigne Salair_Moyen CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Salair_Moyen CSP_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire CSP</from>
+      <to>renseigne Salaire_Min CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Salaire_Min CSP_ameliore</from>
+      <to>Col renseigne Salaire_Min CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Salaire_Min CSP_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lire CSP</from>
+      <to>renseigne Salaire_Max CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>renseigne Salaire_Max CSP_ameliore</from>
+      <to>Col renseigne Salaire_Max CSP_ameliore</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Col renseigne Salaire_Max CSP_ameliore</from>
+      <to>Compter</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Compter</from>
+      <to>Ordre</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Ordre</from>
+      <to>Ecrire</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <transform>
+    <name>Lire Consommation_Paris</name>
+    <type>TextFileInput2</type>
+    <description />
+    <distribute>N</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field />
+    <accept_transform_name />
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar />
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field />
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field />
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/consommation_paris.csv</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters />
+    <fields>
+      <field>
+        <name>ID_Adr</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>N</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field />
+    <file_error_message_field />
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field />
+    <error_fields_field />
+    <error_text_field />
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <attributes />
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>renseigne N Consommation_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>100</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (N != null &amp;&amp; String(N).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Paris_ameliore", attribut="N", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne N Consommation_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>100</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Nom_Rue Consommation_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>180</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Nom_Rue != null &amp;&amp; String(Nom_Rue).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Paris_ameliore", attribut="Nom_Rue", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Nom_Rue Consommation_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>180</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Code_Postal Consommation_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>260</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Code_Postal != null &amp;&amp; String(Code_Postal).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Paris_ameliore", attribut="Code_Postal", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Code_Postal Consommation_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>260</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne NB_KW_Jour Consommation_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>340</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (NB_KW_Jour != null &amp;&amp; String(NB_KW_Jour).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Paris_ameliore", attribut="NB_KW_Jour", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne NB_KW_Jour Consommation_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>340</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>Lire Consommation_Evry</name>
+    <type>TextFileInput2</type>
+    <description />
+    <distribute>N</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field />
+    <accept_transform_name />
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar />
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field />
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field />
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/consommation_evry.csv</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters />
+    <fields>
+      <field>
+        <name>ID_Adr</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>N</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom_Rue</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Code_Postal</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>NB_KW_Jour</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field />
+    <file_error_message_field />
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field />
+    <error_fields_field />
+    <error_text_field />
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <attributes />
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>renseigne N Consommation_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>420</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (N != null &amp;&amp; String(N).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Evry_ameliore", attribut="N", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne N Consommation_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>420</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Nom_Rue Consommation_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>500</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Nom_Rue != null &amp;&amp; String(Nom_Rue).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Evry_ameliore", attribut="Nom_Rue", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Nom_Rue Consommation_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>500</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Code_Postal Consommation_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>580</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Code_Postal != null &amp;&amp; String(Code_Postal).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Evry_ameliore", attribut="Code_Postal", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Code_Postal Consommation_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>580</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne NB_KW_Jour Consommation_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>660</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (NB_KW_Jour != null &amp;&amp; String(NB_KW_Jour).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Consommation_Evry_ameliore", attribut="NB_KW_Jour", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne NB_KW_Jour Consommation_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>660</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>Lire Population_Paris</name>
+    <type>TextFileInput2</type>
+    <description />
+    <distribute>N</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field />
+    <accept_transform_name />
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar />
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field />
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field />
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/population_paris.csv</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters />
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field />
+    <file_error_message_field />
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field />
+    <error_fields_field />
+    <error_text_field />
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <attributes />
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>renseigne Adresse Population_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>740</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Adresse != null &amp;&amp; String(Adresse).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Population_Paris_ameliore", attribut="Adresse", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Adresse Population_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>740</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne CSP Population_Paris_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>820</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (CSP != null &amp;&amp; String(CSP).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Population_Paris_ameliore", attribut="CSP", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne CSP Population_Paris_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>820</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>Lire Population_Evry</name>
+    <type>TextFileInput2</type>
+    <description />
+    <distribute>N</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field />
+    <accept_transform_name />
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar />
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field />
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field />
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/population_evry.csv</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters />
+    <fields>
+      <field>
+        <name>ID_Personne</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Nom</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Prénom</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Adresse</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>CSP</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field />
+    <file_error_message_field />
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field />
+    <error_fields_field />
+    <error_text_field />
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <attributes />
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>renseigne Adresse Population_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>900</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Adresse != null &amp;&amp; String(Adresse).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Population_Evry_ameliore", attribut="Adresse", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Adresse Population_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>900</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne CSP Population_Evry_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>980</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (CSP != null &amp;&amp; String(CSP).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="Population_Evry_ameliore", attribut="CSP", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne CSP Population_Evry_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>980</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>Lire CSP</name>
+    <type>TextFileInput2</type>
+    <description />
+    <distribute>N</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field />
+    <accept_transform_name />
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar />
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>Y</noempty>
+    <include>N</include>
+    <include_field />
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field />
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>${PROJECT_HOME}/output/amelioration/completude/csp.csv</name>
+      <filemask />
+      <exclude_filemask />
+      <file_required>Y</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters />
+    <fields>
+      <field>
+        <name>ID_CSP</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Desc</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Salair_Moyen</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Salaire_Min</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>Salaire_Max</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>statut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>detail</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <ifnull />
+        <position>-1</position>
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field />
+    <file_error_message_field />
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field />
+    <error_fields_field />
+    <error_text_field />
+    <bad_line_files_destination_directory />
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory />
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory />
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>en_US</date_format_locale>
+    <shortFileFieldName />
+    <pathFieldName />
+    <hiddenFieldName />
+    <lastModificationTimeFieldName />
+    <uriNameFieldName />
+    <rootUriNameFieldName />
+    <extensionFieldName />
+    <sizeFieldName />
+    <attributes />
+    <GUI>
+      <xloc>96</xloc>
+      <yloc>128</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>renseigne Salair_Moyen CSP_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>1060</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Salair_Moyen != null &amp;&amp; String(Salair_Moyen).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="CSP_ameliore", attribut="Salair_Moyen", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Salair_Moyen CSP_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>1060</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Salaire_Min CSP_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>1140</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Salaire_Min != null &amp;&amp; String(Salaire_Min).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="CSP_ameliore", attribut="Salaire_Min", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Salaire_Min CSP_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>1140</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>renseigne Salaire_Max CSP_ameliore</name>
+    <type>ScriptValueMod</type>
+    <distribute>N</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>300</xloc>
+      <yloc>1220</yloc>
+    </GUI>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>var ok = (Salaire_Max != null &amp;&amp; String(Salaire_Max).replace(/\s/g,"") != "") ? 1 : 0;
+var ev = 1;
+var axe="completude", table="CSP_ameliore", attribut="Salaire_Max", metrique="renseigne", niveau="attribut";</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>axe</name>
+        <rename>axe</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>table</name>
+        <rename>table</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>attribut</name>
+        <rename>attribut</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metrique</name>
+        <rename>metrique</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>niveau</name>
+        <rename>niveau</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ok</name>
+        <rename>ok</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>ev</name>
+        <rename>ev</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <optimizationLevel>9</optimizationLevel>
+  </transform>
+  <transform>
+    <name>Col renseigne Salaire_Max CSP_ameliore</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>500</xloc>
+      <yloc>1220</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <field>
+        <name>ok</name>
+      </field>
+      <field>
+        <name>ev</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <name>Compter</name>
+    <type>MemoryGroupBy</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>700</xloc>
+      <yloc>200</yloc>
+    </GUI>
+    <give_back_row>N</give_back_row>
+    <group>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+    </group>
+    <fields>
+      <field>
+        <aggregate>nb_ok</aggregate>
+        <subject>ok</subject>
+        <type>SUM</type>
+        <valuefield />
+      </field>
+      <field>
+        <aggregate>nb_total</aggregate>
+        <subject>ev</subject>
+        <type>SUM</type>
+        <valuefield />
+      </field>
+    </fields>
+  </transform>
+  <transform>
+    <name>Ordre</name>
+    <type>SelectValues</type>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+    <GUI>
+      <xloc>850</xloc>
+      <yloc>200</yloc>
+    </GUI>
+    <fields>
+      <field>
+        <name>axe</name>
+      </field>
+      <field>
+        <name>table</name>
+      </field>
+      <field>
+        <name>attribut</name>
+      </field>
+      <field>
+        <name>metrique</name>
+      </field>
+      <field>
+        <name>nb_ok</name>
+      </field>
+      <field>
+        <name>nb_total</name>
+      </field>
+      <field>
+        <name>niveau</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+  </transform>
+  <transform>
+    <type>TextFileOutput</type>
+    <name>Ecrire</name>
+    <compression>None</compression>
+    <create_parent_folder>Y</create_parent_folder>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>N</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <encoding>UTF-8</encoding>
+    <endedLine />
+    <fileNameInField>N</fileNameInField>
+    <fileNameField />
+    <schema_definition />
+    <ignore_fields>N</ignore_fields>
+    <file>
+      <name>${PROJECT_HOME}/output/mesures/completude/apres/controle</name>
+      <do_not_open_new_file_init>Y</do_not_open_new_file_init>
+      <extension>csv</extension>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <date_time_format />
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+      <splitevery />
+    </file>
+    <fields>
+      <field>
+        <name>axe</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>table</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>attribut</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>metrique</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>nb_ok</name>
+        <type>Integer</type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>nb_total</name>
+        <type>Integer</type>
+        <format>#</format>
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+      <field>
+        <name>niveau</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <nullif />
+        <trim_type>none</trim_type>
+        <length>-1</length>
+        <precision>-1</precision>
+      </field>
+    </fields>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <GUI>
+      <xloc>1000</xloc>
+      <yloc>200</yloc>
+    </GUI>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <attributes />
+  </transform>
+  <transform_error_handling />
+  <attributes />
+</pipeline>
